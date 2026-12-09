@@ -18,7 +18,6 @@ export const autoNotificationMeta = {
     "Indian Navy",
     "Karnataka Public Service Commission",
     "Uttarakhand Public Service Commission",
-    "Himachal Pradesh Employment Portal",
     "Rajasthan Employment Portal",
     "Indian Coast Guard",
     "Chhattisgarh Public Service Commission",
@@ -32,6 +31,7 @@ export const autoNotificationMeta = {
     "Indian Army",
     "Gujarat Public Service Commission",
     "Sikkim Public Service Commission",
+    "National Portal of India",
     "West Bengal Employment Bank",
     "DRDO",
     "Employment News",
@@ -3059,7 +3059,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-b0408e9076d75cad",
+    "id": "auto-kerala-psc-37c45556314fa75d",
     "title": "Answer Key-OMR Exams",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3067,11 +3067,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_omrexams",
+    "notificationUrl": "https://www.keralapsc.gov.in/answerkey_omrexams",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-bfc1c395481cde09",
+    "id": "auto-kerala-psc-274a1d8e868c2d27",
     "title": "Answer key-Online Exam",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3079,11 +3079,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_onlineexams",
+    "notificationUrl": "https://www.keralapsc.gov.in/answerkey_onlineexams",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-bf299afc332070c2",
+    "id": "auto-kerala-psc-d9b4642e91559d29",
     "title": "Exam Schedule",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3091,7 +3091,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/examinations",
+    "notificationUrl": "https://www.keralapsc.gov.in/examinations",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3107,7 +3107,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-05de1912b0b5a28f",
+    "id": "auto-kerala-psc-39e61c0337589778",
     "title": "Interview Schedule",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3115,7 +3115,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/interviews",
+    "notificationUrl": "https://www.keralapsc.gov.in/interviews",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3143,7 +3143,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
   },
   {
-    "id": "auto-kerala-psc-0011c91375f8ca04",
+    "id": "auto-kerala-psc-1a0587f41dadec15",
     "title": "OTV Schedule and Driving Test",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3151,11 +3151,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/otv-schedule-and-driving-test",
+    "notificationUrl": "https://www.keralapsc.gov.in/otv-schedule-and-driving-test",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-c019d0c423cf10b5",
+    "id": "auto-kerala-psc-1709d751f92d2140",
     "title": "Procedure for Interview Date Change Requests",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3163,11 +3163,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/procedure-interview-date-change-requests",
+    "notificationUrl": "https://www.keralapsc.gov.in/procedure-interview-date-change-requests",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-0f5b932826256159",
+    "id": "auto-kerala-psc-8c1bb50db9d6dc08",
     "title": "PSC Examination updates",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3175,11 +3175,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/psc-examination-updates",
+    "notificationUrl": "https://www.keralapsc.gov.in/psc-examination-updates",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-c4f57dea207a1fb4",
+    "id": "auto-kerala-psc-e89d8cfee71410b4",
     "title": "Question paper for Descriptive Examinations",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3187,7 +3187,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam",
+    "notificationUrl": "https://www.keralapsc.gov.in/question-paper-descriptive-exam",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3248,6 +3248,18 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-09",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101415240.pdf",
+    "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-manipur-psc-ccfd81c95b12c67b",
+    "title": "Final Answer Key for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. New Updated: 09/12/2026",
+    "organization": "Manipur Public Service Commission",
+    "category": "State Government",
+    "stage": "Answer Key",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://mpscmanipur.gov.in/",
+    "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26120914290.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3467,6 +3479,18 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-manipur-psc-2ca03ac19a9be064",
+    "title": "Written Result and Interview Schedule for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. New Updated: 09/12/2026",
+    "organization": "Manipur Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://mpscmanipur.gov.in/",
+    "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26120914291.pdf",
+    "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-manipur-psc-9a1104352518f745",
     "title": "Written Results",
     "organization": "Manipur Public Service Commission",
@@ -3527,6 +3551,18 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-mcc-db4a451f3f57c982",
+    "title": "CLEAR VACANCY SECOND STRAY VACANCY ROUND OF UG COUNSELLING 2026 FOR MBBS",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261209806189493.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-mcc-4150bf570c7e3a72",
     "title": "CLEAR VACANCY STRAY VACANCY ROUND (MBBS BDS B.SC NURSING) – UG COUNSELLING 2026",
     "organization": "Medical Counselling Committee",
@@ -3552,7 +3588,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-mcc-cbc99ef2cfdc19c5",
-    "title": "d of UG Counselling 2026 Advisory regarding Fake Notice Notice for weeding out of candidates 2026 NRI LIST OF ELIGIBLE CANDIDATES FOR UG ROUND -3 (2026-27) Notice for verification of documents for Round 2 <a href=\"https://mcc",
+    "title": "d of UG Counselling 2026 Advisory regarding Fake Notice Notice for weeding out of candidates 2026 NRI LIST OF ELIGIBLE CANDIDATES FOR UG ROUND -3 (2026-27) View More <div class=\"gen-lis",
     "organization": "Medical Counselling Committee",
     "category": "Medical Counselling",
     "stage": "Notice",
@@ -3668,6 +3704,18 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-09",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608061675142912.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-06ef4f1f66aa5d68",
+    "title": "Notice for Eligibility of Second Stray Round dated 09.12.2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261209782083100.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -4043,6 +4091,18 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-mcc-ug-6e30c05b865fa942",
+    "title": "The RESET Registration option for Second Stray Round of UG Counselling 2026 is active now and is available upto 12:00 Noon of 13.12.2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://mcc.nic.in/ug-medical-counselling/",
+    "notificationUrl": "https://mcc.nic.in/the-reset-registration-option-for-second-stray-round-of-ug-counselling-2026-is-active-now-and-is-available-upto-1200-noon-of-13-12-2026/",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-mcc-b8c7543c96809cff",
     "title": "The result for the SS Special Stray Vacancy Round will be available tomorrow, i.e. 01.10.2026.",
     "organization": "Medical Counselling Committee",
@@ -4064,18 +4124,6 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-09",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609151605377053.pdf",
-    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-mcc-b6ab79f5d2ec87d3",
-    "title": "VIRTUAL VACANCY ROUND 3 (MBBS BDS B.SC NURSING) – UG COUNSELLING 2026",
-    "organization": "Medical Counselling Committee",
-    "category": "Medical Counselling",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-09",
-    "officialUrl": "https://mcc.nic.in/current-events-ug/",
-    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/20260925310985535.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -6203,6 +6251,18 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
   },
   {
+    "id": "auto-ncs-b223d98be989abf1",
+    "title": "ref=\"#\" class=\"d-flex gap-1 align-items-center ng-tns-c407201444-0\"> Support & Services Blacklisted Entities Recruitment Agencies/International Employer <a _ngcontent-ng-c407201444=\"\"",
+    "organization": "National Career Service",
+    "category": "Government Jobs",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://ncs.gov.in/devPortalList",
+    "notificationUrl": "https://ncs.gov.in/devPortalList",
+    "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
+  },
+  {
     "id": "auto-ncs-1351413953b1bc15",
     "title": "Registration Flowchart",
     "organization": "National Career Service",
@@ -6215,20 +6275,8 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-ncs-b223d98be989abf1",
-    "title": "s=\"d-flex gap-1 align-items-center ng-tns-c3049235200-0\"> Support & Services Blacklisted Entities Recruitment Agencies/International Employer <a _ngcontent-ng-c30492",
-    "organization": "National Career Service",
-    "category": "Government Jobs",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-09",
-    "officialUrl": "https://ncs.gov.in/devPortalList",
-    "notificationUrl": "https://ncs.gov.in/devPortalList",
-    "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
-  },
-  {
     "id": "auto-nta-8527b76d95ea27ca",
-    "title": "_centre\">29 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026 Read More 30",
+    "title": "_centre\">31 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026 Read More 32",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6239,8 +6287,20 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-nta-58d991432212334e",
+    "title": "1 Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027 Read More 42",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-nta-9befc16dac1c6c67",
-    "title": "11 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More 12",
+    "title": "13 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More 14",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
@@ -6252,7 +6312,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-4b10aaa0196bb906",
-    "title": "18 Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination Read More 19",
+    "title": "20 Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination Read More 21",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6264,7 +6324,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-6ad79eb5bb0d3247",
-    "title": "19 Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg",
+    "title": "21 Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6276,7 +6336,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-e4d9bb1d5e1a912b",
-    "title": "22 Advance Intimation of Examination City for UGC-NET December 2026 – reg",
+    "title": "24 Advance Intimation of Examination City for UGC-NET December 2026 – reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6288,7 +6348,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-181f648e99a7964e",
-    "title": "28 Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg",
+    "title": "30 Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
@@ -6300,7 +6360,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-9942578aa452b9f6",
-    "title": "31 Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 Read More 32",
+    "title": "33 Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 Read More 34",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6312,7 +6372,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-3e9d3cbe61c9ab87",
-    "title": "32 Publication of Vacancy Notification for Various Posts in the NTA Read More 33",
+    "title": "34 Publication of Vacancy Notification for Various Posts in the NTA Read More 35",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
@@ -6324,7 +6384,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-2a7cb614bb5d09a3",
-    "title": "41 Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026 Read More 42",
+    "title": "43 Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026 Read More 44",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6336,7 +6396,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-0732eca1414da4f1",
-    "title": "42 Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg",
+    "title": "44 Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6348,7 +6408,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-1ceec76c3c541bf8",
-    "title": "44 Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026 Read More 45",
+    "title": "46 Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026 Read More 47",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6360,7 +6420,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-9c65b5007891feea",
-    "title": "45 Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg",
+    "title": "47 Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6372,7 +6432,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-abb6913a2dcd4782",
-    "title": "48 Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) Read More 49",
+    "title": "50 Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) Read More 51",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6384,7 +6444,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-82b80faa40bf3f6c",
-    "title": "49 Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg",
+    "title": "51 Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6396,7 +6456,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-c5cece8921addc4f",
-    "title": "51 Revised Examination Calender-Reg Read More 52",
+    "title": "53 Revised Examination Calender-Reg Read More 54",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6408,7 +6468,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-b2c5d24f752778a1",
-    "title": "52 Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg",
+    "title": "54 Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6420,7 +6480,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-d4c35eb8d5a31b48",
-    "title": "58 Vacancy Notification for Librarian - Administration Read More 59",
+    "title": "60 Vacancy Notification for Librarian - Administration Read More 61",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
@@ -6432,7 +6492,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-d3ff4f5f106a48ae",
-    "title": "59 Correction in Particulars of the Online Application Form of Rashtriya Indian Military College Entrance Examination (RIMCEE) Read More 60",
+    "title": "61 Correction in Particulars of the Online Application Form of Rashtriya Indian Military College Entrance Examination (RIMCEE) Read More 62",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6444,7 +6504,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-1a839306ae8f9c4e",
-    "title": "61 Issuance of Certificates for Joint CSIR-UGC NET June 2026, Examination",
+    "title": "63 Issuance of Certificates for Joint CSIR-UGC NET June 2026, Examination",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6456,7 +6516,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-a3dbb11471cbda4f",
-    "title": "62 Public Notice regarding Issuance of e-Certificates for UGC-NET June 2026 Examination Read More 63",
+    "title": "64 Public Notice regarding Issuance of e-Certificates for UGC-NET June 2026 Examination Read More 65",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6464,18 +6524,6 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20260924172919.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-nta-58d991432212334e",
-    "title": "9 Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027 Read More 40",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-09",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
@@ -6576,7 +6624,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-83a1f04092a2f70d",
-    "title": "align_centre\">60 Declaration of the results of the National Initiative for Technical Teachers Training (NITTT) Examination held in July - August 2026-reg Read More 61",
+    "title": "align_centre\">62 Declaration of the results of the National Initiative for Technical Teachers Training (NITTT) Examination held in July - August 2026-reg Read More 63",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Result",
@@ -6744,7 +6792,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-c020937178ce032b",
-    "title": "d class=\"align_centre\">56 Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg Read More 57",
+    "title": "d class=\"align_centre\">58 Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg Read More 59",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6816,7 +6864,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-cb61b17aa11a3ea1",
-    "title": "entre\">38 Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg",
+    "title": "entre\">40 Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
@@ -6861,6 +6909,18 @@ export const autoNotifications:AutoNotification[] = [
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
+  },
+  {
+    "id": "auto-nta-f41c95b0c54bed2f",
+    "title": "Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261209155656.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-076744da5716c02c",
@@ -6984,7 +7044,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-1f97bb1ce600ee81",
-    "title": "Inviting Online Application for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 36",
+    "title": "Inviting Online Application for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 38",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6996,7 +7056,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-fd2a6793a0779ac5",
-    "title": "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 35",
+    "title": "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 37",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -7152,7 +7212,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-ea1a8f3ef2a46d2e",
-    "title": "n_centre\">21 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg",
+    "title": "n_centre\">23 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -7221,30 +7281,6 @@ export const autoNotifications:AutoNotification[] = [
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
-  },
-  {
-    "id": "auto-nta-fce4a3adf00f9723",
-    "title": "Notice 20260918193820",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-09",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20260918193820.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-nta-8f40280731029b55",
-    "title": "Notice 20260921194816",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-09",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20260921194816.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-8d280a12b33bcf76",
@@ -7532,6 +7568,18 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-09",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nta-536c8c75743b5a88",
+    "title": "Notice 20261209113544",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261209113544.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
@@ -8064,7 +8112,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-8df5116127893951",
-    "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More 5",
+    "title": "Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More 7",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -12839,18 +12887,6 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-sbi-c7693c4db2e6310a",
-    "title": "DEPUTY CTO (ENTERPRISE ARCHITECTURE)- INTERVIEW SCHEDULE",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Upcoming",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-09",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/19112026_SCO_13_INT_SCH_DYCTO.pdf/5d43a3b4-4527-ba83-9b47-37e0925fdcc0?t=1795087239884",
-    "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
-  },
-  {
     "id": "auto-sbi-9046b91e0540bc40",
     "title": "DEPUTY MANAGER ( IS AUDIT) - LIST OF CANDIDATES PROVISIONALLY SELECTED ANNOUNCED",
     "organization": "State Bank of India",
@@ -13211,6 +13247,18 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-sbi-a298fd255bbb97ea",
+    "title": "LIST OF CANDIDATES PROVISIONALLY SELECTED - DY. CHIEF TECHNOLOGY OFFICER (ENTERPRISE ARCHITECTURE)",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/09122026_SCO_13_Select+List_DYCTO.pdf/36ea65f3-1f32-2078-8452-302391f41eaa?t=1796795512891",
+    "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-sbi-b37911dab6ea009d",
     "title": "LIST OF CANDIDATES PROVISIONALLY SELECTED - VICE PRESIDENT (ENTERPRISE AND TECHNOLOGY ARCHITECT)",
     "organization": "State Bank of India",
@@ -13220,6 +13268,18 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-09",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://sbi.co.in/documents/77530/57941334/SCO_13_Select+List_VP.pdf/60627ca4-d4f7-2c65-c159-01edef3ba67f?t=1795416585312",
+    "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-sbi-5228bce7033ad9a5",
+    "title": "LIST OF CANDIDATES PROVISIONALLY SELECTED - Zonal Head (Retail)",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-09",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/09122026_SCO_23_ZH_Select+List.pdf/5dc78fa3-b3fa-a400-16ac-4ac2a6660b69?t=1796795637362",
     "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
   },
   {
