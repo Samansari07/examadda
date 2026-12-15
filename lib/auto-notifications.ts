@@ -6,12 +6,12 @@ export type AutoNotification = {
 };
 
 export const autoNotificationMeta = {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "sourceCount": 78,
-  "successfulSources": 43,
-  "healthySources": 43,
+  "successfulSources": 41,
+  "healthySources": 41,
   "degradedSources": 0,
-  "unreachableSources": 35,
+  "unreachableSources": 37,
   "failedSources": [
     "Assam Public Service Commission",
     "Haryana Employment Portal",
@@ -20,6 +20,7 @@ export const autoNotificationMeta = {
     "Uttarakhand Public Service Commission",
     "Himachal Pradesh Employment Portal",
     "Rajasthan Employment Portal",
+    "IBPS",
     "Indian Coast Guard",
     "Chhattisgarh Public Service Commission",
     "Punjab Public Service Commission",
@@ -40,6 +41,7 @@ export const autoNotificationMeta = {
     "Madhya Pradesh Employment Portal",
     "Andhra Pradesh Public Service Commission",
     "Himachal Pradesh Public Service Commission",
+    "Telangana Public Service Commission",
     "Maharashtra Employment Portal",
     "Indian Railways / RRB",
     "ESIC",
@@ -60,7 +62,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.bhel.com/recruitment",
     "notificationUrl": "https://tenders.bhel.com/corrigendum-",
     "description": "Detected automatically from the registered official BHEL source. The original authority notice remains the controlling source."
@@ -72,7 +74,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.bhel.com/recruitment",
     "notificationUrl": "https://www.bhel.com/recruitment",
     "description": "Detected automatically from the registered official BHEL source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -84,7 +86,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.bhel.com/recruitment",
     "notificationUrl": "https://www.bhel.com/notice-announcement",
     "description": "Detected automatically from the registered official BHEL source. The original authority notice remains the controlling source."
@@ -96,7 +98,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-26-02_BPSC-20250626-vmnwcx.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -108,7 +110,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/advertisement/",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -120,7 +122,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -132,7 +134,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-10-01.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -144,7 +146,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -156,7 +158,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -168,7 +170,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -180,7 +182,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -192,7 +194,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -204,7 +206,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/interview-letter/",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -216,7 +218,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -228,7 +230,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -240,7 +242,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "notificationUrl": "https://bpsc.bihar.gov.in/tender-notices/",
     "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
@@ -252,7 +254,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://ctet.nic.in/",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -264,7 +266,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -276,7 +278,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/2026051163782266.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -288,7 +290,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://ctet.nic.in/duplicate-marks-sheet-and-certificate/",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -300,7 +302,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -312,7 +314,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032562.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -324,7 +326,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/03/2022032515.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -336,7 +338,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2022/04/2022042551.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -348,7 +350,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603311458590440.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -360,7 +362,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/04/202604011187448306.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -372,7 +374,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/03/202603121086699841.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -384,7 +386,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/06/202606151389616278.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -396,7 +398,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260907461266783.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -408,7 +410,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -420,7 +422,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/02/202602052026341619.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -432,7 +434,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/08/20260825641447501.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source.",
@@ -446,7 +448,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source.",
@@ -460,7 +462,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Teaching",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ctet.nic.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/02/202602251588838774.pdf",
     "description": "Detected automatically from the registered official CTET source. The original authority notice remains the controlling source."
@@ -472,7 +474,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -484,7 +486,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -496,7 +498,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -508,7 +510,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -520,7 +522,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -532,7 +534,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/APPLICATION-FORM-08-12-2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -544,7 +546,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/ApplicationForm24052022.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -556,7 +558,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -568,7 +570,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -580,7 +582,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -592,7 +594,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Brief_Advertisement_20-08-2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -604,7 +606,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/post_of_CMD_150725/BRIEF_ADVERTISEMENT_CMD_GAIL_ENGLISH_VERSION.jpg",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -616,7 +618,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/post_of_CMD_150725/BRIEF_ADVERTISEMENT_CMD_GAIL_HINDI_VERSION.jpg",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -628,7 +630,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/SMALL-ADVERTISEMENT-English-AUG-18-26.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -640,7 +642,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/hindi-add-12-12-2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -652,7 +654,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DetailedAdvtMOContractbasis_Usar_27_05_2024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -664,7 +666,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GailDesigns25012023.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -676,7 +678,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/BriefAdvertisementDirectorMarketing19102022.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -688,7 +690,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Brief%20Advertisement%20Director%20Business%20Development.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -700,7 +702,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/BriefAdvtGAILAdsHINDIENGLISHfinal.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -712,7 +714,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/briefDetailed31052023.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -724,7 +726,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/BriefAdvtGATE2023English.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -736,7 +738,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/INTERVIEWFORMEDICAL25052023.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -748,7 +750,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/FINAL-DETAILED-ADVERTISEMENT-08.12.2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -760,7 +762,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_Advertisement_FMO_14022025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -772,7 +774,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GAIL_Website_Advertisement_English_Bengaluru_10_03_2025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -784,7 +786,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GAIL_Website_Advertisement_Hindi_Bengaluru_10_03_2025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -796,7 +798,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Advertisement-English-14-10-2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -808,7 +810,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed-Advertisement-in-Hindi-15-10-2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -820,7 +822,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILED_ADD_SDMO_060426.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -832,7 +834,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILEDADVTCMHR2023.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -844,7 +846,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_Instruction_for_Engagement_of_Medical_Consultant_09052025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -856,7 +858,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GATE2026Advertisement20022026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -868,7 +870,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Homeo%20Ayurveda%20Detailed%20Ad%20English_02062025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -880,7 +882,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_Advertisement(GDMO)_13112024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -892,7 +894,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/post_of_CMD_150725/DETAILED_ADVERTISEMENT_CMD_GAIL.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -904,7 +906,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILED_ADVERTISEMENT_281025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -916,7 +918,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DetailedAdvertisement10062022.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -928,7 +930,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GAIL_Jhabua_GDMO_Recruitment_Advertisement_23102024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -940,7 +942,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_advertisement_SDMO_3_24022025_updated.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -952,7 +954,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_advertisement_02102024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -964,7 +966,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_advertisement_SDMO_PATHO_01072025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -976,7 +978,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/AdvertisementforGAILSiteEng15112023.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -988,7 +990,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILED%20ADVERTISEMENT_030326.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1000,7 +1002,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/2025%20Detailed%20Advt%20%20MO%20Contract%20basis_Usar.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1012,7 +1014,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/English_Detailed_Final_Factory_medical_Officer_130326.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1024,7 +1026,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/English_Detailed_advertisement_SDMO.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1036,7 +1038,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_Advertisement_GDMO_22102024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1048,7 +1050,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/English_Detailed_Final_Factory_medical_Officer_290925.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1060,7 +1062,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILED_ADVT_GATE_2023_English-%20final.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1072,7 +1074,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Advertisement-Ranchi%20English_160326.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1084,7 +1086,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILED_ADVT_GATE_2026_Eng_300925.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1096,7 +1098,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILEDADVERTISEMENT31072024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1108,7 +1110,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/SRD_Advt_14082024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1120,7 +1122,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILEDADVTOPENENG29.12.22.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1132,7 +1134,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_Advertisment_for_Website_24012025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1144,7 +1146,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed%20Advertisement%20(GDMO%20for%20GAIL%20Jhabua).pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1156,7 +1158,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GAILOPENSRD32021DETAILEDADVT16092022NEW.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1168,7 +1170,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/NonExecutiveFinalAdv07082024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1180,7 +1182,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DetailedAdvertisementENGLISH16082022.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1192,7 +1194,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GAIL%20Website%20Advertisement%20-English%20for%20engagement%20of%20Part%20time%20Medical%20Consultant%20in%20GAIL%20Bhubaneswar.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1204,7 +1206,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed%20Advertisement_27052025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1216,7 +1218,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/DETAILEDADVTGATE2023English.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1228,7 +1230,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Final%20GAIL%20Website%20Advertisement%20-English.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1240,7 +1242,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GATE_2025_17_02_2025_Detailed_Advt.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1252,7 +1254,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Detailed_Advt_CGM_Law_180925.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1264,7 +1266,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GATE%202025%20Advt_03092024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1276,7 +1278,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/IMPORTANT_INSTRUCTIONS_BEFORE_YOU_APPLY_ONLINE_CGM(LAW)-2026.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
@@ -1288,7 +1290,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/Vacancies.html",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -1300,7 +1302,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/News%20Paper%20Advertisement.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1312,7 +1314,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/Short_Advertisement_Hazira_14022025.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1324,7 +1326,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.gailonline.com/Vacancies.html",
     "notificationUrl": "https://www.gailonline.com/careers/currentOpnning/GDMO_Short_Advt_23102024.pdf",
     "description": "Detected automatically from the registered official GAIL India source. The original authority notice remains the controlling source."
@@ -1336,7 +1338,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Certificate%20regarding%20physical%20limitation%20in%20an%20examinee%20to%20write.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1348,7 +1350,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/job-openings",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -1360,7 +1362,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Corrigendum%20Addendum.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1372,7 +1374,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Corringendum%20Hindi.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1384,7 +1386,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Recruitment%20of%20Officers-%20July-26_Final_1.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1396,7 +1398,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Recruitment%20of%20Officers-%20July-26_2_Hindi.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1408,7 +1410,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Position%20Wise%20Application%20Count.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1420,7 +1422,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Application%20count%20Hindi.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1432,7 +1434,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/job-openings",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -1444,7 +1446,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Bewareoffraudsters_Ad_in_newspapers.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1456,7 +1458,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://hpcladmin.hindustanpetroleum.com/img/UploadedFiles/News/Images/e9779bd56e30402bb9c5c0988dfcd08d.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1468,7 +1470,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/20190104_103405_new.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1480,7 +1482,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://hpcladmin.hindustanpetroleum.com/img/UploadedFiles/News/Images/dcd935efd2c94ffba9a14b34afffd4d4.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1492,7 +1494,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://hpcladmin.hindustanpetroleum.com/img/UploadedFiles/News/Images/d9878da2c50340329f590f8c9b5fdead.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1504,7 +1506,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/images/Pre-Employment-Medical-Examination.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1516,7 +1518,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/roles-appointment-&amp;-functions",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1528,7 +1530,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Selection%20Methodology%20for%20Recruitment%20of%20Officers.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1540,7 +1542,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Selection%20methodology%20Hindi.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1552,7 +1554,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/terms-and-conditions-of-appointment-of-independent-directors",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1564,7 +1566,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/job-openings",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -1576,7 +1578,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Window%20advertisement.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
@@ -1588,22 +1590,10 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.hindustanpetroleum.com/job-openings",
     "notificationUrl": "https://www.hindustanpetroleum.com/documents/pdf/Advertisement%20of%20%20HPCL%20GAT%20-%20Refineries%20Division%20FY26-27%20Hindi.pdf",
     "description": "Detected automatically from the registered official HPCL source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-ibps-847b8653c11bcead",
-    "title": "How to Apply",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://ibpsreg.ibps.in/crppoxvijun26/uploads/loadpdf.php?file=k7m5p+fQ15erzNvj0OHb09Pb2JeEcNvImGKn6KK2rL1x&t=zLjIrOLC1Ni005njxc8=#toolbar=0&navpanes=0",
-    "description": "Detected automatically from the registered official IBPS source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-indiapost-9ed927731c557d67",
@@ -1612,7 +1602,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
@@ -1624,7 +1614,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/documents/gazzettenotifications",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
@@ -1636,7 +1626,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
@@ -1648,7 +1638,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/documents/ordersandnotices",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
@@ -1660,7 +1650,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/documents/recruitmentrules",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
@@ -1672,7 +1662,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/vacancies",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
@@ -1684,7 +1674,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Science & Engineering",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.isro.gov.in/Careers.html",
     "notificationUrl": "https://www.isro.gov.in/ISTRACRecruitment4.html",
     "description": "Detected automatically from the registered official ISRO source. The original authority notice remains the controlling source."
@@ -1696,7 +1686,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/advertisement.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1708,7 +1698,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/Exam-Information.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1720,7 +1710,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Exam_Calendar_2026_dtd_09_07_2026.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1732,7 +1722,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/jhargov_circular.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1744,7 +1734,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/circular_notices.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1756,7 +1746,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Notice.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1768,7 +1758,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/uni_notice.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1780,7 +1770,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_14_07_2026.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1792,7 +1782,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_09_07_2026.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1804,7 +1794,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Press_Release_dated_18_12_2025.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1816,7 +1806,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Press_Release_22_23_dated_17_07_2026.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1828,7 +1818,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1840,7 +1830,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/sam_question_paper.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1852,7 +1842,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/RTI%20Related%20Information-60%20Days.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1864,7 +1854,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/Examination-Links.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1876,7 +1866,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13021",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1888,7 +1878,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=82",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1900,7 +1890,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13024",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1912,7 +1902,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13036",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1924,7 +1914,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13037",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1936,7 +1926,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13040",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1948,7 +1938,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13045",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1960,7 +1950,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=135",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1972,7 +1962,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=76",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1984,7 +1974,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=75",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -1996,7 +1986,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13029",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2008,7 +1998,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13030",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2020,7 +2010,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=62",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2032,7 +2022,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=134",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2044,7 +2034,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=140",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2056,7 +2046,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=66",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2068,7 +2058,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=40",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2080,7 +2070,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=118",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2092,7 +2082,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13032",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2104,7 +2094,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13020",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2116,7 +2106,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=61",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2128,7 +2118,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13033",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2140,7 +2130,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13038",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2152,7 +2142,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13026",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2164,7 +2154,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13025",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2176,7 +2166,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=119",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2188,7 +2178,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13031",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2200,7 +2190,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13044",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2212,7 +2202,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13043",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2224,7 +2214,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13039",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2236,7 +2226,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13041",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2248,7 +2238,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13042",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2260,7 +2250,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13035",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2272,7 +2262,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=99",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2284,7 +2274,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=39",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2296,7 +2286,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13028",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2308,7 +2298,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=120",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2320,7 +2310,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=133",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2332,7 +2322,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/exam_files.php?id=51",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2344,7 +2334,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/Results.php",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2356,7 +2346,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.jpsc.gov.in/",
     "notificationUrl": "https://www.jpsc.gov.in/data/jharkhand%20gazette_29_11_2023.pdf",
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
@@ -2368,7 +2358,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/answerkey_omrexams",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2380,7 +2370,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/answerkey_onlineexams",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2392,7 +2382,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/examinations",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2404,7 +2394,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2416,7 +2406,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/interviews",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2428,7 +2418,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2440,7 +2430,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -2452,7 +2442,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/otv-schedule-and-driving-test",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2464,7 +2454,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/procedure-interview-date-change-requests",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2476,7 +2466,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/psc-examination-updates",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2488,7 +2478,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/question-paper-descriptive-exam",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2500,7 +2490,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/proforma-reporting-vacancies",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2512,7 +2502,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.keralapsc.gov.in/",
     "notificationUrl": "https://www.keralapsc.gov.in/selection-pending-want",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
@@ -2524,7 +2514,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Insurance",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://licindia.in/careers",
     "notificationUrl": "https://licindia.in/engagement-of-chief-financial-officer-on-contract-basis",
     "description": "Detected automatically from the registered official LIC source. The original authority notice remains the controlling source."
@@ -2536,7 +2526,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Insurance",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://licindia.in/careers",
     "notificationUrl": "https://licindia.in/recruitment-of-aao-generalists/-specialists/-assistant-engineers-2025",
     "description": "Detected automatically from the registered official LIC source. The original authority notice remains the controlling source."
@@ -2548,7 +2538,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101415240.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2560,7 +2550,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26120914290.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2572,7 +2562,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101218290.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2584,7 +2574,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/final-results.html",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2596,7 +2586,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26102816560.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2608,7 +2598,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/AE_Exam%20Schedule.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2620,7 +2610,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/Reschedule_notification_US_L_2026.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2632,7 +2622,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/CE-I.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2644,7 +2634,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/CE-II.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2656,7 +2646,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/EE-I.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2668,7 +2658,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/EE-II.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2680,7 +2670,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/GAT_CE.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2692,7 +2682,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/GAT_EE.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2704,7 +2694,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101719080_A_I.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2716,7 +2706,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101719080_A_II.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2728,7 +2718,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101719080_A_III.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2740,7 +2730,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/Recruitment_Advertisement.html",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2752,7 +2742,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/Reschedule%20of%20AE_%20Examination.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2764,7 +2754,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101218280.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2776,7 +2766,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/ans-key.html",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2788,7 +2778,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26120914291.pdf",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2800,7 +2790,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/written-results.html",
     "description": "Detected automatically from the registered official Manipur Public Service Commission source. The original authority notice remains the controlling source."
@@ -2812,7 +2802,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261013881045664.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2824,7 +2814,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202609021737158592.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2836,7 +2826,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/20260915112025817.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2848,7 +2838,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611171489708965.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2860,7 +2850,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261209806189493.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2872,7 +2862,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151192074765.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2884,21 +2874,21 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/07/20260724123467025.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-mcc-cbc99ef2cfdc19c5",
-    "title": "d of UG Counselling 2026 Advisory regarding Fake Notice Notice for weeding out of candidates 2026 NRI LIST OF ELIGIBLE CANDIDATES FOR UG ROUND -3 (2026-27) View More <div class=\"gen-lis",
+    "id": "auto-mcc-06d052f151722f6d",
+    "title": "Final allotment Result for Second Stray Vacancy Round of ug counselling 2026 for MBBS",
     "organization": "Medical Counselling Committee",
     "category": "Medical Counselling",
-    "stage": "Notice",
+    "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
-    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/20260927261931081.pdf",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261215976763153.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -2908,9 +2898,21 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610201457709919.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-5ef1159b0c8e06ba",
+    "title": "Final Allotment result for UG Round 3 Counselling.",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-15",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610011801857474.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -2920,7 +2922,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611201307325403.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2932,7 +2934,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261106180438958.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2944,7 +2946,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261208336178385.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2956,7 +2958,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://mcc.nic.in/current-events-ug/",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -2968,7 +2970,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609051813548838.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2980,7 +2982,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611021519458016.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -2992,7 +2994,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608061675142912.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3004,7 +3006,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261209782083100.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3016,7 +3018,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608141592696463.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3028,7 +3030,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610111791771012.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3040,7 +3042,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608051942691679.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3052,7 +3054,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/07/202608012029012861.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3064,7 +3066,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609021464466406.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3076,7 +3078,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260810312474969.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3088,7 +3090,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608074338168.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3100,7 +3102,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608311616607269.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3112,7 +3114,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/20260917396520905.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3124,7 +3126,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/2026091226099004.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3136,21 +3138,9 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260831122067952.pdf",
-    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-mcc-1d74af01dde92f84",
-    "title": "Notice for Revised Provisional Result for UG Counselling for Second Stray Vacancy Round of UG Counselling-2026 for MBBS",
-    "organization": "Medical Counselling Committee",
-    "category": "Medical Counselling",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://mcc.nic.in/current-events-ug/",
-    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/2026121481162412.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -3160,7 +3150,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260824240501293.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3172,7 +3162,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609131686896352.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3184,7 +3174,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608172008623120.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3196,7 +3186,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261015721838974.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3208,7 +3198,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611041824117899.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3220,7 +3210,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608071497344176.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3232,7 +3222,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260803759184231.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3244,7 +3234,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/20260918726374935.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3256,7 +3246,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610101929874945.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3268,9 +3258,21 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608071081521931.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-e45397a83734336a",
+    "title": "NOTICE REGARDING REMOVAL OF ONE (01) MBBS SEAT UNDER SC CATEGORY OF SHILLONG MEDICAL COLLEGE FROM THE SEAT MATRIX OF SECOND STRAY VACANCY ROUND OF UG COUNSELLING 2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-15",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261215427953018.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -3280,7 +3282,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260831573023631.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3292,7 +3294,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://mcc.nic.in/registration-for-the-second-stray-vacancy-round-of-ug-counselling-2026-for-mbbs-is-now-available/",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3304,7 +3306,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260823414136482.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3316,21 +3318,9 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/202608191035699529.pdf",
-    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-mcc-e6940d2f82649ebf",
-    "title": "Revised Provisional allotment Result for Second Stray Vacancy Round of UG Counselling-2026 for MBBS",
-    "organization": "Medical Counselling Committee",
-    "category": "Medical Counselling",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://mcc.nic.in/current-events-ug/",
-    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261214116187454.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -3340,7 +3330,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611171943465244.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3352,7 +3342,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261116175397022.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3364,7 +3354,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612081617722249.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3376,7 +3366,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261102860443934.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3388,7 +3378,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261102817404741.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3400,21 +3390,9 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://mcc.nic.in/the-final-allotment-result-for-ug-round-6-is-now-available-candidates-may-download-their-allotment-letters-and-report-to-their-respective-allotted-colleges-as-per-the-prescribed-schedule/",
-    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-mcc-6e30c05b865fa942",
-    "title": "The RESET Registration option for Second Stray Round of UG Counselling 2026 is active now and is available upto 12:00 Noon of 13.12.2026",
-    "organization": "Medical Counselling Committee",
-    "category": "Medical Counselling",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://mcc.nic.in/current-events-ug/",
-    "notificationUrl": "https://mcc.nic.in/the-reset-registration-option-for-second-stray-round-of-ug-counselling-2026-is-active-now-and-is-available-upto-1200-noon-of-13-12-2026/",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -3424,7 +3402,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://mcc.nic.in/the-result-for-the-ss-special-stray-vacancy-round-will-be-available-tomorrow-i-e-01-10-2026/",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3436,7 +3414,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Medical Counselling",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609151605377053.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
@@ -3448,22 +3426,22 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-meghalaya-psc-8f26295d568dcbae",
-    "title": "Consequent upom receipt of request for the extension of trhe last date for receiving applications for the post of Assistant Research Officer in Finance (Economic Affairs) Department appearing at Post Code 02 of Advertisement. No. 01/2026-2027 dtd 12th November, 2026 vide L.No. FEA.34/90/190 dtd 04.12.2026 from the Secretary to the Govt. of Meghalaya, Finance (Economic Affairs) Department, the last date for receiving of applications for the above mentioned post has been extended to 12.01.2027.",
+    "title": "Consequent upon receipt of request for the extension of the last date for receiving applications for the post of Assistant Research Officer in Finance (Economic Affairs) Department appearing at Post Code 02 of Advertisement. No. 01/2026-2027 dtd 12th November, 2026 vide L.No. FEA.34/90/190 dtd 04.12.2026 from the Secretary to the Govt. of Meghalaya, Finance (Economic Affairs) Department, the last date for receiving of applications for the above mentioned post has been extended to 12.01.2027.",
     "organization": "Meghalaya Public Service Commission",
     "category": "State Government",
-    "stage": "Recruitment",
+    "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf",
-    "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
+    "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
   },
   {
     "id": "auto-meghalaya-psc-d1fb1f451ae638a0",
@@ -3472,21 +3450,9 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice02May2025a.pdf",
-    "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-meghalaya-psc-40a8574496d129ad",
-    "title": "CORRIGENDUM PUBLIC NOTICE In continuation to this Office Advertisement No.MPSC/Advt No.16/Pt-1/2025, Dated Shillong, the 15th July, 2025, for the post of Typist in various Heads of Department appearing at Post Code 01, total no. of vacancies and Category-wise No. of Posts now stands and may be read as:­",
-    "organization": "Meghalaya Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://mpsc.meghalaya.gov.in/",
-    "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice30Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3496,7 +3462,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3508,7 +3474,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice26June2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3520,7 +3486,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/coradd.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3532,7 +3498,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -3544,7 +3510,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -3556,7 +3522,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice12Nov2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3568,7 +3534,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice28July2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3580,7 +3546,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice09Oct2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3592,7 +3558,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24July2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3604,7 +3570,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice01Dec2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3616,7 +3582,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice26May2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3628,7 +3594,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice02Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3640,7 +3606,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice30Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3652,7 +3618,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice03Nov2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3664,7 +3630,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3676,7 +3642,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice04June2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3688,7 +3654,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice17June2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3700,7 +3666,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice30May2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3712,7 +3678,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice09Feb2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3724,7 +3690,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice02June2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3736,7 +3702,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice17Feb2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3748,7 +3714,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice20June2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3760,7 +3726,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice21Oct2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3772,7 +3738,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice16May2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3784,7 +3750,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice14Mar2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3796,7 +3762,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24April2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3808,7 +3774,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice06April2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3820,7 +3786,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice12June2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3832,7 +3798,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice16Sept2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3844,7 +3810,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice02June2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3856,7 +3822,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice25Nov2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3868,7 +3834,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice22April2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3880,7 +3846,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice03Dec2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3892,7 +3858,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notify/Notice26June2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3904,7 +3870,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-ak.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3916,7 +3882,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-pi.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3928,7 +3894,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-st.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3940,7 +3906,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-viewmarks.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3952,7 +3918,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
@@ -3964,7 +3930,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice25Aug2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3976,7 +3942,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Nov2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -3988,7 +3954,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4000,7 +3966,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice25Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4012,7 +3978,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice14Aug2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4024,7 +3990,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice07Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4036,7 +4002,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4048,7 +4014,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice05Nov2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4060,7 +4026,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice09Jan2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4072,7 +4038,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice28April2026b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4084,7 +4050,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice10Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4096,7 +4062,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice02Dec2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4108,7 +4074,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice28April2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4120,7 +4086,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice16Oct2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4132,7 +4098,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice26Mar2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4144,7 +4110,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice12Mar2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4156,7 +4122,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11April2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4168,7 +4134,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice05August2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4180,7 +4146,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice09Jan2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4192,7 +4158,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice17Dec2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4204,7 +4170,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24June2026b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4216,7 +4182,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24June2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4228,7 +4194,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice20Jun2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4240,7 +4206,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice13May2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4252,7 +4218,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice29May2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4264,7 +4230,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice07Feb2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4276,7 +4242,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice07Feb2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4288,7 +4254,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Feb2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4300,7 +4266,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice28Jan2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4312,7 +4278,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice05Mar2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4324,7 +4290,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice02May2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4336,7 +4302,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24Oct2024b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4348,7 +4314,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice16Oct2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4360,7 +4326,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice05Sep2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4372,7 +4338,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice09Sep2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4384,7 +4350,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11Aug2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4396,7 +4362,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11Aug2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4408,7 +4374,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice13Aug2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4420,7 +4386,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice25Aug2025b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4432,7 +4398,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice06August2024.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4444,7 +4410,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24Oct2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4456,7 +4422,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice19Nov2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4468,7 +4434,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice30Aug2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4480,7 +4446,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice28Jan2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4492,7 +4458,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice21Feb2024b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4504,7 +4470,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Jan2024c.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4516,7 +4482,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice15Jan2024b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4528,9 +4494,21 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice04Jun2024a.pdf",
+    "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-meghalaya-psc-f032391f5bb1174d",
+    "title": "PROGRAMME OF PERSONAL INTERVIEW Lower Division Assistant under the Heads of Department [July 2025]",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-15",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -4540,7 +4518,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Aug2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4552,7 +4530,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice23July2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4564,7 +4542,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice17Aug2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4576,7 +4554,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice24June2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4588,7 +4566,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice14Jun2024b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4600,7 +4578,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice03Jun2024c.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4612,7 +4590,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice22Feb2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4624,7 +4602,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice27Feb2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4636,7 +4614,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice26Jun2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4648,7 +4626,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice19Aug2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4660,7 +4638,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Mar2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4672,7 +4650,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice17Dec2024b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4684,7 +4662,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice05Feb2024b.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4696,7 +4674,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice09April2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4708,7 +4686,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programmes-actual.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4720,7 +4698,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/result_interview.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4732,7 +4710,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/result_screening.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4744,7 +4722,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/stages_of_recruitment.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4756,7 +4734,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice13Aug2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4768,7 +4746,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice17Sep2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4780,7 +4758,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice31Aug2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4792,7 +4770,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice26Nov2026a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4804,7 +4782,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice20Aug2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4816,7 +4794,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice21Jan2025a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4828,7 +4806,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Jan2024a.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4840,7 +4818,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programmes-tentative.html",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4852,7 +4830,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice14Nov2025c.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
@@ -4864,7 +4842,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/168371302965014",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4876,7 +4854,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/168491874522623",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4888,7 +4866,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171317888830995",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4900,7 +4878,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/170245427865623",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4912,7 +4890,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177850200769543",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4924,7 +4902,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177909945289247",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4936,7 +4914,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/168302531322268",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4948,7 +4926,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174584003729942",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4960,7 +4938,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171568057095717",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4972,7 +4950,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171395215545572",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4984,7 +4962,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178368103842856",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -4996,7 +4974,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178411279766959",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5008,7 +4986,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171446854113705",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5020,7 +4998,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174401590798216",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5032,7 +5010,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171162070074720",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5044,7 +5022,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171843559598873",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5056,7 +5034,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172725907881402",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5068,7 +5046,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174955509092847",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5080,7 +5058,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172656164695523",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5092,7 +5070,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178713486224731",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5104,7 +5082,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169295649178276",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5116,7 +5094,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169580509742005",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5128,7 +5106,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169477634427400",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5140,7 +5118,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178237788571003",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5152,7 +5130,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177745594534313",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5164,7 +5142,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/176163778915978",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5176,7 +5154,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169520802383606",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5188,7 +5166,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172898115057268",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5200,7 +5178,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172293613246394",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5212,7 +5190,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172059547464598",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5224,7 +5202,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169726681741655",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5236,7 +5214,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178220678670542",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5248,7 +5226,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177987018856670",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5260,7 +5238,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/173079457275074",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5272,7 +5250,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172828840484106",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5284,7 +5262,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171212046567142",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5296,7 +5274,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171999051054039",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5308,7 +5286,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171334595659625",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5320,7 +5298,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171168490842193",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5332,7 +5310,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178438090285416",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5344,7 +5322,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172129674447791",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5356,7 +5334,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172042947642869",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5368,7 +5346,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172077099798178",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5380,7 +5358,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171894916582988",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5392,7 +5370,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174712241226320",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5404,7 +5382,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169104479447275",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5416,7 +5394,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177019516662914",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5428,7 +5406,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174609049363286",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5440,7 +5418,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/results/179577187228084",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5452,7 +5430,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/services/ltd-dept/admit-card",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5464,7 +5442,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/services/marksheet/ltd-exam",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5476,7 +5454,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/notification/179577365138572",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5488,7 +5466,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/notification",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5500,7 +5478,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/applicant/otr",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5512,7 +5490,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/results",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5524,7 +5502,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/routines/179628636652917",
     "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
@@ -5536,7 +5514,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Government Jobs",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ncs.gov.in/devPortalList",
     "notificationUrl": "https://ncs.gov.in/assets/pdf/Employer%20registration%20flowchart%201.pdf",
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source."
@@ -5548,7 +5526,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Government Jobs",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ncs.gov.in/devPortalList",
     "notificationUrl": "https://ncs.gov.in/assets/pdf/Indian%20Staffing%20Federation%20(ISF%20Registration%20Flow).pdf",
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source."
@@ -5560,7 +5538,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Government Jobs",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ncs.gov.in/devPortalList",
     "notificationUrl": "https://ncs.gov.in/devPortalList",
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5572,7 +5550,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Government Jobs",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ncs.gov.in/devPortalList",
     "notificationUrl": "https://ncs.gov.in/assets/pdf/Jobseeker%20registration%20flowchart%201.pdf",
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source."
@@ -5584,7 +5562,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Government Jobs",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ncs.gov.in/devPortalList",
     "notificationUrl": "https://ncs.gov.in/devPortalList",
     "description": "Detected automatically from the registered official National Career Service source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5596,273 +5574,261 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Government Directory",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.india.gov.in/directory/public-utilities",
     "notificationUrl": "https://www.india.gov.in/directory/public-utilities",
     "description": "Detected automatically from the registered official National Portal of India source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
   },
   {
     "id": "auto-nta-8527b76d95ea27ca",
-    "title": "_centre\">35 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026 Read More 36",
+    "title": "_centre\">36 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026 Read More 37",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261117205801.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-495380d8cda47681",
-    "title": "> Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027 Read More 5",
+    "title": "> Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027 Read More 6",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-8df5116127893951",
-    "title": "10 Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More 11",
+    "title": "11 Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More 12",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261205140749.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-c86a1e5b35bc15a1",
-    "title": "13 Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg",
+    "title": "14 Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-9befc16dac1c6c67",
-    "title": "17 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More 18",
+    "title": "18 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More 19",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-4b10aaa0196bb906",
-    "title": "24 Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination Read More 25",
+    "title": "25 Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination Read More 26",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261127225543.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-6ad79eb5bb0d3247",
-    "title": "25 Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg",
+    "title": "26 Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261127125048.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-e4d9bb1d5e1a912b",
-    "title": "28 Advance Intimation of Examination City for UGC-NET December 2026 – reg",
+    "title": "29 Advance Intimation of Examination City for UGC-NET December 2026 – reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261125231704.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-181f648e99a7964e",
-    "title": "34 Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg",
+    "title": "35 Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261119125453.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-9942578aa452b9f6",
-    "title": "37 Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 Read More 38",
+    "title": "38 Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 Read More 39",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261114165715.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-3e9d3cbe61c9ab87",
-    "title": "38 Publication of Vacancy Notification for Various Posts in the NTA Read More 39",
+    "title": "39 Publication of Vacancy Notification for Various Posts in the NTA Read More 40",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261120110558.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-2a7cb614bb5d09a3",
-    "title": "47 Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026 Read More 48",
+    "title": "48 Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026 Read More 49",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261105175642.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
   },
   {
     "id": "auto-nta-0732eca1414da4f1",
-    "title": "48 Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg",
+    "title": "49 Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261103151121.PDF",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-nta-58d991432212334e",
-    "title": "5 Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027 Read More 46",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
-  },
-  {
     "id": "auto-nta-1ceec76c3c541bf8",
-    "title": "50 Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026 Read More 51",
+    "title": "51 Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026 Read More 52",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261102150155.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-9c65b5007891feea",
-    "title": "51 Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg",
+    "title": "52 Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261101103301.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-abb6913a2dcd4782",
-    "title": "54 Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) Read More 55",
+    "title": "55 Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) Read More 56",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261028220547.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-82b80faa40bf3f6c",
-    "title": "55 Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg",
+    "title": "56 Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261027235155.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
   },
   {
     "id": "auto-nta-c5cece8921addc4f",
-    "title": "57 Revised Examination Calender-Reg Read More 58",
+    "title": "58 Revised Examination Calender-Reg Read More 59",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261026114247.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-b2c5d24f752778a1",
-    "title": "58 Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg",
+    "title": "59 Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261024220013.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-nta-d4c35eb8d5a31b48",
-    "title": "64 Vacancy Notification for Librarian - Administration Read More 65",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261007204855.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-nta-d3ff4f5f106a48ae",
-    "title": "65 Correction in Particulars of the Online Application Form of Rashtriya Indian Military College Entrance Examination (RIMCEE) Read More 66",
+    "id": "auto-nta-58d991432212334e",
+    "title": "6 Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027 Read More 47",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261007203421.pdf",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nta-d4c35eb8d5a31b48",
+    "title": "65 Vacancy Notification for Librarian - Administration Read More 66",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-15",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261007204855.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
@@ -5872,7 +5838,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public-notice-for-advance-city-intimation-of-ugc-net-june-202529-june-2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -5884,7 +5850,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5896,7 +5862,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5908,7 +5874,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5920,7 +5886,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5932,7 +5898,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5944,7 +5910,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5956,7 +5922,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5968,7 +5934,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5980,7 +5946,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -5992,7 +5958,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
@@ -6004,7 +5970,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
@@ -6016,7 +5982,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://www.nta.ac.in/ContactUs",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6028,7 +5994,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://www.nta.ac.in/PC",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6040,7 +6006,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6052,7 +6018,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6064,7 +6030,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6076,7 +6042,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6088,7 +6054,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6100,7 +6066,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public-notice-for-correction-in-particulars-in-ugc-net-june-2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6112,19 +6078,19 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261208203717.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-c020937178ce032b",
-    "title": "d class=\"align_centre\">62 Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg Read More 63",
+    "title": "d class=\"align_centre\">63 Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg Read More 64",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261008212430.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6136,7 +6102,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/press_release_ugc_net_june_2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6148,7 +6114,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6160,7 +6126,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public_noticeanswer_key_challengeugc_net_june_2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6172,7 +6138,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6184,19 +6150,19 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
   },
   {
     "id": "auto-nta-cb61b17aa11a3ea1",
-    "title": "entre\">44 Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg",
+    "title": "entre\">45 Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261107122142.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6208,7 +6174,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6220,7 +6186,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public-notice-for-schedule-of-ugc-net-june-2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6232,7 +6198,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6244,7 +6210,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261209155656.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6256,7 +6222,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
@@ -6268,7 +6234,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public-notice-for-extension-of-dates-for-ugc-net-june-2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6280,7 +6246,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6292,7 +6258,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6304,7 +6270,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6316,7 +6282,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6328,7 +6294,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6340,31 +6306,31 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261125175249.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-1f97bb1ce600ee81",
-    "title": "Inviting Online Application for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 42",
+    "title": "Inviting Online Application for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 43",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261107190824.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-fd2a6793a0779ac5",
-    "title": "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 41",
+    "title": "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 42",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261107190901.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6376,7 +6342,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6388,7 +6354,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6400,7 +6366,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6412,7 +6378,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261130194535.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6424,7 +6390,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261130194632.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6436,7 +6402,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261130194711.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6448,7 +6414,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6460,7 +6426,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261016183525.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6472,7 +6438,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6484,7 +6450,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6496,7 +6462,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6508,31 +6474,31 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://jeemain.nta.nic.in/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-0e22393849db9e18",
-    "title": "lign_centre\">12 Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg",
+    "title": "lign_centre\">13 Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261202191413.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
   },
   {
     "id": "auto-nta-ea1a8f3ef2a46d2e",
-    "title": "n_centre\">27 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg",
+    "title": "n_centre\">28 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261126182327.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6544,7 +6510,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://www.nta.ac.in/ExamResult",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6556,7 +6522,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://www.nta.ac.in/examresult",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6568,7 +6534,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6580,7 +6546,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6592,7 +6558,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6604,7 +6570,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261008083141.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6616,7 +6582,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261009123259.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6628,7 +6594,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261027133408.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6640,7 +6606,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261030202143.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6652,7 +6618,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261031153254.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6664,7 +6630,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261103113641.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6676,7 +6642,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261106103320.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6688,7 +6654,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261107140457.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6700,7 +6666,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261107140555.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6712,7 +6678,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261110115638.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6724,7 +6690,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261114192445.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6736,7 +6702,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261120160752.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6748,7 +6714,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261120161527.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6760,7 +6726,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261123210726.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6772,7 +6738,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261125203042.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6784,7 +6750,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261130122913.PDF",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6796,7 +6762,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6808,7 +6774,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261201132332.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6820,7 +6786,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6832,7 +6798,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261202151527.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6844,7 +6810,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261205124428.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6856,7 +6822,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6868,7 +6834,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6880,7 +6846,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261209113544.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6892,7 +6858,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6904,9 +6870,21 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nta-f5e975c09ad3a87d",
+    "title": "Notice 20261214205920",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-15",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261214205920.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
@@ -6916,7 +6894,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6928,7 +6906,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://jobs.nta.ac.in/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6940,7 +6918,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/NTA_Corrigendum_Duplicate_Scorecard.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -6952,7 +6930,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6964,7 +6942,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6976,7 +6954,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -6988,7 +6966,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/NTARegistrationandMOA.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7000,7 +6978,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7012,7 +6990,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7024,7 +7002,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public-notice-opening-of-the-online-portal-for-submission-of-online-application-form-for-ugc-net-june-2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7036,7 +7014,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261126205025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7048,7 +7026,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261128230042.PDF",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7060,7 +7038,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7072,7 +7050,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7084,7 +7062,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7096,7 +7074,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7108,7 +7086,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7120,7 +7098,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7132,7 +7110,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7144,7 +7122,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://neet.nta.nic.in/Webinfo",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7156,7 +7134,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7168,7 +7146,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7180,7 +7158,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7192,7 +7170,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7204,7 +7182,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7216,7 +7194,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7228,7 +7206,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7240,7 +7218,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7252,7 +7230,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7264,7 +7242,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7276,7 +7254,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://jeemain.nta.nic.in/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7288,7 +7266,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7300,7 +7278,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7312,7 +7290,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7324,7 +7302,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://ao.nta.ac.in/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7336,7 +7314,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7348,7 +7326,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7360,7 +7338,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7372,7 +7350,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://neet.nta.nic.in/document-category/neetug-2025-public-notices/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7384,7 +7362,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7396,7 +7374,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7408,7 +7386,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7420,7 +7398,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://cbtc.nta.ac.in/ypro",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7432,7 +7410,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7444,7 +7422,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://tpcsr.nta.ac.in/",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7456,7 +7434,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://cbtc.nta.ac.in/observer",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7468,19 +7446,19 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://www.nta.ac.in/cuetexam",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-c9c72e87f73929e8",
-    "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More 4",
+    "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More 5",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7492,7 +7470,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/public-notice-for-admit-card-of-ugc-net-june-202527-june-2025.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7504,7 +7482,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7516,7 +7494,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7528,7 +7506,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "http://www.nta.ac.in/AdmitCard",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7540,7 +7518,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7552,7 +7530,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7564,7 +7542,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7576,7 +7554,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7588,7 +7566,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7600,7 +7578,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/images/ugc_net_exam_june_2025_subjectcategory_wise_cutoff_marks.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7612,7 +7590,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/AnswerKey.html",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7624,7 +7602,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/AnswerKey_june2025.html",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
@@ -7636,7 +7614,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Entrance / Eligibility",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -7648,7 +7626,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.nhpcindia.com/welcome/job",
     "notificationUrl": "https://www.nhpcindia.com/assests/pzi_public/pdf_link/65d861a2a730d.pdf",
     "description": "Detected automatically from the registered official NHPC source. The original authority notice remains the controlling source."
@@ -7660,7 +7638,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Science & Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
     "notificationUrl": "https://www.npcil.nic.in/WriteReadData/userfiles/file/Shortlisted_Candidates_ST_TN_14052026_01.pdf",
     "description": "Detected automatically from the registered official NPCIL source. The original authority notice remains the controlling source."
@@ -7672,7 +7650,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Science & Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
     "notificationUrl": "https://www.npcil.nic.in/WriteReadData/userfiles/file/ST_SA_Shortlist_20042026.pdf",
     "description": "Detected automatically from the registered official NPCIL source. The original authority notice remains the controlling source."
@@ -7684,7 +7662,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Science & Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
     "notificationUrl": "https://www.npcil.nic.in/WriteReadData/userfiles/file/Cut_Off_ST_TN_08062026_01.pdf",
     "description": "Detected automatically from the registered official NPCIL source. The original authority notice remains the controlling source."
@@ -7696,7 +7674,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Science & Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
     "notificationUrl": "https://www.npcil.nic.in/WriteReadData/userfiles/file/Selected_Candidates_ST_TN_08062026_01.pdf",
     "description": "Detected automatically from the registered official NPCIL source. The original authority notice remains the controlling source."
@@ -7708,7 +7686,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Science & Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
     "notificationUrl": "https://www.npcil.nic.in/WriteReadData/userfiles/file/Corrigendum_22052026_01.pdf",
     "description": "Detected automatically from the registered official NPCIL source. The original authority notice remains the controlling source."
@@ -7720,7 +7698,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Science & Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
     "notificationUrl": "https://www.npcil.nic.in/WriteReadData/userfiles/file/Advt_ET_08102026_01.pdf",
     "description": "Detected automatically from the registered official NPCIL source. The original authority notice remains the controlling source."
@@ -7732,7 +7710,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-CESC.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7744,7 +7722,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-HESCOM.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7756,7 +7734,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-dtd-04-02-2021-to-UPPCL.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7768,7 +7746,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-HESCOM.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7780,7 +7758,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-CESC-orp.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7792,7 +7770,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Sikkim.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7804,7 +7782,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-JandK-dtd-22-02-2020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7816,7 +7794,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Darlipalli-Tariff-Petition-based-on-anticipated-Cod-of-Unit-I.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7828,7 +7806,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/GRIDCO.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7840,7 +7818,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Puducherry-Deferment-letter-to-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7852,7 +7830,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-UP-dtd-22-02-2020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7864,7 +7842,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Tanda_English%20Hindi%20_8x13.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7876,7 +7854,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Tanda%20Notice%20Hindi.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7888,7 +7866,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-Andhra-Pradesh.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7900,7 +7878,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://www.ntpc.co.in/sites/default/files/downloads/CMD-rectt-color-16x13-eng.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7912,7 +7890,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Telangana-Deferment-letter-to-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7924,7 +7902,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Director%20HR%20PESB_0.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7936,7 +7914,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_2.Form-14%20Singrauli_Eng_Dec_18_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7948,7 +7926,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-Puducherry.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7960,7 +7938,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/CESC-Deferment-letter-to-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7972,7 +7950,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Appointment%20to%20the%20Post%20of%20CMD.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7984,7 +7962,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-Jharkhand-JBVNL-08-01-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -7996,7 +7974,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-Sikkim.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8008,7 +7986,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Jharkhand-Regulation-Notice-22-02-2019.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8020,7 +7998,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_Dadri-I_Hindi_8x14_Dec_24_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8032,7 +8010,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC-Regulation-Notice-to-J%26K-07-01-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8044,7 +8022,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_1.Form-14%20Unchahar-IV_Eng%20%26%20Hindi_Dec_18_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8056,7 +8034,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Scanned-image_18-02-2019-141315.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8068,7 +8046,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_3.Form-14%20Faridabad_Eng%20%26%20Hindi_Dec_18_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8080,7 +8058,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_Dadri-I_Eng_8x14_Dec_24_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8092,7 +8070,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_Anta%20GPS_Hindi_8x17_Dec_24_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8104,7 +8082,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Mizoram-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8116,7 +8094,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-CESCOrp-07-01-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8128,7 +8106,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-Karnataka.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8140,7 +8118,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Assam-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8152,7 +8130,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-Puducherry-07-01-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8164,7 +8142,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-HESCOM-07-01-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8176,7 +8154,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Manipur-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8188,7 +8166,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_Unchahar-III_Hindi_8x19_Dec_24_2024.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8200,7 +8178,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC-Regulation-Notice-dtd-04-02-2021-to-J-K.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8212,7 +8190,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Manipur.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8224,7 +8202,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Unchahar%20Notice%20Eng.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8236,7 +8214,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-TANGEDCO.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8248,7 +8226,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-Uttarakhand-dtd-22-02-2020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8260,7 +8238,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-puducherry-250220.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8272,7 +8250,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-deferment-UPPCL-07032020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8284,7 +8262,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/BYPL-Regulation-Notice-25-02-0220.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8296,7 +8274,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/kudgi2019-24-petition-final.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8308,7 +8286,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC_Unchahar-III_Eng_8x19_Dec_24_2024_0.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8320,7 +8298,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Koldam-2019-24-Tariff-Petition.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8332,7 +8310,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Sikkim-Regulation-Notice-dt-11-02-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8344,7 +8322,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-deferment-UPCL-07-03-2020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8356,7 +8334,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-TELANGANA.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8368,7 +8346,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Final%20petition%20Telangana_compressed%281%29-compressed.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8380,7 +8358,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/FinalTTPS2019-24CERCfiled.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8392,7 +8370,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/FSTPS%20I%20%26%20II%20Final%202024-%202029_SIGNED.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8404,7 +8382,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/GESCOM-Deferment-letter-to-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8416,7 +8394,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/HESCOM-Deferment-letter-to-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8428,7 +8406,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/KSEBL-Deferment-letter-to-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8440,7 +8418,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Sikkim-regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8452,7 +8430,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Tanda%20Notice%20Eng.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8464,7 +8442,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/index.php/notice-security-holders",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8476,7 +8454,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/NTPC-Recruitment-Ad.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8488,7 +8466,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/index.php/media/advertisements",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8500,7 +8478,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/index.php/recruitment-system-ntpc",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8512,7 +8490,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-deferment-JKPDD-07032020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8524,7 +8502,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-Kerela.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8536,7 +8514,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-Telangana-DISCOMs.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8548,7 +8526,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Signed%20Revised%20Final%20Tanda-II%20BESS%20petition.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8560,7 +8538,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/GRIDCO-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8572,7 +8550,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/South-Bihar-Regulation-Notice.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8584,7 +8562,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-to-MP-4Feb-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8596,7 +8574,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-deferment-BYPL-07032020.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8608,7 +8586,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-Notice-UPPCL-22-10-2021.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8620,7 +8598,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-GESCOM.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
@@ -8632,7 +8610,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.opsc.gov.in/",
     "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=MeNGKau42B9VX4Nn6oZfXA==",
     "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
@@ -8644,7 +8622,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.opsc.gov.in/",
     "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=5b9HSNplj2JDUafP+k7rrg==",
     "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
@@ -8656,7 +8634,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.opsc.gov.in/",
     "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
     "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
@@ -8668,7 +8646,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.opsc.gov.in/",
     "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=8zxSBRLoU4YlFzqaEDuEzw==",
     "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
@@ -8680,7 +8658,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2039480&assetClassPK=2039476",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8692,7 +8670,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=70786478&assetClassPK=70786472",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8704,7 +8682,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=4796233&assetClassPK=4796228",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8716,7 +8694,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2598805&assetClassPK=2598800",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8728,7 +8706,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3243244&assetClassPK=3243239",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8740,7 +8718,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=6551655&assetClassPK=6551650",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8752,7 +8730,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -8764,7 +8742,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2060500&assetClassPK=2060496",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8776,7 +8754,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2590799&assetClassPK=2590794",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8788,7 +8766,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3241712&assetClassPK=3241707",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8800,7 +8778,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=6935504&assetClassPK=6935399",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8812,7 +8790,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=71564087&assetClassPK=71564082",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8824,7 +8802,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=22742565&assetClassPK=22742558",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8836,7 +8814,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=68666079&assetClassPK=68666074",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8848,7 +8826,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=62498009&assetClassPK=62498004",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8860,7 +8838,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3239392&assetClassPK=3239387",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8872,7 +8850,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=63937001&assetClassPK=63936996",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8884,7 +8862,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=54420549&assetClassPK=54420544",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8896,7 +8874,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=68621943&assetClassPK=68621938",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8908,7 +8886,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -8920,7 +8898,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=85961408&assetClassPK=85961403",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8932,7 +8910,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -8944,7 +8922,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2063876&assetClassPK=2063872",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8956,7 +8934,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2065098&assetClassPK=2065094",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8968,7 +8946,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2063275&assetClassPK=2063271",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8980,7 +8958,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://ongcindia.com/web/eng/career/why-work-with-ongc/employee-engagement",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -8992,7 +8970,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=78998340&assetClassPK=78998335",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9004,7 +8982,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2055806&assetClassPK=2055802",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9016,7 +8994,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3241278&assetClassPK=3241273",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9028,7 +9006,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2044143&assetClassPK=2044139",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9040,7 +9018,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2044722&assetClassPK=2044718",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9052,7 +9030,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=59504905&assetClassPK=59504800",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9064,7 +9042,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2053357&assetClassPK=2053353",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9076,7 +9054,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2044011&assetClassPK=2044007",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9088,7 +9066,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2052708&assetClassPK=2052704",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9100,7 +9078,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=54106530&assetClassPK=54106525",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9112,7 +9090,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=74305788&assetClassPK=74305782",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9124,7 +9102,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2053980&assetClassPK=2053976",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9136,7 +9114,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2043950&assetClassPK=2043946",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9148,7 +9126,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2055977&assetClassPK=2055973",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9160,7 +9138,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=8219394&assetClassPK=8219389",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9172,7 +9150,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2659189&assetClassPK=2659183",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9184,7 +9162,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2743408&assetClassPK=2743403",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9196,7 +9174,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2047727&assetClassPK=2047723",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9208,7 +9186,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2044179&assetClassPK=2044175",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9220,7 +9198,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=57717529&assetClassPK=57717524",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9232,7 +9210,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2043987&assetClassPK=2043983",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9244,7 +9222,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=64092599&assetClassPK=64092594",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9256,7 +9234,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=66854920&assetClassPK=66854915",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9268,7 +9246,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2034398&assetClassPK=2034394",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9280,7 +9258,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=85545687&assetClassPK=85545682",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9292,7 +9270,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2045306&assetClassPK=2045302",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9304,7 +9282,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=68113551&assetClassPK=68113546",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9316,7 +9294,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=64595569&assetClassPK=64595564",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9328,7 +9306,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=75919781&assetClassPK=75919776",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9340,7 +9318,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=8064080&assetClassPK=8064075",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Application status not confirmed automatically because no reliable closing date was extracted; check the official notice."
@@ -9352,7 +9330,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -9364,7 +9342,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=4732734&assetClassPK=4732729",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9376,7 +9354,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=4760509&assetClassPK=4760504",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9388,7 +9366,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=77815681&assetClassPK=77815676",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9400,7 +9378,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=69135323&assetClassPK=69135318",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9412,7 +9390,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=86767062&assetClassPK=86767057",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9424,7 +9402,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=72054824&assetClassPK=72054819",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9436,7 +9414,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2056657&assetClassPK=2056653",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9448,7 +9426,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=77985988&assetClassPK=77985983",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9460,7 +9438,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -9472,7 +9450,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -9484,7 +9462,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -9496,7 +9474,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -9508,7 +9486,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -9520,7 +9498,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=4037598&assetClassPK=4037593",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9532,7 +9510,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=13146662&assetClassPK=13146657",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9544,7 +9522,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=5162429&assetClassPK=5162424",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9556,7 +9534,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=4430324&assetClassPK=4430319",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9568,7 +9546,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://ongcindia.com/web/eng/csr/csr-check-list",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9580,7 +9558,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2064261&assetClassPK=2064257",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9592,7 +9570,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2060721&assetClassPK=2060717",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9604,7 +9582,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2062374&assetClassPK=2062370",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9616,7 +9594,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2062226&assetClassPK=2062222",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9628,7 +9606,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=5303543&assetClassPK=5303538",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9640,7 +9618,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=5560759&assetClassPK=5560754",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9652,7 +9630,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://ongcindia.com/web/eng/csr/indicative-list",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9664,7 +9642,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=69695130&assetClassPK=69695125",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9676,7 +9654,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://ongcindia.com/web/eng/career/recruitment-policy/recruitment-methodology",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9688,7 +9666,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2057145&assetClassPK=2057141",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9700,7 +9678,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3240919&assetClassPK=3240914",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9712,7 +9690,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2063263&assetClassPK=2063259",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9724,7 +9702,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2052085&assetClassPK=2052081",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9736,7 +9714,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2044095&assetClassPK=2044091",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9748,7 +9726,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2056161&assetClassPK=2056157",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9760,7 +9738,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3908792&assetClassPK=3908787",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9772,7 +9750,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=5666620&assetClassPK=5666615",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9784,7 +9762,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2053820&assetClassPK=2053816",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9796,7 +9774,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=84777603&assetClassPK=84777498",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9808,7 +9786,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2039998&assetClassPK=2039994",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9820,7 +9798,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2039285&assetClassPK=2039281",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9832,7 +9810,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=60924697&assetClassPK=60924692",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9844,7 +9822,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2036898&assetClassPK=2036894",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9856,7 +9834,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2036703&assetClassPK=2036699",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9868,7 +9846,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2064928&assetClassPK=2064924",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9880,7 +9858,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=5880289&assetClassPK=5880283",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9892,7 +9870,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2059184&assetClassPK=2059180",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9904,7 +9882,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2037199&assetClassPK=2037195",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9916,7 +9894,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3239803&assetClassPK=3239798",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9928,7 +9906,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2073941&assetClassPK=2073937",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9940,7 +9918,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=5855069&assetClassPK=5855064",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9952,7 +9930,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://ongcindia.com/web/eng/career/recruitment-policy",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9964,7 +9942,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2035141&assetClassPK=2035137",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9976,7 +9954,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2038704&assetClassPK=2038700",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -9988,7 +9966,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2034516&assetClassPK=2034512",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10000,7 +9978,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2593714&assetClassPK=2593709",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10012,7 +9990,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2063311&assetClassPK=2063307",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10024,7 +10002,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2034047&assetClassPK=2034043",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10036,7 +10014,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=3910416&assetClassPK=3910411",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10048,7 +10026,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=2046589&assetClassPK=2046585",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10060,7 +10038,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
     "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=67420418&assetClassPK=67420412",
     "description": "Detected automatically from the registered official ONGC source. The original authority notice remains the controlling source."
@@ -10072,7 +10050,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/annual-results",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10084,7 +10062,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/payment-information",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10096,7 +10074,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/backlog-vacancies",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10108,7 +10086,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/rolling-advertisement-for-enagagement-of-apprentices",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10120,7 +10098,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/engagement-experienced-company-secretary-professional-contract-fixed-tenure-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10132,7 +10110,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/meetingsnotices",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10144,7 +10122,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/notice-shareholders-holding-securities-physical-form",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10156,7 +10134,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/sites/default/files/quarter2/OutcomeQ2Results.pdf",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10168,7 +10146,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/sites/default/files/annual_reports/Powergrid%20Annual%20Report%202025-26%20Final_1.pdf",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10180,7 +10158,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-post-assistant-engineer-trainee-powergrid-ctuil-through-gate-2021-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10192,7 +10170,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-post-assistant-officer-trainee-finance-powergrid-ctuil-advt-no-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10204,7 +10182,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-executive-position-engineer-safety-advt-no-cc032024-dtd-25062024",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10216,7 +10194,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-executive-positions-manager-electrical-dy-manager-electrical-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10228,7 +10206,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-assistant-officer-traineelaw-through-clat-2022-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10240,7 +10218,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-cas-and-cmas-officer-trainee-finance-advt-no-cc102023-dated-18102023",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10252,7 +10230,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-deputy-manager-asstt-manager-erp-it-information-security-function-2",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10264,7 +10242,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-deputy-manager-asstt-manager-erp-it-information-security-function-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10276,7 +10254,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-engineer-trainees-2023-through-gate-2023-advt-no-cc062022-dated-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10288,7 +10266,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-engineer-trainees-2023-through-gate-2023-advt-no-cc112023-dated-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10300,7 +10278,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-engineer-trainees-2024-through-gate-2024-advt-no-cc082023-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10312,7 +10290,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-engineer-trainees-2025-through-gate-2025-advt-no-cc072024-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10324,7 +10302,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-engineer-trainees-2026-through-gate-2026-advt-no-cc042025-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10336,7 +10314,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-engineer-trainees-2027-through-gate-2027-advt-no-cc032026-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10348,7 +10326,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-et-26th-batch-through-gate-2021-advt-no-cc062020-dated-06102020-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10360,7 +10338,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-executive-trainee-law-through-clat-2021-pg-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10372,7 +10350,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-hr-trainees-through-ugc-net-december-2022",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10384,7 +10362,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-law-through-clat-2024-advertisement-rating-cc092023-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10396,7 +10374,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-trainee-2024-advt-no-cc112024-dated-04122024",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10408,7 +10386,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-trainee-finance-company-secretary-2024-advt-no-cc042024-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10420,7 +10398,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-trainee-company-secretary-2023",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10432,7 +10410,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-trainee-finance-and-officer-trainee-cs-advt-no-cc052025-dated",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10444,7 +10422,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-trainee-law-2024-advt-no-cc062024-dated-20082024",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10456,7 +10434,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-officer-trainee-law-2025-advt-no-cc062025-dated-23102025",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10468,7 +10446,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-trainee-engineer-electronics-powertel-through-gate-2026-advt-no",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10480,7 +10458,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-trainee-engineer-electrical-powergrid-energy-services-limited-pesl",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10492,7 +10470,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/recruitment-trainee-engineer-electronics-powertel-through-gate-2024-advt-no",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10504,7 +10482,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://careers.powergrid.in/recruitment-nextgen/h/login.aspx",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10516,7 +10494,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/investors-relations",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10528,7 +10506,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/special-recruitment-drive-st-category-candidates-post-executive-trainee-finance-0",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10540,7 +10518,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/job-opportunities/special-recruitment-drive-st-category-post-officer-trainee-cs-2026-advt-no-cc-02",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10552,7 +10530,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/terms-and-conditions-appointment-independent-directors",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10564,7 +10542,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "PSU / Engineering",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.powergrid.in/en/job-opportunities1",
     "notificationUrl": "https://www.powergrid.in/en/voting-results-regulation-44-3",
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
@@ -10576,7 +10554,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice_of_Annual_typing_Test.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10588,7 +10566,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Aadarsh%20Pariksha%20Kendra%2C%20Muzaffarpur%2025-05-2026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10600,7 +10578,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR11723_0001_26122025.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10612,7 +10590,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Reschedule%20Notice-%20Sri%20Sai%2C%20Kanpur.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10624,7 +10602,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR10325-JUNIOR%20ENGINEER%20(COMMUNICATION)-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10636,7 +10614,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR13824.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10648,7 +10626,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR12923%20(1).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10660,7 +10638,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/notice_pst_cht_crpf2025_05082026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10672,7 +10650,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Cancellation%20Notice.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10684,7 +10662,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%2013%20venues%20-11-02-2026%20shift%202%20and%203.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10696,7 +10674,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice%2016-02-2026%20Shift-5.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10708,7 +10686,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Maharishi%20IT%20Institute%20Online%20Examination%20Center%2C%20Gorakhpur%2025-05-2026%20(Shift-2).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10720,7 +10698,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Revised%20Exam%20Cancellation%20Notice-%20i-Tech%20Zone%2C%20Prayagraj-26%20%26%2027%20May%202026%20(All%20shifts).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10732,7 +10710,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20i-Tech%20Zone%2C%20Prayagraj-25-05-2026%20(Shift-2%2C3).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10744,7 +10722,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20LM%20Public%20School%20Online%20Exam%20Centre-%2009.02.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10756,7 +10734,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR11224-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10768,7 +10746,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR11724-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10780,7 +10758,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR11525-PRELIMINARY%20LIST.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10792,7 +10770,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice-2.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10804,7 +10782,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Sri%20Sai%2C%20Kanpur-30-04-2027.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10816,7 +10794,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/noticectgd_17112026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10828,7 +10806,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20regarding%20re-exam%20of%20Constable%20GD%20Exam%202026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10840,7 +10818,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Addendum%20-%2024-04-2026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10852,7 +10830,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR10124.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10864,7 +10842,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR15524-Notice%20for%20DV.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10876,7 +10854,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/RL_Post%20Code%2012825_Notice%20Board.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10888,7 +10866,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Young%20Professional%20(IT)%20Notice.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10900,7 +10878,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-11-02-2026%20shift1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10912,7 +10890,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Shifa%20Online%20Center-%2005.02.2026%20Shift-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10924,7 +10902,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/DPHCM%20Exam%202025%20-%20Exam%20Cancellation%20Notice-%20Sultan%20Foundation-Lucknow%20(1).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10936,7 +10914,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Smt%20Ramkali%2C%20Kanpur-18-05-2026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10948,7 +10926,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Reschedule%20Notice-%203%20Venues.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10960,7 +10938,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice-2.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10972,7 +10950,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice_on_website_4.8.2026.PDF?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10984,7 +10962,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR13124-REVISED%20FINAL%20%20LIST.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -10996,7 +10974,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20(1).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11008,7 +10986,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice-%20CGLE%202026-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11020,7 +10998,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -11032,7 +11010,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssccr.gov.in/admit-card/687df3c3d4fa50a5888db48f",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11044,7 +11022,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -11056,7 +11034,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Cancellation%20Notice.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11068,7 +11046,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/cancellation%20notices.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11080,7 +11058,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/cancellations%20notice.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11092,7 +11070,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR15524.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11104,7 +11082,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CEDP%20Exam%202025%20-%20Exam%20Cancellation%20Notice-%20Aang%20Institute-Bhagalpur.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11116,7 +11094,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR11825-STOREKEEPER%20GRADE-II%20Provisionally%20Accepted-Rejected%20(1).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11128,7 +11106,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR13124-REVISED%20FINAL%20%20LIST.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11140,7 +11118,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR15524-Notice%20for%20DV.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11152,7 +11130,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/admit-card",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11164,7 +11142,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/DPHCM%20Exam%202025%20-%20Exam%20Cancellation%20Notice-%20Sultan%20Foundation-Lucknow%20(1).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11176,7 +11154,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/67997_important%20notice%20pemt-2025.PDF?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11188,7 +11166,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice%2016-02-2026%20Shift-5.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11200,7 +11178,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%2013%20venues%20-11-02-2026%20shift%202%20and%203.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11212,7 +11190,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20LM%20Public%20School%20Online%20Exam%20Centre-%2009.02.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11224,7 +11202,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Shifa%20Online%20Center-%2005.02.2026%20Shift-1.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11236,7 +11214,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-11-02-2026%20shift1.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11248,7 +11226,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Reschedule%20Notice-%203%20Venues.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11260,7 +11238,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Maharishi%20IT%20Institute%20Online%20Examination%20Center%2C%20Gorakhpur%2025-05-2026%20(Shift-2).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11272,7 +11250,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice-2.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11284,7 +11262,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice_on_website_4.8.2026.PDF?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11296,7 +11274,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20for%20candidates%20of%20CGLE%202025-Identity%20Verification.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11308,7 +11286,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Reschedule%20Notice-%20Sri%20Sai%2C%20Kanpur.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11320,7 +11298,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Smt%20Ramkali%2C%20Kanpur-18-05-2026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11332,7 +11310,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/67997_important%20notice%20pemt-2025.PDF?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11344,7 +11322,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Smt%20Ramkali%20Iqbal%20Bahadur%2C%20Kanpur-25-05-2026%20(Shift-2%2C3).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11356,7 +11334,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20City%20Modern%20Academy%2C%20Lucknow%2025-05-2026%20(Shift-2%2C3).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11368,7 +11346,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Aadarsh%20Pariksha%20Kendra%2C%20Muzaffarpur%2025-05-2026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11380,7 +11358,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20i-Tech%20Zone%2C%20Prayagraj-25-05-2026%20(Shift-2%2C3).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11392,7 +11370,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20regarding%20Constable%20(GD)%20Exam%202026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11404,7 +11382,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20regarding%20Constable%20GD%20Exam%202026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11416,7 +11394,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20i-Tech%20Zone%2C%20Prayagraj-29%20%26%2030%20May%202026%20(All%20shifts).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11428,7 +11406,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20regarding%20re-exam%20of%20Constable%20GD%20Exam%202026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11440,7 +11418,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Sri%20Sai%2C%20Kanpur-30-04-2027.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11452,7 +11430,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR13324_RL_Merit%20List-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11464,7 +11442,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20(1).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11476,7 +11454,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice-%20CGLE%202026-1.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11488,7 +11466,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssccr.gov.in/api/media/file/Important%20Notice-%20CGLE%202026.pdf",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11500,7 +11478,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice-2.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11512,7 +11490,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Young%20Professional%20(Information%20Technology)%20Notice.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11524,7 +11502,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/cancellations%20notice.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11536,7 +11514,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20Smt%20Ramkali%20Iqbal%20Bahadur%2C%20Kanpur-25-05-2026%20(Shift-2%2C3).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11548,7 +11526,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20City%20Modern%20Academy%2C%20Lucknow%2025-05-2026%20(Shift-2%2C3).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11560,7 +11538,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20for%20candidates%20of%20CGLE%202025-Identity%20Verification.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11572,7 +11550,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/shortnotice.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11584,7 +11562,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice-Re-schedule%20of%20Examination_10042026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11596,7 +11574,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice%20for%20re-exam_ver1.docx?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11608,7 +11586,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssccr.gov.in/api/media/file/notice_pst_cht_crpf2025_05082026.pdf",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11620,7 +11598,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice%20for%20the%20PwD%20candidates%20seeking%20exemption%20from%20appearing%20in%20typing%20test%20in%20the%20CHSLE_2025.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11632,7 +11610,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/notice_ctgd_22052026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11644,7 +11622,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Notice_of_Annual_typing_Test.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11656,7 +11634,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/notice_pst_cht_crpf2025_05082026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11668,7 +11646,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/noticectgd_17112026.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11680,7 +11658,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR15323.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11692,7 +11670,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR13424_0001.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11704,7 +11682,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR10124%20(1).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11716,7 +11694,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20regarding%20Constable%20(GD)%20Exam%202026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11728,7 +11706,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Important%20Notice%20regarding%20Constable%20GD%20Exam%202026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11740,7 +11718,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CEDP%20Exam%202025%20-%20Exam%20Cancellation%20Notice-%20Aang%20Institute-Bhagalpur.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11752,7 +11730,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/CR13324%20(1)-1.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11764,7 +11742,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Revised%20Exam%20Cancellation%20Notice-%20i-Tech%20Zone%2C%20Prayagraj-26%20%26%2027%20May%202026%20(All%20shifts).pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11776,7 +11754,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/RL_Post%20Code%2012825_Notice%20Board.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11788,7 +11766,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/SHORT%20NOTICE%20FOR%20DV%20OF%20CR13325.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11800,7 +11778,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/SHORT%20NOTICE%20FOR%20DV%20OF%20CR13425.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11812,7 +11790,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/shortnotice.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11824,7 +11802,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11836,7 +11814,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11848,7 +11826,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/notice_ctgd_22052026.pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11860,7 +11838,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Exam%20Cancellation%20Notice-%20i-Tech%20Zone%2C%20Prayagraj-29%20%26%2030%20May%202026%20(All%20shifts).pdf?prefix=landing%2Fmedia\\",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11872,7 +11850,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Young%20Professional%20(Information%20Technology)%20Notice.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11884,7 +11862,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://ssc.gov.in/",
     "notificationUrl": "https://ssc.gov.in/api/media/file/Young%20Professional%20(IT)%20Notice.pdf?prefix=landing%2Fmedia",
     "description": "Detected automatically from the registered official Staff Selection Commission source. The original authority notice remains the controlling source."
@@ -11896,7 +11874,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Banking",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://sbi.co.in/web/careers/recruitment-results",
     "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
@@ -11908,10 +11886,22 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Banking",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://sbi.co.in/web/careers/recruitment-results-archive",
     "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-tamil-nadu-psc-919c426a7fc3954a",
+    "title": "COMBINED CIVIL SERVICES EXAMINATION - GROUP VA SERVICES () (Final Result)",
+    "organization": "Tamil Nadu Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-15",
+    "officialUrl": "https://www.tnpsc.gov.in/",
+    "notificationUrl": "https://www.tnpsc.gov.in/english/latest_results.aspx",
+    "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-tamil-nadu-psc-f47bbbe1facf15c0",
@@ -11920,21 +11910,9 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/english/Counselling.aspx",
-    "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-tamil-nadu-psc-919c426a7fc3954a",
-    "title": "COMBINED TECHNICAL SERVICES EXAMINATION (DIPLOMA/ITI LEVEL ) (Final Result)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/latest_results.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -11944,7 +11922,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/english/notification.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -11956,7 +11934,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://tnpsc.gov.in/results/cts/index.aspx?key=$KoWKOks454S0K234FDS54ww4dyy45422SLS",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -11968,7 +11946,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/english/DNotification.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -11980,7 +11958,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/english/DResultView.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -11992,7 +11970,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/English/dpc_schedule.html",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12004,7 +11982,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://tnpsc.gov.in/examdashboard/web/index.aspx?key=ksojs2efre3WFDsw5",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12016,7 +11994,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://tnpsc.gov.in/results/index.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12028,7 +12006,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://tnpsc.gov.in/results/index.html",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12040,7 +12018,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/English/guidelines.html",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12052,7 +12030,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/English/answerkeys.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12064,7 +12042,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12076,7 +12054,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -12088,7 +12066,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Admit Card",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/english/press_releases.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12100,7 +12078,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/Hod/RecruitmentRequisition.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12112,7 +12090,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/English/scheme.html",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12124,7 +12102,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/DynamicPortals/SelectionSchedule/SelectionSchedule.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12136,7 +12114,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/english/tender.aspx",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
@@ -12148,70 +12126,10 @@ export const autoNotifications:AutoNotification[] = [
     "category": "State Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.tnpsc.gov.in/",
     "notificationUrl": "https://www.tnpsc.gov.in/English/annual_planner.html",
     "description": "Detected automatically from the registered official Tamil Nadu Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-telangana-psc-3ff68d3ba86710ec",
-    "title": "CANDIDATE'S RESPONSE SHEET ALONG WITH FINAL KEY ASSISTANT ENVIRONMENTAL ENGINEER (02/OG/PC/2026)",
-    "organization": "Telangana Public Service Commission",
-    "category": "State Government",
-    "stage": "Answer Key",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.tspsc.gov.in/",
-    "notificationUrl": "https://websitenew.tgpsc.gov.in/downloadresponcesheet?accessId=02OGnbtuqersUIopMQPK",
-    "description": "Detected automatically from the registered official Telangana Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-telangana-psc-297eb85311220d4d",
-    "title": "CANDIDATE'S RESPONSE SHEET ALONG WITH FINAL KEY ASSISTANT EXECUTIVE ENGINEER (CIVIL) (01/G/RB/2026)",
-    "organization": "Telangana Public Service Commission",
-    "category": "State Government",
-    "stage": "Answer Key",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.tspsc.gov.in/",
-    "notificationUrl": "https://websitenew.tgpsc.gov.in/downloadresponcesheet?accessId=01G26DiynkyerddsrnuCRS",
-    "description": "Detected automatically from the registered official Telangana Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-telangana-psc-d907d2b7fca1fd34",
-    "title": "CANDIDATE'S RESPONSE SHEET ALONG WITH FINAL KEY ASSISTANT SCIENTIST (ANALYST GRADE -II) (01/OG/PC/2026)",
-    "organization": "Telangana Public Service Commission",
-    "category": "State Government",
-    "stage": "Answer Key",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.tspsc.gov.in/",
-    "notificationUrl": "https://websitenew.tgpsc.gov.in/downloadresponcesheet?accessId=01OG26TiumiyreliersaCRS",
-    "description": "Detected automatically from the registered official Telangana Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-telangana-psc-55ac94c7bcd607b0",
-    "title": "CANDIDATE'S RESPONSE SHEET ALONG WITH FINAL KEY DEPUTY EDUCATIONAL OFFICERS (03/G/SE/2026)",
-    "organization": "Telangana Public Service Commission",
-    "category": "State Government",
-    "stage": "Answer Key",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.tspsc.gov.in/",
-    "notificationUrl": "https://websitenew.tgpsc.gov.in/downloadresponcesheet?accessId=03G26TvnyrfvreiturkCRS",
-    "description": "Detected automatically from the registered official Telangana Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-telangana-psc-329619bf1d8e19d1",
-    "title": "OTR NEW REGISTRATION",
-    "organization": "Telangana Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
-    "officialUrl": "https://www.tspsc.gov.in/",
-    "notificationUrl": "https://otr.tgpsc.gov.in/login?type=new",
-    "description": "Detected automatically from the registered official Telangana Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-upsc-b28fd49a50343e71",
@@ -12220,7 +12138,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/active-examinations/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12232,7 +12150,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/advertisements/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12244,7 +12162,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/examination-calendar/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12256,7 +12174,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Upcoming",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/interview-schedules/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12268,7 +12186,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/whats-new",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
@@ -12280,7 +12198,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Notice",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/previous-exam-details/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12292,7 +12210,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Answer Key",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/recruitment-tests/provisional-answer-key/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12304,7 +12222,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12316,7 +12234,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12328,7 +12246,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Result",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/recruitment-tests/result-details/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
@@ -12340,7 +12258,7 @@ export const autoNotifications:AutoNotification[] = [
     "category": "Central Government",
     "stage": "Recruitment",
     "status": "Detected on official source",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
