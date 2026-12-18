@@ -565,6 +565,174 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-sbi-b15b11ca79df3384be98",
+    "title": "Recruitment Results & Archive",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/recruitment-results-archive",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-19cf2c0156a7679144eb",
+    "title": "What are we looking for",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/what-are-we-looking-for",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-10e7fbee5bc66d02d8dc",
+    "title": "World of opportunities",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/world-of-opportunities",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-6bf6f5d206ebb8139cb2",
+    "title": "Growth oriented culture",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/growth-oriented-culture",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-bd9b0b2e4222e78e01b0",
+    "title": "Best in class benefits",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/best-in-class-benefits",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-a79e3b6e530f278e4d2a",
+    "title": "Learning & Development",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/learning-development",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-386c4767a2ba666f2611",
+    "title": "The Everyday Stories",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/the-everyday-stories",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-a34d2f5e312e41f455de",
+    "title": "Post Your Query",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/post-your-query",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-6c8eeed9baf2de2c03b3",
+    "title": "English (1 MB)",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/04112026_FINAL+DRAFT+ADVERTISEMENT+CRPD-SCO_29_ENGINEER.pdf/4d1be5a0-727d-61b5-1ea4-85570f437345?t=1793788834905",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-49b3e9227b02001abc73",
+    "title": "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-718ecfc65f108f8d5e13",
+    "title": "ZONAL HEAD (RETAIL) – INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-60fc1db1a6492195fac0",
+    "title": "INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-3fe3a2b58b77f5ca96f0",
+    "title": "INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-cd9e7e98dbb457080aa2",
+    "title": "REGIONAL HEAD (RH) – INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-sbi-77a8893ae49381aa56d5",
     "title": "Recruitment Results & Archive",
     "organization": "State Bank of India",
@@ -1105,6 +1273,102 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-kerala-psc-b0408e9076d75cad8d56",
+    "title": "Answer Key-OMR Exams",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_omrexams",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-bfc1c395481cde091215",
+    "title": "Answer key-Online Exam",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_onlineexams",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-c4f57dea207a1fb4a647",
+    "title": "Question paper for Descriptive Examinations",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-0f5b932826256159e36b",
+    "title": "PSC Examination updates",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/psc-examination-updates",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-c019d0c423cf10b55b16",
+    "title": "Procedure for Interview Date Change Requests",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/procedure-interview-date-change-requests",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-b789b81a3c6161aab023",
+    "title": "INTERVIEW - Assistant Professor in Community Medicine & Medical Gastroenterology (I NCA -Dheevara & III NCA - Muslim) - Medical Education (Cat.No.812/2025&895/25)",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-1a0737318f088aac4364",
+    "title": "OMR Exam/ Online Exam - date change (Cat.No.187/25 , 188/25 , 451-453/25 & 629/25)",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/sites/default/files/inline-files/scrolling-date%20change.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-0c95777c26494c9df428",
+    "title": "Selection Pending for want",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/selection-pending-want",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-manipur-psc-2ca03ac19a9be0643475",
     "title": "Written Result and Interview Schedule for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. New Updated: 09/12/2026",
     "organization": "Manipur Public Service Commission",
@@ -1249,6 +1513,150 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-meghalaya-psc-900218e5945aa17464c5",
+    "title": "Stages of Recruitment",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/stages_of_recruitment.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-42c16975e4745309a332",
+    "title": "Results of Screening Test",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/result_screening.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-a13fe269e27aacdce49f",
+    "title": "Results of Personal Interview",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/result_interview.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-5ee77b871678ecb0a673",
+    "title": "Notification for Screening/Written Examination",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-st.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-29b69c62dccbbbba981f",
+    "title": "Notification for Personal Interview",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-pi.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-e908e1b9eec7b3fbcc8b",
+    "title": "Notification for Answer Keys",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/notifications-ak.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-f032391f5bb1174dd706",
+    "title": "PROGRAMME OF PERSONAL INTERVIEW Lower Division Assistant under the Heads of Department [July 2025]",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-0c0d72c15b388b1e7350",
+    "title": "PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism Department (April, 2026)",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-4faebadcdc9e075f95c1",
+    "title": "TENTATIVE PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism Department[ April 2026]",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice26Nov2026a.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-398a4e92253605b2a6c9",
+    "title": "PROGRAMME FOR EXAMINATION. Foreman under The Directorate of Printing and Stationery, Meghalaya [Dec 2025] Junior Football Coach under The Directorate of Sports and Youth Affairs Department [May 2026]",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice18Nov2026a.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-fd4e5046d5e847484771",
+    "title": "NOTICE TENTATIVE PROGRAMME FOR EXAMINATION Foreman under The Directorate of Printing and Stationery, Meghalaya [Dec 2025] Junior Football Coach under The Directorate of Sports and Youth Affairs Department [May 2026]",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2026a.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-meghalaya-psc-097559d4894089f773fc",
+    "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Sub Divisional Officer / Assistant Engineer (Electrical) under P.H.E Department [May 2025] Research Assistant under P.H.E. Department (July 2019)",
+    "organization": "Meghalaya Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://mpsc.meghalaya.gov.in/",
+    "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice30Sep2026a.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-nagaland-psc-76cf7315d9eb6c4a2a06",
     "title": "Limited Dept. Exam 2022 Marksheet",
     "organization": "Nagaland Public Service Commission",
@@ -1330,138 +1738,6 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-18",
     "officialUrl": "https://npsc.nagaland.gov.in/",
     "notificationUrl": "https://npsc.nagaland.gov.in/results",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-c07fd81f448e35f80e96",
-    "title": "Scheme of Examination",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/English/scheme.html",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-89d42a1f0e983f78c8f5",
-    "title": "Objective Type (Without Tentative Answer Keys)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-97f4f4f9ed7f43f4398d",
-    "title": "Objective Type (With Answer Keys) / Previous year Question papers",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/English/answerkeys.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-42d08aac09e9b8a18919",
-    "title": "Download HALL Ticket",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/English/Department_Hallticket.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-60d99dff29631039a453",
-    "title": "PRESS RELEASE REGARDING HOSTING OF TENTATIVE ANSWER KEYS IN THE COMMISSION’S WEBSITE FOR COMBINED TECHNICAL SERVICES EXAMINATIONS (DIPLOMA/ITI LEVEL) HELD BETWEEN 11.10.2026 AND 24.11.2026 (Press Release)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/press_releases.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-919c426a7fc3954ac161",
-    "title": "COMBINED CIVIL SERVICES EXAMINATION - GROUP VA SERVICES () (Final Result)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/latest_results.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-f47bbbe1facf15c000bc",
-    "title": "COMBINED TECHNICAL SERVICES EXAMINATION (DIPLOMA/ITI LEVEL ) (Counselling)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/Counselling.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-06c76f27ad3e80e67192",
-    "title": "COMBINED TECHNICAL SERVICES EXAMINATION (NON - INTERVIEW POSTS - II) (Notification)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/notification.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-1df16184e5e82807e3c3",
-    "title": "DEPARTMENTAL EXAMINATIONS - DECEMBER 2026 (Notification)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/DNotification.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-cd29420c34e6077c9cfb",
-    "title": "DEPARTMENTAL EXAMINATIONS - MAY 2026 (Result)",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/english/DResultView.aspx",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-tamil-nadu-psc-fd446739be318fa206a3",
-    "title": "Updated Tentative Annual Recruitment Planner- 2023",
-    "organization": "Tamil Nadu Public Service Commission",
-    "category": "State Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.tnpsc.gov.in/",
-    "notificationUrl": "https://www.tnpsc.gov.in/English/annual_planner.html",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -2450,10 +2726,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-18T15:02:01.568Z",
+  "generatedAt": "2026-12-18T19:47:09.800Z",
   "registeredSources": 78,
-  "checkedSources": 39,
-  "discoveredItems": 204,
+  "checkedSources": 40,
+  "discoveredItems": 227,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2589,7 +2865,7 @@ export const discoveryMeta = {
     },
     {
       "id": "sbi",
-      "discovered": 9,
+      "discovered": 29,
       "checked": true,
       "fetchedUrl": "https://sbi.co.in/web/careers",
       "method": "mixed",
@@ -2881,11 +3157,20 @@ export const discoveryMeta = {
     },
     {
       "id": "kerala-psc",
-      "discovered": 0,
-      "checked": false,
-      "fetchedUrl": null,
-      "method": null,
-      "pages": []
+      "discovered": 38,
+      "checked": true,
+      "fetchedUrl": "https://www.keralapsc.gov.in/",
+      "method": "mixed",
+      "pages": [
+        "https://www.keralapsc.gov.in/",
+        "https://www.keralapsc.gov.in/sitemap.xml",
+        "https://www.keralapsc.gov.in/robots.txt",
+        "https://www.keralapsc.gov.in/notifications",
+        "https://www.keralapsc.gov.in/notices",
+        "https://www.keralapsc.gov.in/recruitment",
+        "https://www.keralapsc.gov.in/recruitment-notices",
+        "https://www.keralapsc.gov.in/career"
+      ]
     },
     {
       "id": "madhya-pradesh-psc",
@@ -2931,11 +3216,20 @@ export const discoveryMeta = {
     },
     {
       "id": "meghalaya-psc",
-      "discovered": 0,
-      "checked": false,
-      "fetchedUrl": null,
-      "method": null,
-      "pages": []
+      "discovered": 12,
+      "checked": true,
+      "fetchedUrl": "https://mpsc.meghalaya.gov.in/",
+      "method": "mixed",
+      "pages": [
+        "https://mpsc.meghalaya.gov.in/",
+        "https://mpsc.meghalaya.gov.in/sitemap.xml",
+        "https://mpsc.meghalaya.gov.in/robots.txt",
+        "https://mpsc.meghalaya.gov.in/notifications",
+        "https://mpsc.meghalaya.gov.in/notices",
+        "https://mpsc.meghalaya.gov.in/recruitment",
+        "https://mpsc.meghalaya.gov.in/recruitment-notices",
+        "https://mpsc.meghalaya.gov.in/career"
+      ]
     },
     {
       "id": "mizoram-psc",
@@ -3005,14 +3299,11 @@ export const discoveryMeta = {
     },
     {
       "id": "tamil-nadu-psc",
-      "discovered": 11,
-      "checked": true,
-      "fetchedUrl": "https://www.tnpsc.gov.in/",
-      "method": "mixed",
-      "pages": [
-        "https://www.tnpsc.gov.in/",
-        "https://www.tnpsc.gov.in/documents"
-      ]
+      "discovered": 0,
+      "checked": false,
+      "fetchedUrl": null,
+      "method": null,
+      "pages": []
     },
     {
       "id": "telangana-psc",
@@ -3383,11 +3674,7 @@ export const discoveryMeta = {
         "https://www.ongcindia.com/web/eng/career/recruitment-notice",
         "https://www.ongcindia.com/web/eng/career/sitemap.xml",
         "https://www.ongcindia.com/web/eng/career/robots.txt",
-        "https://www.ongcindia.com/web/eng/career/notifications",
-        "https://www.ongcindia.com/web/eng/career/notices",
-        "https://www.ongcindia.com/web/eng/career/recruitment",
-        "https://www.ongcindia.com/web/eng/career/recruitment-notices",
-        "https://www.ongcindia.com/web/eng/career/career"
+        "https://www.ongcindia.com/web/eng/career/notifications"
       ]
     },
     {
