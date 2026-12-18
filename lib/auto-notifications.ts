@@ -8,16 +8,17 @@ export type AutoNotification = {
 export const autoNotificationMeta = {
   "generatedAt": "2026-12-18",
   "sourceCount": 78,
-  "successfulSources": 42,
-  "healthySources": 42,
+  "successfulSources": 41,
+  "healthySources": 41,
   "degradedSources": 0,
-  "unreachableSources": 36,
+  "unreachableSources": 37,
   "failedSources": [
     "Assam Public Service Commission",
     "Haryana Employment Portal",
     "Staff Selection Commission",
     "Indian Navy",
     "Karnataka Public Service Commission",
+    "Odisha Public Service Commission",
     "Uttarakhand Public Service Commission",
     "Himachal Pradesh Employment Portal",
     "Rajasthan Employment Portal",
@@ -6408,7 +6409,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-8527b76d95ea27ca",
-    "title": "_centre\">36 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026 Read More 37",
+    "title": "_centre\">37 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Indian Military College Entrance Examination (RIMCEE)–2026 Read More 38",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6420,7 +6421,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-8df5116127893951",
-    "title": "11 Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More 12",
+    "title": "12 Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026 Semester Examination-reg Read More 13",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6432,7 +6433,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-c86a1e5b35bc15a1",
-    "title": "14 Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg",
+    "title": "15 Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6444,7 +6445,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-9befc16dac1c6c67",
-    "title": "18 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More 19",
+    "title": "19 Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More 20",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
@@ -6456,7 +6457,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-4b10aaa0196bb906",
-    "title": "25 Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination Read More 26",
+    "title": "26 Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NET December 2026 Examination Read More 27",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6468,7 +6469,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-6ad79eb5bb0d3247",
-    "title": "26 Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg",
+    "title": "27 Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6480,7 +6481,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-e4d9bb1d5e1a912b",
-    "title": "29 Advance Intimation of Examination City for UGC-NET December 2026 – reg",
+    "title": "30 Advance Intimation of Examination City for UGC-NET December 2026 – reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6492,7 +6493,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-181f648e99a7964e",
-    "title": "35 Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg",
+    "title": "36 Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Upcoming",
@@ -6504,7 +6505,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-9942578aa452b9f6",
-    "title": "38 Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 Read More 39",
+    "title": "39 Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027 Read More 40",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6516,7 +6517,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-3e9d3cbe61c9ab87",
-    "title": "39 Publication of Vacancy Notification for Various Posts in the NTA Read More 40",
+    "title": "40 Publication of Vacancy Notification for Various Posts in the NTA Read More 41",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
@@ -6528,7 +6529,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-2a7cb614bb5d09a3",
-    "title": "48 Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026 Read More 49",
+    "title": "49 Public Notice for Extension of Last Date for Submission of Online Application Form for Joint CSIR-UGC NET December 2026 Read More 50",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6540,7 +6541,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-0732eca1414da4f1",
-    "title": "49 Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg",
+    "title": "50 Inviting Online Application for All India Sainik Schools Entrance Examination(AISSEE)- 2027 reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6551,20 +6552,8 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-nta-495380d8cda47681",
-    "title": "5 Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027 Read More 6",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
-  },
-  {
     "id": "auto-nta-1ceec76c3c541bf8",
-    "title": "51 Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026 Read More 52",
+    "title": "52 Public Notice regarding Correction in particulars of the Online Application Form for UGC-NET December 2026 Read More 53",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6576,7 +6565,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-9c65b5007891feea",
-    "title": "52 Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg",
+    "title": "53 Extension of Last Date for Successful Transaction of Examination Fee for UGC-NET December 2026 Examination – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6588,7 +6577,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-abb6913a2dcd4782",
-    "title": "55 Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) Read More 56",
+    "title": "56 Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) Read More 57",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6600,7 +6589,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-82b80faa40bf3f6c",
-    "title": "56 Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg",
+    "title": "57 Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6612,7 +6601,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-c5cece8921addc4f",
-    "title": "58 Revised Examination Calender-Reg Read More 59",
+    "title": "59 Revised Examination Calender-Reg Read More 60",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6623,8 +6612,20 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-nta-495380d8cda47681",
+    "title": "6 Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027 Read More 7",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-nta-b2c5d24f752778a1",
-    "title": "59 Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg",
+    "title": "60 Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6636,7 +6637,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-f41c95b0c54bed2f",
-    "title": "6 Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations",
+    "title": "7 Extension of Last Date for Empanelment of Observers and Examination Centres for NTA Examinations",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6648,7 +6649,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-58d991432212334e",
-    "title": "6 Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027 Read More 47",
+    "title": "7 Opening of the online registration portal for submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027 Read More 48",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6656,18 +6657,6 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-18",
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261106205348.pdf",
-    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-nta-d4c35eb8d5a31b48",
-    "title": "65 Vacancy Notification for Librarian - Administration Read More 66",
-    "organization": "National Testing Agency",
-    "category": "Entrance / Eligibility",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
-    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261007204855.pdf",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
@@ -6912,7 +6901,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-c020937178ce032b",
-    "title": "d class=\"align_centre\">63 Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg Read More 64",
+    "title": "d class=\"align_centre\">64 Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg Read More 65",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6924,7 +6913,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-8bd1a60334461999",
-    "title": "d class=\"align_centre\">8 Correction in Particulars of the Online Application Form of Common Entrance Examination for Army Cadet College-January 2027-reg",
+    "title": "d class=\"align_centre\">9 Correction in Particulars of the Online Application Form of Common Entrance Examination for Army Cadet College-January 2027-reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -6996,7 +6985,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-cb61b17aa11a3ea1",
-    "title": "entre\">45 Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg",
+    "title": "entre\">46 Corrigendum regarding revision/change in the syllabus of Social Science for Class IX of the Rashtriya Military Schools (RMS) Examination - reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Recruitment",
@@ -7140,7 +7129,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-1f97bb1ce600ee81",
-    "title": "Inviting Online Application for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 43",
+    "title": "Inviting Online Application for Empanelment of Examination Centres for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 44",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -7152,7 +7141,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-fd2a6793a0779ac5",
-    "title": "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 42",
+    "title": "Inviting Online Application for Empanelment of Observers for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen and Paper Test (PPT) mode-reg Read More 43",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -7308,7 +7297,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-0e22393849db9e18",
-    "title": "lign_centre\">13 Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg",
+    "title": "lign_centre\">14 Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -7320,7 +7309,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-ea1a8f3ef2a46d2e",
-    "title": "n_centre\">28 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg",
+    "title": "n_centre\">29 Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Notice",
@@ -8280,7 +8269,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-nta-c9c72e87f73929e8",
-    "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More 5",
+    "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More 6",
     "organization": "National Testing Agency",
     "category": "Entrance / Eligibility",
     "stage": "Admit Card",
@@ -8373,6 +8362,18 @@ export const autoNotifications:AutoNotification[] = [
     "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "notificationUrl": "https://www.nta.ac.in/NoticeBoardArchive",
     "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
+  },
+  {
+    "id": "auto-nta-982d259b571de79a",
+    "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg",
+    "organization": "National Testing Agency",
+    "category": "Entrance / Eligibility",
+    "stage": "Upcoming",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-18",
+    "officialUrl": "https://www.nta.ac.in/NoticeBoardArchive",
+    "notificationUrl": "https://www.nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
+    "description": "Detected automatically from the registered official National Testing Agency source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nta-fa47c9a69dfc5dee",
@@ -9429,54 +9430,6 @@ export const autoNotifications:AutoNotification[] = [
     "officialUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
     "notificationUrl": "https://ntpc.co.in/sites/default/files/inline-files/Regulation-notice-GESCOM.pdf",
     "description": "Detected automatically from the registered official NTPC source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-odisha-psc-2b3a312bfdd78fc1",
-    "title": "Advertisements",
-    "organization": "Odisha Public Service Commission",
-    "category": "State Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.opsc.gov.in/",
-    "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=MeNGKau42B9VX4Nn6oZfXA==",
-    "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-odisha-psc-ba23e879ad41af39",
-    "title": "Examination Syllabus",
-    "organization": "Odisha Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.opsc.gov.in/",
-    "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=5b9HSNplj2JDUafP+k7rrg==",
-    "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-odisha-psc-dbe4a62d17c13e57",
-    "title": "Recruitment Calendar",
-    "organization": "Odisha Public Service Commission",
-    "category": "State Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.opsc.gov.in/",
-    "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
-    "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-odisha-psc-878febe8d821089a",
-    "title": "Rejection Notice",
-    "organization": "Odisha Public Service Commission",
-    "category": "State Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-18",
-    "officialUrl": "https://www.opsc.gov.in/",
-    "notificationUrl": "https://www.opsc.gov.in/Pages/View_Content.aspx?id=8zxSBRLoU4YlFzqaEDuEzw==",
-    "description": "Detected automatically from the registered official Odisha Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-ongc-55330997a902b38b",
