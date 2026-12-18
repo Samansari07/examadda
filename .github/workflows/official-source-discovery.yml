@@ -36,12 +36,12 @@ jobs:
 
       - name: Commit changed discovery feed
         run: |
-          if git diff --quiet -- lib/discovered-official-notices.ts; then
+          if git diff --quiet -- lib/discovered-official-notices.ts lib/source-status.ts; then
             echo "No official notice-feed changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lib/discovered-official-notices.ts
+          git add lib/discovered-official-notices.ts lib/source-status.ts
           git commit -m "chore: refresh discovered official notices"
           git push
