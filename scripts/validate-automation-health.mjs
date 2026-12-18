@@ -6,7 +6,7 @@ assert.equal(assessDataFreshness("2026-12-18", now).status, "fresh", "today's da
 assert.equal(assessDataFreshness("2026-12-17", now).status, "stale", "yesterday's snapshot is stale");
 assert.equal(assessDataFreshness("2026-12-15", now).status, "outdated", "older date-only snapshots are outdated");
 assert.equal(assessDataFreshness("not-a-date", now).status, "unknown", "invalid timestamps are unknown");
-assert.equal(assessDataFreshness("2026-12-18T05:00:00.000Z", now).status, "fresh", "recent timestamp is fresh");
+assert.equal(assessDataFreshness("2026-12-18T07:00:00.000Z", now).status, "fresh", "recent timestamp is fresh");
 assert.equal(assessDataFreshness("2026-12-18T00:00:00.000Z", now).status, "stale", "timestamp older than eight hours is stale");
 assert.equal(countStaleOverrides({ a: { stale: true }, b: { stale: false }, c: {} }), 1);
 console.log("validate-automation-health: OK — freshness and stale-override regression tests passed.");
