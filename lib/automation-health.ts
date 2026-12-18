@@ -6,7 +6,6 @@ export function assessDataFreshness(value: string | null | undefined, now = new 
   if (!Number.isFinite(parsed)) return { status: "unknown" as FreshnessStatus, ageHours: null as number | null };
 
   const ageHours = Math.max(0, (now.getTime() - parsed) / 3_600_000);
-  // Date-only snapshots represent a UTC calendar day, not midnight freshness.
   const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(value);
   let status: FreshnessStatus;
   if (dateOnly) {
@@ -20,6 +19,24 @@ export function assessDataFreshness(value: string | null | undefined, now = new 
   return { status, ageHours: Math.round(ageHours * 10) / 10 };
 }
 
-export function countStaleOverrides(records: Record<string, { stale?: boolean }>) {
-  return Object.values(records).filter((record) => record.stale === true).length;
+type OverrideFreshness = {
+  stale?: boolean;
+  refreshedThisCycle?: boolean;
+  confidence?: "medium" | "high";
+  evidenceCount?: number;
+  lastVerified?: string;
+};
+
+export function isFreshExamOverride(record: OverrideFreshness, now = new Date()) {
+  if (record.stale === true || record.refreshedThisCycle === false || record.confidence !== "high" || (record.evidenceCount || 0) < 2 || !record.lastVerified) return false;
+  const verified = Date.parse(record.lastVerified + "T23:59:59Z");
+  return Number.isFinite(verified) && now.getTime() - verified <= 14 * 86_400_000;
+}
+
+export function countFreshOverrides(records: Record<string, OverrideFreshness>, now = new Date()) {
+  return Object.values(records).filter((record) => isFreshExamOverride(record, now)).length;
+}
+
+export function countStaleOverrides(records: Record<string, OverrideFreshness>, now = new Date()) {
+  return Object.values(records).filter((record) => !isFreshExamOverride(record, now)).length;
 }
