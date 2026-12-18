@@ -1,0 +1,47 @@
+name: Official source discovery
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: official-source-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Scan registered official sources
+        run: node scripts/discover-official-notices.mjs
+
+      - name: Validate generated notice feed
+        run: node --experimental-strip-types scripts/validate-notice-feed.mjs
+
+      - name: Commit changed discovery feed
+        run: |
+          if git diff --quiet -- lib/discovered-official-notices.ts; then
+            echo "No official notice-feed changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/discovered-official-notices.ts
+          git commit -m "chore: refresh discovered official notices"
+          git push
