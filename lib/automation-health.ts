@@ -6,10 +6,8 @@ export function assessDataFreshness(value: string | null | undefined, now = new 
   if (!Number.isFinite(parsed)) return { status: "unknown" as FreshnessStatus, ageHours: null as number | null };
 
   const ageHours = Math.max(0, (now.getTime() - parsed) / 3_600_000);
-  // Generated snapshots often intentionally store a calendar date, not a timestamp.
-  // Treat a snapshot dated today as fresh for the entire UTC day instead of
-  // incorrectly making it stale eight hours after midnight.
-  const dateOnly = /^\\d{4}-\\d{2}-\\d{2}$/.test(value);
+  // Date-only snapshots represent a UTC calendar day, not midnight freshness.
+  const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(value);
   let status: FreshnessStatus;
   if (dateOnly) {
     const snapshotDay = value;
