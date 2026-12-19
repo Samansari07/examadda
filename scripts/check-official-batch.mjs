@@ -454,6 +454,9 @@ for(const source of selected){
 
       let documentText="";
       const target=item.notificationUrl||"";
+      // Supporting-personal-data forms (biodata, attestation, joining and similar)
+      // are not recruitment notifications and must never feed eligibility fields.
+      if(/\b(?:biodata|bio[\s_-]?data|attestation|joining\s+form|medical\s+form|call\s+letter|admit\s+card|interview\s+letter|undertaking|declaration)\b/i.test(`${item.title||""} ${target}`)) continue;
       if(/\.pdf(?:[?#].*)?$/i.test(target)) documentText=await pdfText(target);
       else {
         documentText=await htmlText(target);
@@ -473,7 +476,10 @@ for(const source of selected){
       const applicationDates=fields.applicationDates, lastDate=fields.lastDate;
       const applicationStatus=applicationWindowStatus({applicationDates,lastDate});
       const evidenceCount=new Set(parsed.evidence).size;
-      if(evidenceCount<2&&!fields.examDate&&!fields.applicationDates&&!fields.lastDate) continue;
+      // Structured exam overrides require at least one lifecycle/notification fact.
+      // Generic biodata fields such as nationality/qualification alone are insufficient.
+      const hasCoreNoticeFact=!!(fields.examDate||fields.applicationDates||fields.lastDate||fields.vacancies);
+      if(!hasCoreNoticeFact||evidenceCount<2) continue;
 
       const override={
         slug:exam.slug,name:exam.name,organization:exam.organization,
