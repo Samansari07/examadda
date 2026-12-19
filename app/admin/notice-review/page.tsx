@@ -12,7 +12,8 @@ type Source = { id:string; organization:string; region:string; primary_url:strin
 
 export default function NoticeReviewPage() {
   const [secret, setSecret] = useState("");
-  const [items, setItems] = useState<Item[]>([]);\n  const [sources, setSources] = useState<Source[]>([]);
+  const [items, setItems] = useState<Item[]>([]);
+  const [sources, setSources] = useState<Source[]>([]);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [note, setNote] = useState<Record<string, string>>({});
