@@ -1,0 +1,26 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
+const registry=JSON.parse(fs.readFileSync(path.join(root,"config/official-sources.json"),"utf8"));
+const sql=fs.readFileSync(path.join(root,"supabase/migrations/202612190001_notice_intelligence_engine.sql"),"utf8");
+const engine=fs.readFileSync(path.join(root,"scripts/notice-intelligence-engine.mjs"),"utf8");
+const route=fs.readFileSync(path.join(root,"app/api/internal/notice-review/route.ts"),"utf8");
+const page=fs.readFileSync(path.join(root,"app/admin/notice-review/page.tsx"),"utf8");
+const errors=[];
+const ids=new Set();
+for(const source of registry){
+ if(!source.id||ids.has(source.id))errors.push("Missing/duplicate source id: "+source.id);
+ ids.add(source.id);
+ try{const u=new URL(source.updatesUrl);if(u.protocol!=="https:")errors.push("Non-HTTPS primary source: "+source.id)}catch{errors.push("Invalid primary URL: "+source.id)}
+ for(const u of [...(source.fallbackUrls||[]),...(source.discoveryUrls||[])]){try{if(new URL(u).protocol!=="https:")errors.push("Non-HTTPS alternate source: "+source.id)}catch{errors.push("Invalid alternate URL: "+source.id)}}
+}
+for(const table of ["official_source_registry","official_source_checks","official_notices","notice_evidence","notice_review_queue","notice_audit_log"]){
+ if(!sql.includes("create table if not exists public."+table))errors.push("Missing database table: "+table);
+ if(!sql.includes("alter table public."+table+" enable row level security"))errors.push("RLS not enabled: "+table);
+}
+for(const token of ["document_sha256","canonical_url","review_required","pdftotext","SUPABASE_SERVICE_ROLE_KEY","notice_evidence","official_source_checks"]){if(!engine.includes(token))errors.push("Engine missing required capability: "+token)}
+if(!route.includes("Authorization")||!route.includes("NOTICE_REVIEW_SECRET")||!route.includes("human_approved_and_published"))errors.push("Review API security/audit guard is incomplete.");
+if(!page.includes("Approve & publish")||!page.includes("Open original official notice"))errors.push("Human review UI missing source/approval controls.");
+if(errors.length){console.error("Notice intelligence validation failed:\n- "+errors.join("\n- "));process.exit(1)}
+console.log("Notice intelligence validation passed:",registry.length,"official sources; 6 RLS-protected tables; review API and UI present.");
