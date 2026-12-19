@@ -34,14 +34,38 @@ async function fetchWithRetry(url){
  for(let attempt=1;attempt<=2;attempt++){
   const start=Date.now();
   try{
-   const response=await fetch(url,{headers,redirect:"follow",signal:AbortSignal.timeout(12000)});
+   const response=await fetch(url,{headers,redirect:"follow",signal:AbortSignal.timeout(10000)});
    const type=response.headers.get("content-type")||"";
    if(!response.ok)throw Object.assign(new Error("HTTP "+response.status),{code:"HTTP_"+response.status,status:response.status});
    const bytes=Buffer.from(await response.arrayBuffer());
    if(bytes.length>24*1024*1024)throw Object.assign(new Error("Response exceeds 24 MB limit"),{code:"SIZE_LIMIT"});
-   return {ok:true,url:response.url||url,requestedUrl:url,status:response.status,type,bytes,ms:Date.now()-start,attempt};
-  }catch(e){last={ok:false,url,ms:Date.now()-start,attempt,code:e.code||e.name||"FETCH_ERROR",error:String(e.message||e)};if(attempt===1)await sleep(650)}
+   return {ok:true,url:response.url||url,requestedUrl:url,status:response.status,type,bytes,ms:Date.now()-start,attempt,transport:"fetch"};
+  }catch(e){last={ok:false,url,ms:Date.now()-start,attempt,code:e.code||e.name||"FETCH_ERROR",error:String(e.message||e)};if(attempt===1)await sleep(400)}
  }
+ // Government portals frequently reject Node/undici TLS or HTTP fingerprints.
+ // Retry once with the runner's system curl over IPv4 + HTTP/1.1 before marking a source failed.
+ const curlStart=Date.now();
+ const dir=await fs.mkdtemp(path.join(os.tmpdir(),"sp-source-fetch-"));
+ const file=path.join(dir,"response.bin");
+ try{
+  const {stdout}=await execFileAsync("curl",[
+   "-sS","-L","--ipv4","--http1.1","--connect-timeout","5","--max-time","14",
+   "-A",headers["user-agent"],"-H","Accept: "+headers.accept,"-H","Accept-Language: en-IN,en;q=0.9",
+   "-H","Cache-Control: no-cache","-o",file,
+   "-w","__SARKARIPREP_META__%{http_code}\n%{content_type}\n%{url_effective}",url
+  ],{timeout:17000,maxBuffer:1024*1024});
+  const marker=stdout.lastIndexOf("__SARKARIPREP_META__");
+  if(marker<0)throw new Error("curl did not return HTTP metadata");
+  const meta=stdout.slice(marker+"__SARKARIPREP_META__".length).trim().split("\n");
+  const status=Number(meta[0]||0),type=meta[1]||"",finalUrl=meta.slice(2).join("\n").trim()||url;
+  const bytes=await fs.readFile(file).catch(()=>Buffer.alloc(0));
+  if(status>=200&&status<300&&bytes.length<=24*1024*1024){
+   return {ok:true,url:finalUrl,requestedUrl:url,status,type,bytes,ms:Date.now()-curlStart,attempt:3,transport:"curl"};
+  }
+  last={ok:false,url,ms:Date.now()-curlStart,attempt:3,code:status?"HTTP_"+status:"CURL_ERROR",error:"curl fallback returned HTTP "+(status||"unknown")};
+ }catch(e){
+  last={ok:false,url,ms:Date.now()-curlStart,attempt:3,code:"CURL_ERROR",error:String(e.message||e),previousError:last?.error||null};
+ }finally{await fs.rm(dir,{recursive:true,force:true}).catch(()=>{})}
  return last;
 }
 async function textFromPayload(payload){
