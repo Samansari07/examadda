@@ -125,7 +125,8 @@ const applyAutoExamData=(e:Exam):Exam=>{
  if(typeof o.cycleYear==="number" && o.cycleYear<currentYear) return e;
  if(o.sourceUrl && !sameAuthority(o.sourceUrl,e.officialUrl)) return e;
  if(!sourceIdentityMatches(o.sourceTitle,e.name)) return e;
- const verified=o.confidence==="high" && o.evidenceCount>=2 && !o.stale && o.refreshedThisCycle!==false;
+ const hasCoreNoticeFact=!!(o.examDate||o.applicationDates||o.lastDate||o.vacancies);
+ const verified=o.confidence==="high" && o.evidenceCount>=2 && hasCoreNoticeFact && !o.stale && o.refreshedThisCycle!==false;
  if(!verified) return e;
  return {
   ...e,
@@ -153,6 +154,8 @@ const STATIC_SOURCE_BY_ORG:Record<string,string>={
 };
 const staticVerifiedSourceFresh=(e:Exam)=>{
  if(e.dataStatus!=="official-verified")return true;
+ const verifiedAt=Date.parse(String(e.lastVerified||"")+"T23:59:59Z");
+ if(!Number.isFinite(verifiedAt)||(Date.now()-verifiedAt)>72*60*60*1000)return false;
  if(e.description?.startsWith("Current cycle generated automatically"))return true;
  const sourceId=STATIC_SOURCE_BY_ORG[e.organization];
  if(!sourceId)return false;
