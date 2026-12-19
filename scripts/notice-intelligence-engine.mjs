@@ -5,6 +5,7 @@ import path from "node:path";
 import {execFile} from "node:child_process";
 import {promisify} from "node:util";
 import {createHash} from "node:crypto";
+import {sanitizePostgresValue} from "./notice-text-sanitizer.mjs";
 import {fileURLToPath} from "node:url";
 
 const execFileAsync=promisify(execFile);
@@ -17,7 +18,7 @@ const headers={"user-agent":"SarkariPrep-NoticeIntelligence/1.0 (+https://sarkar
 const now=()=>new Date().toISOString();
 const sha=s=>createHash("sha256").update(s).digest("hex");
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const clean=s=>String(s||"").replace(/\\u0000/g," ").replace(/<script\b[\s\S]*?<\/script>/gi," ").replace(/<style\b[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/\s+/g," ").trim();
+const clean=s=>sanitizePostgresValue(String(s||"")).replace(/<script\b[\s\S]*?<\/script>/gi," ").replace(/<style\b[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/\s+/g," ").trim();
 const noticeWords=/recruitment|vacancy|vacancies|advertisement|notification|public notice|exam date|application|corrigendum|schedule|engagement|selection|admission|counselling|counseling|answer key|result/i;
 const rejectWords=/tender|procurement|supplier|vendor|purchase|annual report|audited results|quarterly results|investor relations|privacy policy|cookie policy/i;
 const noiseTitle=/^(home|about|contact|login|register|notice|notices|notification|notifications|recruitment|careers|current openings|read more|click here|important links|quick links)$/i;
@@ -54,11 +55,11 @@ async function textFromPayload(payload){
     if(isPdf){const prefix=path.join(dir,"page");try{await execFileAsync("pdftoppm",["-f","1","-l","12","-r","150","-png",file,prefix],{timeout:30000,maxBuffer:1024*1024});const files=(await fs.readdir(dir)).filter(x=>x.endsWith(".png")).sort();const pages=[];for(const f of files){try{const r=await execFileAsync("tesseract",[path.join(dir,f),"stdout","-l","eng+hin"],{timeout:20000,maxBuffer:2*1024*1024});pages.push(r.stdout||"")}catch{}}if(pages.join("\\f").trim()){txt=pages.join("\\f");method="pdf_ocr"}}catch{}}
     else{try{const r=await execFileAsync("tesseract",[file,"stdout","-l","eng+hin"],{timeout:30000,maxBuffer:3*1024*1024});txt=r.stdout||"";method=txt.trim()?"image_ocr":"image_text_unavailable"}catch{method="image_text_unavailable"}}
    }
-   txt=txt.replace(/\\u0000/g," ");
+   txt=sanitizePostgresValue(txt);
    return {text:txt,pages:txt.split("\\f").map(x=>x.trim()).filter(Boolean),method};
   }finally{await fs.rm(dir,{recursive:true,force:true})}
  }
- const html=payload.bytes.toString("utf8").replace(/\\u0000/g," ");return {text:clean(html),pages:[clean(html)],method:"html_text"};
+ const html=sanitizePostgresValue(payload.bytes.toString("utf8"));return {text:clean(html),pages:[clean(html)],method:"html_text"};
 }
 function extractFacts(text){
  const facts=[];const add=(field,value,regex,method="regex")=>{if(value){const at=text.search(regex);const snippet=text.slice(Math.max(0,at-130),Math.min(text.length,at+260)).replace(/\s+/g," ").trim();if(snippet)facts.push({field,value:String(value).trim(),snippet,method})}};
@@ -82,7 +83,7 @@ function classify(title,text,facts){
  return {confidence,core,reason,autoVerified:hasOfficialNotice&&core.length>=2&&confidence>=0.85&&!conflicts};
 }
 async function db(pathName,method="GET",body){
- const res=await fetch(baseUrl.replace(/\/$/,"")+"/rest/v1/"+pathName,{method,headers:{apikey:serviceKey,authorization:"Bearer "+serviceKey,"content-type":"application/json",prefer:"resolution=merge-duplicates,return=representation"},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
+ const res=await fetch(baseUrl.replace(/\/$/,"")+"/rest/v1/"+pathName,{method,headers:{apikey:serviceKey,authorization:"Bearer "+serviceKey,"content-type":"application/json",prefer:"resolution=merge-duplicates,return=representation"},body:body===undefined?undefined:JSON.stringify(sanitizePostgresValue(body)),signal:AbortSignal.timeout(15000)});
  const raw=await res.text();if(!res.ok)throw new Error("Supabase "+res.status+": "+raw.slice(0,600));return raw?JSON.parse(raw):null;
 }
 const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,blocked:0,redirected:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
