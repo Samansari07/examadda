@@ -31,7 +31,7 @@ jobs:
       - name: Install PDF and OCR tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq poppler-utils tesseract-ocr
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-hin
       - name: Validate engine syntax
         run: node --check scripts/notice-intelligence-engine.mjs
       - name: Validate database credentials
