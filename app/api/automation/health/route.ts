@@ -63,7 +63,7 @@ export async function GET() {
     sourceHealthMode: live.mode,
     sourceHealthError: live.error || null,
     freshness: {status: freshness.status, generatedAt: generatedAt || null, ageHours: freshness.ageHours},
-    sources: {total: sources.length, healthy, degraded, blocked, redirected, unreachable, lastCheckedAt: live.mode === "database" ? sources.reduce((latest,s) => s.last_checked_at && (!latest || s.last_checked_at > latest) ? s.last_checked_at : latest, null as string|null) : null},
+    sources: {total: sources.length, healthy, degraded, blocked, redirected, unreachable, lastCheckedAt: live.mode === "database" ? live.rows.reduce((latest,s) => s.last_checked_at && (!latest || s.last_checked_at > latest) ? s.last_checked_at : latest, null as string|null) : null},
     feed: {automatic: autoNotifications.length, automaticUseful: usefulAutomatic, discovered: discoveredOfficialNotices.length, discoveredUseful: usefulDiscovered, generatedAt: autoNotificationMeta.generatedAt},
     structuredExamData: {count: Object.keys(autoExamData).length, fresh: freshOverrides, stale: staleOverrides, generatedAt: autoExamDataMeta.generatedAt},
     discovery: {registeredSources: discoveryMeta.registeredSources, checkedSources: discoveryMeta.checkedSources, generatedAt: discoveryMeta.generatedAt},
