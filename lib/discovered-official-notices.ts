@@ -2450,9 +2450,9 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-19T14:15:00.675Z",
+  "generatedAt": "2026-12-19T14:29:41.270Z",
   "registeredSources": 78,
-  "checkedSources": 39,
+  "checkedSources": 40,
   "discoveredItems": 204,
   "sourceResults": [
     {
@@ -2597,12 +2597,19 @@ export const discoveryMeta = {
     },
     {
       "id": "lic",
-      "discovered": 3,
+      "discovered": 7,
       "checked": true,
       "fetchedUrl": "https://licindia.in/careers",
-      "method": "fetch",
+      "method": "mixed",
       "pages": [
-        "https://licindia.in/careers"
+        "https://licindia.in/careers",
+        "https://licindia.in/sitemap.xml",
+        "https://licindia.in/notifications",
+        "https://licindia.in/notices",
+        "https://licindia.in/recruitment",
+        "https://licindia.in/recruitment-notices",
+        "https://licindia.in/career",
+        "https://licindia.in/advertisement"
       ]
     },
     {
@@ -2674,12 +2681,19 @@ export const discoveryMeta = {
     },
     {
       "id": "indiapost",
-      "discovered": 2,
+      "discovered": 14,
       "checked": true,
-      "fetchedUrl": "https://indiapost.gov.in/sitemap.xml",
+      "fetchedUrl": "https://indiapost.gov.in/gdsonlineengagement",
       "method": "mixed",
       "pages": [
-        "https://indiapost.gov.in/sitemap.xml"
+        "https://indiapost.gov.in/gdsonlineengagement",
+        "https://indiapost.gov.in/sitemap.xml",
+        "https://indiapost.gov.in/notifications",
+        "https://indiapost.gov.in/notices",
+        "https://indiapost.gov.in/recruitment",
+        "https://indiapost.gov.in/recruitment-notices",
+        "https://indiapost.gov.in/career",
+        "https://indiapost.gov.in/careers"
       ]
     },
     {
@@ -3009,10 +3023,12 @@ export const discoveryMeta = {
     {
       "id": "telangana-psc",
       "discovered": 0,
-      "checked": false,
-      "fetchedUrl": null,
-      "method": null,
-      "pages": []
+      "checked": true,
+      "fetchedUrl": "https://www.tgpsc.gov.in/",
+      "method": "fetch",
+      "pages": [
+        "https://www.tgpsc.gov.in/"
+      ]
     },
     {
       "id": "tripura-psc",
