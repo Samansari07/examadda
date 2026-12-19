@@ -8,10 +8,11 @@ type Notice = {
   review_reason?: string | null;
 };
 type Item = { id: string; priority: string; reason: string; state: string; created_at: string; official_notices: Notice | Notice[] | null };
+type Source = { id:string; organization:string; region:string; primary_url:string; health:string; last_checked_at:string|null; last_success_at:string|null; consecutive_failures:number; last_error:string|null };
 
 export default function NoticeReviewPage() {
   const [secret, setSecret] = useState("");
-  const [items, setItems] = useState<Item[]>([]);
+  const [items, setItems] = useState<Item[]>([]);\n  const [sources, setSources] = useState<Source[]>([]);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [note, setNote] = useState<Record<string, string>>({});
@@ -23,7 +24,7 @@ export default function NoticeReviewPage() {
       const response = await fetch("/api/internal/notice-review", { headers: { Authorization: `Bearer ${secret}` }, cache: "no-store" });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "Could not load review queue.");
-      setItems(data.items || []); setReady(true);
+      setItems(data.items || []); setSources(data.sources || []); setReady(true);
     } catch (e) { setError((e as Error).message); }
     finally { setLoading(false); }
   }
@@ -59,6 +60,7 @@ export default function NoticeReviewPage() {
         <p className="mt-2 text-xs text-slate-500">The key is held only in this page's memory and sent to the protected server route over HTTPS.</p>
       </section>
       {error && <p role="alert" className="mt-4 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">{error}</p>}
+      {ready && <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"><div className="flex flex-wrap items-center justify-between gap-2"><h2 className="text-lg font-bold">Official source registry</h2><span className="text-xs text-slate-500">{sources.length} registered sources</span></div><div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4"><div className="rounded-xl bg-emerald-50 p-3"><p className="text-xs text-emerald-800">Healthy</p><p className="text-2xl font-bold">{sources.filter(x=>x.health==="healthy").length}</p></div><div className="rounded-xl bg-amber-50 p-3"><p className="text-xs text-amber-800">Degraded</p><p className="text-2xl font-bold">{sources.filter(x=>x.health==="degraded").length}</p></div><div className="rounded-xl bg-red-50 p-3"><p className="text-xs text-red-800">Unreachable</p><p className="text-2xl font-bold">{sources.filter(x=>x.health==="unreachable").length}</p></div><div className="rounded-xl bg-slate-100 p-3"><p className="text-xs text-slate-600">Unknown</p><p className="text-2xl font-bold">{sources.filter(x=>x.health==="unknown").length}</p></div></div><div className="mt-4 max-h-[420px] overflow-auto"><table className="w-full min-w-[620px] text-left text-xs"><thead className="sticky top-0 bg-slate-100 text-slate-600"><tr><th className="p-3">Source</th><th className="p-3">Region</th><th className="p-3">Health</th><th className="p-3">Last checked</th><th className="p-3">Failures</th></tr></thead><tbody>{sources.map(x=><tr key={x.id} className="border-t border-slate-100"><td className="p-3"><a href={x.primary_url} target="_blank" rel="noreferrer" className="font-semibold text-blue-700 underline">{x.organization}</a></td><td className="p-3">{x.region}</td><td className="p-3"><span className="rounded-full bg-slate-100 px-2 py-1">{x.health}</span></td><td className="p-3">{x.last_checked_at ? new Date(x.last_checked_at).toLocaleString("en-IN") : "Not scanned"}</td><td className="p-3">{x.consecutive_failures}</td></tr>)}</tbody></table></div></section>}
       {ready && items.length === 0 && <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-8 text-center text-slate-600">No pending exceptions. The review queue is clear.</div>}
       <div className="mt-6 space-y-4">
         {items.map(item => {
