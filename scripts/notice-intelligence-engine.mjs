@@ -113,7 +113,8 @@ async function db(pathName,method="GET",body){
 const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,blocked:0,redirected:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
 let nextSource=0;
 async function processSource(source){
- const urls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
+ const baseUrls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
+ const urls=[...new Set(baseUrls.flatMap(u=>{const variants=[u];try{const parsed=new URL(u);if(parsed.hostname.startsWith("www."))parsed.hostname=parsed.hostname.slice(4);else parsed.hostname="www."+parsed.hostname;if(parsed.href!==u)variants.push(parsed.href)}catch{}return variants}))];
  const primaryHost=new URL(source.updatesUrl).hostname;
  const candidates=urls.filter(u=>{try{return new URL(u).protocol==="https:"}catch{return false}});
  const sourceRun={id:source.id,organization:source.organization,health:"unreachable",checkedAt:now(),pages:0,notices:0,error:null};
