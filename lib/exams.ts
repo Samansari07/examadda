@@ -54,7 +54,9 @@ const sourceIdentityMatches=(sourceTitle:string|undefined, examName:string)=>{
 
 const autoCurrentCycles:Exam[]=Object.values(autoExamData)
  .filter(o=>{
-   if(!(o.familySlug&&o.cycleSlug&&o.cycleYear&&o.confidence==="high"&&o.evidenceCount>=2&&!o.stale)) return false;
+   const verifiedAt=Date.parse(String(o.lastVerified||"")+"T23:59:59Z");
+   const recentlyVerified=Number.isFinite(verifiedAt)&&(Date.now()-verifiedAt)<=72*60*60*1000;
+   if(!(o.familySlug&&o.cycleSlug&&o.cycleYear&&o.confidence==="high"&&o.evidenceCount>=2&&!o.stale&&o.refreshedThisCycle===true&&recentlyVerified)) return false;
    const family=familyExams.find(f=>f.slug===o.familySlug);
    return !!family && sameAuthority(o.sourceUrl,family.officialUrl) && sourceIdentityMatches(o.sourceTitle,family.name);
  })
@@ -126,7 +128,9 @@ const applyAutoExamData=(e:Exam):Exam=>{
  if(o.sourceUrl && !sameAuthority(o.sourceUrl,e.officialUrl)) return e;
  if(!sourceIdentityMatches(o.sourceTitle,e.name)) return e;
  const hasCoreNoticeFact=!!(o.examDate||o.applicationDates||o.lastDate||o.vacancies);
- const verified=o.confidence==="high" && o.evidenceCount>=2 && hasCoreNoticeFact && !o.stale && o.refreshedThisCycle!==false;
+ const verifiedAt=Date.parse(String(o.lastVerified||"")+"T23:59:59Z");
+ const recentlyVerified=Number.isFinite(verifiedAt)&&(Date.now()-verifiedAt)<=72*60*60*1000;
+ const verified=o.confidence==="high" && o.evidenceCount>=2 && hasCoreNoticeFact && !o.stale && o.refreshedThisCycle===true && recentlyVerified;
  if(!verified) return e;
  return {
   ...e,
