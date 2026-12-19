@@ -16,12 +16,12 @@ on:
 permissions:
   contents: write
 
-# Use a workflow/ref-specific group. The old literal group could leave a stale
-# queued run blocking the fresh scan. GitHub documents that concurrency groups
-# can keep a run pending when another run uses the same group.
+# Each refresh run gets its own group. A later push or scheduled refresh
+# must never cancel an in-flight 8-batch scan and skip aggregation.
+# Aggregation has its own retry-on-push-race logic, so overlapping runs are safe.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.run_id }}
+  cancel-in-progress: false
 
 jobs:
   preflight:
@@ -94,7 +94,7 @@ jobs:
   aggregate:
     name: Aggregate official data
     needs: scan
-    if: ${{ always() && needs.scan.result != 'cancelled' }}
+    if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
