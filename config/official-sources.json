@@ -6,7 +6,15 @@
     "region": "Central",
     "updatesUrl": "https://www.upsc.gov.in/whats-new",
     "applicationUrl": "https://upsconline.nic.in",
-    "scope": "Examinations, recruitment advertisements, admit cards, results, corrigenda and notices."
+    "scope": "Examinations, recruitment advertisements, admit cards, results, corrigenda and notices.",
+    "fallbackUrls": [
+      "https://www.upsc.gov.in/recruitment-tests/notice/",
+      "https://www.upsc.gov.in/advertisements/"
+    ],
+    "discoveryUrls": [
+      "https://www.upsc.gov.in/recruitment-tests/notice/",
+      "https://www.upsc.gov.in/advertisements/"
+    ]
   },
   {
     "id": "ssc",
@@ -20,7 +28,8 @@
       "https://ssc.gov.in/notice-board",
       "https://ssc.gov.in/for-candidates",
       "https://ssccr.gov.in/",
-      "https://ssccr.gov.in/candidate-corner"
+      "https://ssccr.gov.in/candidate-corner",
+      "https://ssc.gov.in/home/notice-board"
     ]
   },
   {
@@ -68,7 +77,12 @@
       "https://mcc.nic.in/ug-medical-counselling/",
       "https://mcc.nic.in/current-events-ug/",
       "https://mcc.nic.in/eservices-schedule-ug/",
-      "https://mcc.nic.in/news-events-ug-medical/"
+      "https://mcc.nic.in/news-events-ug-medical/",
+      "https://mcc.nic.in/document-category/current-events/"
+    ],
+    "fallbackUrls": [
+      "https://mcc.admissions.nic.in/",
+      "https://mcc.nic.in/document-category/current-events/"
     ]
   },
   {
@@ -82,7 +96,12 @@
       "https://mcc.nic.in/ug-%20medical-counselling/",
       "https://mcc.nic.in/current-events-ug/",
       "https://mcc.nic.in/news-events-ug-medical/",
-      "https://mcc.nic.in/eservices-schedule-ug/"
+      "https://mcc.nic.in/eservices-schedule-ug/",
+      "https://mcc.nic.in/document-category/current-events/"
+    ],
+    "fallbackUrls": [
+      "https://mcc.admissions.nic.in/",
+      "https://mcc.nic.in/document-category/current-events/"
     ]
   },
   {
@@ -112,7 +131,8 @@
       "https://rrbbbs.gov.in/notifications.php",
       "http://www.rrbcdg.gov.in/",
       "https://www.rrbchennai.gov.in/",
-      "https://www.rrbkolkata.gov.in/"
+      "https://www.rrbkolkata.gov.in/",
+      "https://rrbapply.gov.in/"
     ],
     "discoveryUrls": [
       "https://www.rrbcdg.gov.in/employment-notices.php",
@@ -180,7 +200,8 @@
     "updatesUrl": "https://www.drdo.gov.in/careers",
     "scope": "DRDO recruitment and career notices.",
     "fallbackUrls": [
-      "https://www.drdo.gov.in/drdo/offerings/vacancies"
+      "https://www.drdo.gov.in/drdo/offerings/vacancies",
+      "https://drdo.gov.in/drdo/en/offerings/vacancies/know-more"
     ]
   },
   {
@@ -218,7 +239,8 @@
     "updatesUrl": "https://www.joinindiannavy.gov.in/",
     "scope": "Indian Navy officer and sailor recruitment notices, application-window updates, admit cards, results and official recruitment instructions.",
     "fallbackUrls": [
-      "https://www.joinindiannavy.gov.in/"
+      "https://www.joinindiannavy.gov.in/",
+      "https://indiannavy.gov.in/content/join-indian-navy-3"
     ]
   },
   {
@@ -231,7 +253,8 @@
     "fallbackUrls": [
       "https://www.indiancoastguard.gov.in/archive-recruitment",
       "https://joinindiancoastguard.cdac.in/",
-      "https://www.indiancoastguard.gov.in/recruitment"
+      "https://www.indiancoastguard.gov.in/recruitment",
+      "https://indiancoastguard.gov.in/recruitment"
     ]
   },
   {
@@ -254,7 +277,9 @@
     "updatesUrl": "https://joinindianarmy.nic.in/",
     "scope": "Indian Army recruitment, Agniveer/regular cadre CEE notices, application windows, admit cards, results and recruitment instructions.",
     "fallbackUrls": [
-      "https://joinindianarmy.nic.in/"
+      "https://joinindianarmy.nic.in/",
+      "https://www.joinindianarmy.nic.in/Authentication.aspx",
+      "https://indianarmy.nic.in/"
     ]
   },
   {
@@ -326,7 +351,10 @@
     "category": "State Government",
     "region": "Goa",
     "updatesUrl": "https://gpsc.goa.gov.in/",
-    "scope": "State PSC recruitment, examinations, notices and results."
+    "scope": "State PSC recruitment, examinations, notices and results.",
+    "fallbackUrls": [
+      "https://gpsc.goa.gov.in/advertisements/"
+    ]
   },
   {
     "id": "gujarat-psc",
@@ -437,7 +465,13 @@
     "category": "State Government",
     "region": "Mizoram",
     "updatesUrl": "https://mpsc.mizoram.gov.in/",
-    "scope": "State PSC recruitment, examinations, notices and results."
+    "scope": "State PSC recruitment, examinations, notices and results.",
+    "fallbackUrls": [
+      "https://mpsconline.mizoram.gov.in/"
+    ],
+    "discoveryUrls": [
+      "https://mpsconline.mizoram.gov.in/"
+    ]
   },
   {
     "id": "nagaland-psc",
@@ -507,7 +541,12 @@
     "updatesUrl": "https://www.tspsc.gov.in/",
     "scope": "State PSC recruitment, examinations, notices and results.",
     "fallbackUrls": [
-      "https://www.tgpsc.gov.in/"
+      "https://www.tgpsc.gov.in/",
+      "https://websitenew.tgpsc.gov.in/website/notifications",
+      "https://tgpsc.gov.in/"
+    ],
+    "discoveryUrls": [
+      "https://websitenew.tgpsc.gov.in/website/notifications"
     ]
   },
   {
@@ -575,7 +614,8 @@
     "updatesUrl": "https://recruitment.jharkhand.gov.in/",
     "scope": "Jharkhand government recruitment source.",
     "fallbackUrls": [
-      "https://jssc.nic.in/"
+      "https://jssc.nic.in/",
+      "https://jharkhand.gov.in/Home/Career"
     ]
   },
   {
@@ -647,7 +687,11 @@
     "category": "State Government",
     "region": "Kerala",
     "updatesUrl": "https://www.employment.kerala.gov.in/",
-    "scope": "Kerala employment/recruitment source."
+    "scope": "Kerala employment/recruitment source.",
+    "fallbackUrls": [
+      "https://eemployment.kerala.gov.in/",
+      "https://employmentkerala.gov.in/"
+    ]
   },
   {
     "id": "madhya-pradesh-employment",
@@ -668,7 +712,8 @@
     "updatesUrl": "https://rojgar.mahaswayam.gov.in/#/home/index",
     "scope": "Maharashtra employment/recruitment source.",
     "fallbackUrls": [
-      "https://rojgar.mahaswayam.gov.in/#/home/index"
+      "https://rojgar.mahaswayam.gov.in/#/home/index",
+      "https://rojgar.mahaswayam.in/"
     ]
   },
   {
