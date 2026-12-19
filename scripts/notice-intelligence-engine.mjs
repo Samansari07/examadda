@@ -45,7 +45,7 @@ async function fetchWithRetry(url){
 }
 async function textFromPayload(payload){
  const isPdf=/pdf/i.test(payload.type)||payload.bytes.subarray(0,4).toString()==="%PDF";
- const isImage=/^image\\//i.test(payload.type)||[0xff,0xd8].every((v,i)=>payload.bytes[i]===v)||payload.bytes.subarray(0,4).toString()==="GIF8"||payload.bytes.subarray(0,4).toString()==="\\x89PNG";
+ const isImage=String(payload.type||"").toLowerCase().startsWith("image/")||payload.bytes[0]===0xff&&payload.bytes[1]===0xd8||payload.bytes.subarray(0,4).toString()==="GIF8"||payload.bytes[0]===0x89&&payload.bytes[1]===0x50&&payload.bytes[2]===0x4e&&payload.bytes[3]===0x47;
  if(isPdf||isImage){
   const dir=await fs.mkdtemp(path.join(os.tmpdir(),"sp-notice-"));const ext=isPdf?"pdf":(/png/i.test(payload.type)?"png":/gif/i.test(payload.type)?"gif":"jpg");const file=path.join(dir,"notice."+ext);
   try{await fs.writeFile(file,payload.bytes);let txt="";let method="pdf_text_unavailable";
