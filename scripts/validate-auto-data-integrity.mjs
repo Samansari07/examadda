@@ -18,6 +18,9 @@ else {
  const data=JSON.parse(am[1]);
  for(const [slug,v] of Object.entries(data)){
   const s=sourceForOrg(v.organization);
+  const hasCoreNoticeFact=!!(v.examDate||v.applicationDates||v.lastDate||v.vacancies);
+  if(!hasCoreNoticeFact) failures.push(slug+": structured override has no core exam date/application/vacancy fact");
+  if(v.qualification && (String(v.qualification).length>220 || /marks obtained column|enclose copies|father.?s name|mother.?s name|husband.?s name|biodata/i.test(String(v.qualification)))) failures.push(slug+": qualification extraction looks like biodata/form instructions, not eligibility");
   if(!s||!same(v.sourceUrl,s.updatesUrl)) failures.push(slug+": sourceUrl is not the registered authority");
   if(v.stale){
     const age=Date.now()-Date.parse(String(v.lastVerified||"")+"T23:59:59Z");
