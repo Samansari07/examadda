@@ -1,4 +1,6 @@
 import fs from "node:fs";
+import assert from "node:assert/strict";
+import {sanitizePostgresValue} from "./notice-text-sanitizer.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
@@ -8,6 +10,12 @@ const engine=fs.readFileSync(path.join(root,"scripts/notice-intelligence-engine.
 const route=fs.readFileSync(path.join(root,"app/api/internal/notice-review/route.ts"),"utf8");
 const page=fs.readFileSync(path.join(root,"app/admin/notice-review/page.tsx"),"utf8");
 const errors=[];
+const nul="\u0000";
+assert.equal(sanitizePostgresValue("GAIL"+nul+" recruitment"),"GAIL recruitment","actual U+0000 must be removed from OCR text");
+const nested=sanitizePostgresValue({title:"Notice"+nul, facts:["date"+nul], metadata:{snippet:"OCR"+nul+" text"}});
+assert.deepEqual(nested,{title:"Notice",facts:["date"],metadata:{snippet:"OCR text"}},"nested JSON payloads must be recursively sanitized");
+assert.equal(JSON.stringify(nested).includes(nul),false,"serialized database payload must not contain U+0000");
+if(!engine.includes('import {sanitizePostgresValue} from "./notice-text-sanitizer.mjs";')||!engine.includes("JSON.stringify(sanitizePostgresValue(body))"))errors.push("Database payloads must pass through recursive PostgreSQL text sanitization.");
 const ids=new Set();
 for(const source of registry){
  if(!source.id||ids.has(source.id))errors.push("Missing/duplicate source id: "+source.id);
