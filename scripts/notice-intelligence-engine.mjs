@@ -110,9 +110,25 @@ async function db(pathName,method="GET",body){
  const res=await fetch(baseUrl.replace(/\/$/,"")+"/rest/v1/"+pathName,{method,headers:{apikey:serviceKey,authorization:"Bearer "+serviceKey,"content-type":"application/json",prefer:"resolution=merge-duplicates,return=representation"},body:body===undefined?undefined:JSON.stringify(sanitizePostgresValue(body)),signal:AbortSignal.timeout(15000)});
  const raw=await res.text();if(!res.ok)throw new Error("Supabase "+res.status+": "+raw.slice(0,600));return raw?JSON.parse(raw):null;
 }
-const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,blocked:0,redirected:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
+const local={runAt:now(),sourceCount:registry.length,checked:0,deferred:0,healthy:0,degraded:0,blocked:0,redirected:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
 let nextSource=0;
 async function processSource(source){
+ // Honour the persisted exponential backoff. Previously next_retry_at was
+ // written but never read, so every six-hour run retried even sources already
+ // scheduled for a later retry.
+ let previous=[];
+ if(hasDb){
+  try{previous=await db("official_source_registry?select=health,last_success_at,consecutive_failures,next_retry_at&id=eq."+encodeURIComponent(source.id)+"&limit=1")}catch(e){
+   const failure={source:source.id,error:"Could not read retry schedule: "+String(e.message||e)};
+   local.errors.push(failure);local.persistenceErrors.push(failure);
+  }
+ }
+ const retryAt=previous?.[0]?.next_retry_at;
+ if(process.env.FORCE_SOURCE_SCAN!=="true"&&retryAt&&Date.parse(retryAt)>Date.now()){
+  local.deferred++;
+  local.results.push({id:source.id,organization:source.organization,health:previous?.[0]?.health||"unknown",checkedAt:now(),pages:0,notices:0,deferredUntil:retryAt,error:"Deferred by persisted exponential backoff"});
+  return;
+ }
  const baseUrls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
  const urls=[...new Set(baseUrls.flatMap(u=>{const variants=[u];try{const parsed=new URL(u);if(parsed.hostname.startsWith("www."))parsed.hostname=parsed.hostname.slice(4);else parsed.hostname="www."+parsed.hostname;if(parsed.href!==u)variants.push(parsed.href)}catch{}return variants}))];
  const primaryHost=new URL(source.updatesUrl).hostname;
@@ -172,7 +188,6 @@ async function processSource(source){
  }
  if(hasDb){
   try{
-   const previous=await db("official_source_registry?select=last_success_at,consecutive_failures&id=eq."+encodeURIComponent(source.id)+"&limit=1");
    const failures=sourceRun.pages?0:Number(previous?.[0]?.consecutive_failures||0)+1;
    const retryDelay=Math.min(24*60,30*Math.pow(2,Math.min(failures-1,5)));
    await db("official_source_registry?on_conflict=id","POST",{...sourceRow,health:sourceRun.health,last_checked_at:sourceRun.checkedAt,last_success_at:sourceRun.pages?sourceRun.checkedAt:(previous?.[0]?.last_success_at||null),consecutive_failures:failures,last_error:sourceRun.pages?null:sourceRun.error,updated_at:now(),next_retry_at:sourceRun.pages?null:new Date(Date.now()+retryDelay*60*1000).toISOString()});
