@@ -25,7 +25,7 @@ function canonical(raw){try{const u=new URL(raw);u.hash="";return u.href}catch{r
 function allowedHost(candidate,primary){try{const a=new URL(candidate).hostname.replace(/^www\./,"");const b=new URL(primary).hostname.replace(/^www\./,"");return a===b||a.endsWith("."+b)}catch{return false}}
 function linksFromHtml(html,pageUrl,source){
  const found=[];const re=/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;let m;
- while((m=re.exec(html))&&found.length<25){const title=clean(m[2]);let url=null;try{url=canonical(new URL(m[1],pageUrl).href)}catch{}if(!url||!allowedHost(url,source.updatesUrl)||title.length<14||title.length>240||noiseTitle.test(title)||rejectWords.test(title+" "+url)||!noticeWords.test(title+" "+url))continue;found.push({title,url})}
+ while((m=re.exec(html))&&found.length<25){const title=clean(m[2]);let url=null;try{url=canonical(new URL(m[1],pageUrl).href)}catch{}if(!url||!allowedHost(url,pageUrl)||title.length<14||title.length>240||noiseTitle.test(title)||rejectWords.test(title+" "+url)||!noticeWords.test(title+" "+url))continue;found.push({title,url})}
  return [...new Map(found.map(x=>[x.url,x])).values()];
 }
 async function fetchWithRetry(url){
@@ -38,7 +38,7 @@ async function fetchWithRetry(url){
    if(!response.ok)throw Object.assign(new Error("HTTP "+response.status),{code:"HTTP_"+response.status,status:response.status});
    const bytes=Buffer.from(await response.arrayBuffer());
    if(bytes.length>24*1024*1024)throw Object.assign(new Error("Response exceeds 24 MB limit"),{code:"SIZE_LIMIT"});
-   return {ok:true,url:response.url||url,status:response.status,type,bytes,ms:Date.now()-start,attempt};
+   return {ok:true,url:response.url||url,requestedUrl:url,status:response.status,type,bytes,ms:Date.now()-start,attempt};
   }catch(e){last={ok:false,url,ms:Date.now()-start,attempt,code:e.code||e.name||"FETCH_ERROR",error:String(e.message||e)};if(attempt===1)await sleep(650)}
  }
  return last;
@@ -94,7 +94,7 @@ async function processSource(source){
   const p=await fetchWithRetry(u);
   if(p.ok){fetched.push(p);sourceRun.pages++;if(fetched.length>=4)break}else{sourceRun.error=p.code+": "+p.error;local.errors.push({source:source.id,...p})}
  }
- sourceRun.health=sourceRun.pages===0?"unreachable":(fetched[0]?.url===source.updatesUrl?"healthy":"degraded");
+ sourceRun.health=sourceRun.pages===0?"unreachable":(fetched[0]?.requestedUrl===source.updatesUrl?"healthy":"degraded");
  if(sourceRun.health==="healthy")local.healthy++;else if(sourceRun.health==="degraded")local.degraded++;else local.unreachable++;
  local.checked++;
  const candidatesNotices=[];
@@ -108,7 +108,7 @@ async function processSource(source){
    for(const item of linksFromHtml(html,page.url,source))candidatesNotices.push({...item,payload:null});
   }
  }
- const unique=[...new Map(candidatesNotices.map(x=>[x.url,x])).values()].slice(0,12);
+ const unique=[...new Map(candidatesNotices.map(x=>[x.url,x])).values()].slice(0,6);
  for(const candidate of unique){
   let payload=candidate.payload;
   if(!payload){payload=await fetchWithRetry(candidate.url);if(!payload.ok)continue}
