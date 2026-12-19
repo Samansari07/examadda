@@ -32,7 +32,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils tesseract-ocr
-      - name: Validate engine syntax\n        run: node --check scripts/notice-intelligence-engine.mjs\n      - name: Run source registry and notice intelligence scan
+      - name: Validate engine syntax
+        run: node --check scripts/notice-intelligence-engine.mjs
+      - name: Run source registry and notice intelligence scan
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
