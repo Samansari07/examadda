@@ -37,7 +37,7 @@ async function db(path: string, method = "GET", body?: unknown) {
 export async function GET(request: NextRequest) {
   if (!authorized(request)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   try {
-    const rows = await db("notice_review_queue?select=id,priority,reason,state,created_at,official_notices(id,title,canonical_url,notice_type,confidence,document_sha256,extracted_facts,review_reason)&state=in.(pending,in_review)&order=created_at.asc&limit=100");
+    const rows = await db("notice_review_queue?select=id,priority,reason,state,created_at,official_notices(id,title,canonical_url,notice_type,confidence,document_sha256,extracted_facts,review_reason,notice_evidence(id,field_name,field_value,source_url,page_number,snippet,extraction_method,confidence))&state=in.(pending,in_review)&order=created_at.asc&limit=100");
     const sources = await db("official_source_registry?select=id,organization,region,primary_url,health,last_checked_at,last_success_at,consecutive_failures,last_error&order=region.asc,organization.asc&limit=200");
     return NextResponse.json({ items: rows, sources });
   } catch (error) {
