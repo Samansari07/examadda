@@ -85,7 +85,7 @@ async function db(pathName,method="GET",body){
  const res=await fetch(baseUrl.replace(/\/$/,"")+"/rest/v1/"+pathName,{method,headers:{apikey:serviceKey,authorization:"Bearer "+serviceKey,"content-type":"application/json",prefer:"resolution=merge-duplicates,return=representation"},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
  const raw=await res.text();if(!res.ok)throw new Error("Supabase "+res.status+": "+raw.slice(0,600));return raw?JSON.parse(raw):null;
 }
-const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
+const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,blocked:0,redirected:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
 let nextSource=0;
 async function processSource(source){
  const urls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
@@ -102,7 +102,7 @@ async function processSource(source){
  const has403=failureCodes.some(x=>x==="HTTP_403");
  const hasRedirect=failureCodes.some(x=>/^HTTP_30[12378]$/.test(x));
  sourceRun.health=sourceRun.pages===0?(has403?"blocked":hasRedirect?"redirected":"unreachable"):(fetched[0]?.requestedUrl===source.updatesUrl?"healthy":"degraded");
- if(sourceRun.health==="healthy")local.healthy++;else if(sourceRun.health==="degraded")local.degraded++;else local.unreachable++;
+ if(sourceRun.health==="healthy")local.healthy++;else if(sourceRun.health==="degraded")local.degraded++;else if(sourceRun.health==="blocked")local.blocked++;else if(sourceRun.health==="redirected")local.redirected++;else local.unreachable++;
  local.checked++;
  const candidatesNotices=[];
  for(const page of fetched){
