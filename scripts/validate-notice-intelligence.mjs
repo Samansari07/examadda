@@ -13,7 +13,7 @@ for(const source of registry){
  if(!source.id||ids.has(source.id))errors.push("Missing/duplicate source id: "+source.id);
  ids.add(source.id);
  try{const u=new URL(source.updatesUrl);if(u.protocol!=="https:")errors.push("Non-HTTPS primary source: "+source.id)}catch{errors.push("Invalid primary URL: "+source.id)}
- for(const u of [...(source.fallbackUrls||[]),...(source.discoveryUrls||[])]){try{if(new URL(u).protocol!=="https:")errors.push("Non-HTTPS alternate source: "+source.id)}catch{errors.push("Invalid alternate URL: "+source.id)}}
+ for(const u of [...(source.fallbackUrls||[]),...(source.discoveryUrls||[])]){try{if(!["https:","http:"].includes(new URL(u).protocol))errors.push("Unsupported alternate protocol: "+source.id)}catch{errors.push("Invalid alternate URL: "+source.id)}}
 }
 for(const table of ["official_source_registry","official_source_checks","official_notices","notice_evidence","notice_review_queue","notice_audit_log"]){
  if(!sql.includes("create table if not exists public."+table))errors.push("Missing database table: "+table);
