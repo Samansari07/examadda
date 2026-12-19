@@ -5,6 +5,7 @@ import { useState } from "react";
 type Notice = {
   id: string; title: string; canonical_url: string; notice_type: string;
   confidence: number; document_sha256: string; extracted_facts: Record<string, string>;
+  notice_evidence?: {id:string;field_name:string;field_value:string;source_url:string;page_number:number|null;snippet:string;extraction_method:string;confidence:number}[];
   review_reason?: string | null;
 };
 type Item = { id: string; priority: string; reason: string; state: string; created_at: string; official_notices: Notice | Notice[] | null };
@@ -75,6 +76,9 @@ export default function NoticeReviewPage() {
             <div className="mt-4 rounded-xl bg-slate-50 p-4"><h3 className="text-xs font-bold uppercase tracking-wide text-slate-500">Extracted facts</h3>
               {Object.keys(n.extracted_facts || {}).length ? <dl className="mt-2 grid gap-2 sm:grid-cols-2">{Object.entries(n.extracted_facts || {}).map(([k,v])=><div key={k}><dt className="text-xs text-slate-500">{k.replaceAll("_"," ")}</dt><dd className="text-sm font-semibold">{v}</dd></div>)}</dl> : <p className="mt-2 text-sm text-slate-500">No structured facts extracted.</p>}
               <p className="mt-3 break-all text-[11px] text-slate-500">Document SHA-256: {n.document_sha256 || "not available"}</p>
+              <div className="mt-4 border-t border-slate-200 pt-3"><h3 className="text-xs font-bold uppercase tracking-wide text-slate-500">Source evidence ({n.notice_evidence?.length || 0})</h3>
+                {(n.notice_evidence || []).length ? <div className="mt-2 space-y-2">{n.notice_evidence!.map(ev=><div key={ev.id} className="rounded-lg border border-slate-200 bg-white p-3"><p className="text-xs font-bold">{ev.field_name.replaceAll("_"," ")}: {ev.field_value}</p><p className="mt-1 text-xs text-slate-700">{ev.snippet}</p><p className="mt-1 text-[11px] text-slate-500">Page {ev.page_number || "N/A"} · {ev.extraction_method} · {Math.round(Number(ev.confidence || 0)*100)}% confidence</p><a href={ev.source_url} target="_blank" rel="noreferrer" className="mt-1 inline-block break-all text-[11px] text-blue-700 underline">Open evidence source</a></div>)}</div> : <p className="mt-2 text-sm text-amber-700">No extracted evidence is available. This notice cannot be approved until source evidence is captured.</p>}
+              </div>
             </div>
             <label className="mt-4 block text-sm font-semibold">Reviewer note</label>
             <textarea value={note[item.id] || ""} onChange={e=>setNote(x=>({...x,[item.id]:e.target.value}))} rows={2} placeholder="Record why this notice is approved or rejected…" className="mt-2 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm outline-none focus:border-emerald-600" />
