@@ -98,7 +98,10 @@ async function processSource(source){
   const p=await fetchWithRetry(u);
   if(p.ok){fetched.push(p);sourceRun.pages++;if(fetched.length>=4)break}else{sourceRun.error=p.code+": "+p.error;local.errors.push({source:source.id,...p})}
  }
- sourceRun.health=sourceRun.pages===0?"unreachable":(fetched[0]?.requestedUrl===source.updatesUrl?"healthy":"degraded");
+ const failureCodes=local.errors.filter(x=>x.source===source.id).map(x=>String(x.code||""));
+ const has403=failureCodes.some(x=>x==="HTTP_403");
+ const hasRedirect=failureCodes.some(x=>/^HTTP_30[12378]$/.test(x));
+ sourceRun.health=sourceRun.pages===0?(has403?"blocked":hasRedirect?"redirected":"unreachable"):(fetched[0]?.requestedUrl===source.updatesUrl?"healthy":"degraded");
  if(sourceRun.health==="healthy")local.healthy++;else if(sourceRun.health==="degraded")local.degraded++;else local.unreachable++;
  local.checked++;
  const candidatesNotices=[];
@@ -147,7 +150,7 @@ async function processSource(source){
    const failures=sourceRun.pages?0:Number(previous?.[0]?.consecutive_failures||0)+1;
    const retryDelay=Math.min(24*60,30*Math.pow(2,Math.min(failures-1,5)));
    await db("official_source_registry?on_conflict=id","POST",{...sourceRow,health:sourceRun.health,last_checked_at:sourceRun.checkedAt,last_success_at:sourceRun.pages?sourceRun.checkedAt:(previous?.[0]?.last_success_at||null),consecutive_failures:failures,last_error:sourceRun.pages?null:sourceRun.error,updated_at:now(),next_retry_at:sourceRun.pages?null:new Date(Date.now()+retryDelay*60*1000).toISOString()});
-   await db("official_source_checks","POST",{source_id:source.id,requested_url:source.updatesUrl,final_url:fetched[0]?.url||null,http_status:fetched[0]?.status||null,response_ms:fetched[0]?.ms||null,content_type:fetched[0]?.type||null,outcome:sourceRun.health,error_code:sourceRun.pages?null:"FETCH_FAILED",error_message:sourceRun.error,attempt:fetched[0]?.attempt||2,metadata:{pages:sourceRun.pages,notice_candidates:sourceRun.notices}});
+   await db("official_source_checks","POST",{source_id:source.id,requested_url:source.updatesUrl,final_url:fetched[0]?.url||null,http_status:fetched[0]?.status||null,response_ms:fetched[0]?.ms||null,content_type:fetched[0]?.type||null,outcome:sourceRun.health,error_code:sourceRun.pages?null:(sourceRun.health==="blocked"?"HTTP_403":sourceRun.health==="redirected"?"HTTP_REDIRECT":"FETCH_FAILED"),error_message:sourceRun.error,attempt:fetched[0]?.attempt||2,metadata:{pages:sourceRun.pages,notice_candidates:sourceRun.notices,health_classification:sourceRun.health}});
   }catch(e){const failure={source:source.id,error:String(e.message||e)};local.errors.push(failure);local.persistenceErrors.push(failure)}
  }
  local.results.push(sourceRun);
