@@ -565,114 +565,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-sbi-77a8893ae49381aa56d5",
-    "title": "Recruitment Results & Archive",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/recruitment-results-archive",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-1a6021b78aa1b0bd0c7d",
-    "title": "What are we looking for",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/what-are-we-looking-for",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-2e1534759062b6633f66",
-    "title": "World of opportunities",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/world-of-opportunities",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-f8a75375401e93044a90",
-    "title": "Growth oriented culture",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/growth-oriented-culture",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-1189a5ee245c5d3f1fc9",
-    "title": "Best in class benefits",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/best-in-class-benefits",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-27a5848de9988dd51ffe",
-    "title": "LIFE AT THE SBI",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-e768da59863b1a4660cd",
-    "title": "Learning & Development",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/learning-development",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-f42c32c482979b3bfdb2",
-    "title": "The Everyday Stories",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/the-everyday-stories",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-28cd070f53ead323c780",
-    "title": "Post Your Query",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/web/careers/post-your-query",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-lic-36501dff089b6310e1fe",
     "title": "Want to be an LIC Agent",
     "organization": "LIC",
@@ -2558,10 +2450,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-19T14:08:26.504Z",
+  "generatedAt": "2026-12-19T14:15:00.675Z",
   "registeredSources": 78,
-  "checkedSources": 40,
-  "discoveredItems": 213,
+  "checkedSources": 39,
+  "discoveredItems": 204,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2609,9 +2501,10 @@ export const discoveryMeta = {
       "id": "nta",
       "discovered": 12,
       "checked": true,
-      "fetchedUrl": "https://neet.nta.nic.in/public-notices/",
+      "fetchedUrl": "https://neet.nta.nic.in/",
       "method": "mixed",
       "pages": [
+        "https://neet.nta.nic.in/",
         "https://neet.nta.nic.in/public-notices/",
         "https://neet.nta.nic.in/admission-schedule/",
         "https://jeemain.nta.nic.in/",
@@ -2696,36 +2589,20 @@ export const discoveryMeta = {
     },
     {
       "id": "sbi",
-      "discovered": 9,
-      "checked": true,
-      "fetchedUrl": "https://sbi.co.in/web/careers",
-      "method": "mixed",
-      "pages": [
-        "https://sbi.co.in/web/careers",
-        "https://sbi.co.in/web/careers/current-openings",
-        "https://bank.sbi/careers/",
-        "https://sbi.co.in/web/sitemap.xml",
-        "https://sbi.co.in/web/robots.txt",
-        "https://sbi.co.in/web/notifications",
-        "https://sbi.co.in/web/notices",
-        "https://sbi.co.in/web/recruitment"
-      ]
+      "discovered": 0,
+      "checked": false,
+      "fetchedUrl": null,
+      "method": null,
+      "pages": []
     },
     {
       "id": "lic",
-      "discovered": 7,
+      "discovered": 3,
       "checked": true,
       "fetchedUrl": "https://licindia.in/careers",
-      "method": "mixed",
+      "method": "fetch",
       "pages": [
-        "https://licindia.in/careers",
-        "https://licindia.in/sitemap.xml",
-        "https://licindia.in/notifications",
-        "https://licindia.in/notices",
-        "https://licindia.in/recruitment",
-        "https://licindia.in/recruitment-notices",
-        "https://licindia.in/career",
-        "https://licindia.in/advertisement"
+        "https://licindia.in/careers"
       ]
     },
     {
@@ -2797,19 +2674,12 @@ export const discoveryMeta = {
     },
     {
       "id": "indiapost",
-      "discovered": 14,
+      "discovered": 2,
       "checked": true,
-      "fetchedUrl": "https://indiapost.gov.in/gdsonlineengagement",
+      "fetchedUrl": "https://indiapost.gov.in/sitemap.xml",
       "method": "mixed",
       "pages": [
-        "https://indiapost.gov.in/gdsonlineengagement",
-        "https://indiapost.gov.in/sitemap.xml",
-        "https://indiapost.gov.in/notifications",
-        "https://indiapost.gov.in/notices",
-        "https://indiapost.gov.in/recruitment",
-        "https://indiapost.gov.in/recruitment-notices",
-        "https://indiapost.gov.in/career",
-        "https://indiapost.gov.in/careers"
+        "https://indiapost.gov.in/sitemap.xml"
       ]
     },
     {
