@@ -13,114 +13,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-ibps-83323009cdc8014f4b4c",
-    "title": "15 Dec 26 Scores of Online Main Examination for CRP-SPL-XVI",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/index.php/specialist-officers-xvi/",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-1ac7930fbb8685e302f2",
-    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-afd974ae9bb47333356b",
-    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- SPL-XVI",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-1c275b53b840ca18b8a5",
-    "title": "16 Jan 26 Tentative Calendar of CRP (PSBs & RRBs) Online Examinations",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-c7150e5b238c31459360",
-    "title": "17 Nov 25 Normated Standards for Flagged Cases of Non-Genuine scores in IBPS Examinations",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/NORMATED-STANDARDS-FOR-FLAGGED-CASES-OF-NON-GENUINE-SCORES.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-8bc23a177753f27c29e5",
-    "title": "15 Nov 25 Corrigendum dated 14.11.2025 in connection with CRP-CSA-XV",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA-XV_Vacancy_update2_14.11.25.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-40eafefd0eeff5a7cf2e",
-    "title": "15 Nov 25 Updated Vacancies as on 14.11.2025 for Common Recruitment Process for CRP-CSA-XV",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_14.11.2025.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-fe6a9098981b57f312f4",
-    "title": "28 Oct 25 Updated Vacancies as on 27.10.2025 for Common Recruitment Process for CRP-CSA-XV",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_27.10.25.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-b2cd565626a0bcec0939",
-    "title": "04 Nov 24 Corrigendum Regarding CRP-Clerks-XIV",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-Clerks-XIV-28-10-2024.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-ibps-c7e1add3eeb71083e2e4",
     "title": "HOME RECRUITMENT EXAMS",
     "organization": "IBPS",
@@ -325,6 +217,18 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-ibps-1ac7930fbb8685e302f2",
+    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-ibps-318a776273a3fbbeeb58",
     "title": "27 Aug 2026 Corrigendum dated 27.08.2026 in connection with CRP-SPL-XVI",
     "organization": "IBPS",
@@ -370,6 +274,18 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
     "notificationUrl": "https://www.ibps.in/wp-content/uploads/Annexure-I_Updated_As-on-20.07.2026.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-afd974ae9bb47333356b",
+    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- SPL-XVI",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -2257,150 +2173,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-ongc-9b10581a6d58e714d7ed",
-    "title": "Interview call letter for shortlisted candidates for recruitment against Advertisement No. 02/2026 (R&P)",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=86767062&assetClassPK=86767057",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-96ad3ae91a73585e624e",
-    "title": "Call Letter for CBT to be held on 6th September 2026 for Computer Based Test for Recruitment of Geologists and Engineers at E1 Level",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=85961408&assetClassPK=85961403",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-59fa164bb160ed272d04",
-    "title": "Recruitment of Geologists and Engineers at E1 Level - Advt. No. 2/2026 (R&P)",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=84777603&assetClassPK=84777498",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-7d5f4ff7fd9d96bb2e4d",
-    "title": "Call Letter for CBT to be held on 6th September 2026 for Computer Based Test for Recruitment of Geologists and Engineers at E1 Level",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=85961191&assetClassPK=85961186",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-a3fbae1ed837205bb4b6",
-    "title": "Interview call letter for shortlisted candidates for recruitment against Advertisement No. 1/2025 (R&P)",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=72054824&assetClassPK=72054819",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-ebd88ec7a78bfec4707e",
-    "title": "Admit Card for CBT to be held on 23rd February 2025 for recruitment against Advertisement No. 1/2025 (R&P)",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=70786478&assetClassPK=70786472",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-167558cf3b6e7511df1d",
-    "title": "Recruitment in Engineering and Geoscience Disciplines at E1 level through Computer Based Test (CBT)-Advt. No. 1/2025 (R&P)",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=69695130&assetClassPK=69695125",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-ea8059e1219327ca3bbc",
-    "title": "Advertisement for engaging Mentors for Interns of Prime Minister Internship Scheme (PMIS) 2024",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=68666079&assetClassPK=68666074",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-747ba73a431933a955d7",
-    "title": "Application for CA/CMA Industrial Training - 2024 at ONGC",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=68621943&assetClassPK=68621938",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-0be530688f7c743a5f13",
-    "title": "Advertisement for the position of CEO of ONGC Foundation",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=62498009&assetClassPK=62498004",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-046a77aa673168a430d9",
-    "title": "Recruitment of GTs in Engineering & Geoscience Disciplines through GATE 2023 Score - Advt. No. 1/2024 (R&P)",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=60924697&assetClassPK=60924692",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ongc-331d5faf669bd17a544a",
-    "title": "Application for CA/CMA Industrial Training - 2023 at Oil & Natural Gas Corporation Limited",
-    "organization": "ONGC",
-    "category": "PSU / Engineering",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
-    "notificationUrl": "https://www.ongcindia.com/web/eng/detail?assetEntry=54420549&assetClassPK=54420544",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-npcil-7c0f591b40a0df3e4670",
     "title": "Career Growth / Promotion and Development Avenues",
     "organization": "NPCIL",
@@ -2450,10 +2222,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-19T14:29:41.270Z",
+  "generatedAt": "2026-12-19T14:44:03.949Z",
   "registeredSources": 78,
-  "checkedSources": 40,
-  "discoveredItems": 204,
+  "checkedSources": 39,
+  "discoveredItems": 185,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2482,19 +2254,19 @@ export const discoveryMeta = {
     },
     {
       "id": "ibps",
-      "discovered": 38,
+      "discovered": 29,
       "checked": true,
-      "fetchedUrl": "https://www.ibps.in/index.php/crp-updates/",
+      "fetchedUrl": "https://www.ibps.in/",
       "method": "mixed",
       "pages": [
-        "https://www.ibps.in/index.php/crp-updates/",
         "https://www.ibps.in/",
         "https://ibpsreg.ibps.in/crppoxvijun26/",
         "https://www.ibps.in/index.php/rural-bank-xv/",
         "https://www.ibps.in/index.php/management-trainees-xvi/",
         "https://www.ibps.in/index.php/specialist-officers-xvi/",
-        "https://www.ibps.in/index.php/crp-updates/sitemap.xml",
-        "https://www.ibps.in/index.php/crp-updates/robots.txt"
+        "https://www.ibps.in/index.php/crp-updates/robots.txt",
+        "https://www.ibps.in/index.php/crp-updates/notifications",
+        "https://www.ibps.in/index.php/crp-updates/notices"
       ]
     },
     {
@@ -2970,14 +2742,7 @@ export const discoveryMeta = {
       "fetchedUrl": "https://npsc.nagaland.gov.in/",
       "method": "mixed",
       "pages": [
-        "https://npsc.nagaland.gov.in/",
-        "https://npsc.nagaland.gov.in/sitemap.xml",
-        "https://npsc.nagaland.gov.in/robots.txt",
-        "https://npsc.nagaland.gov.in/notifications",
-        "https://npsc.nagaland.gov.in/notices",
-        "https://npsc.nagaland.gov.in/recruitment",
-        "https://npsc.nagaland.gov.in/recruitment-notices",
-        "https://npsc.nagaland.gov.in/career"
+        "https://npsc.nagaland.gov.in/"
       ]
     },
     {
@@ -3023,12 +2788,10 @@ export const discoveryMeta = {
     {
       "id": "telangana-psc",
       "discovered": 0,
-      "checked": true,
-      "fetchedUrl": "https://www.tgpsc.gov.in/",
-      "method": "fetch",
-      "pages": [
-        "https://www.tgpsc.gov.in/"
-      ]
+      "checked": false,
+      "fetchedUrl": null,
+      "method": null,
+      "pages": []
     },
     {
       "id": "tripura-psc",
@@ -3383,7 +3146,7 @@ export const discoveryMeta = {
     },
     {
       "id": "ongc",
-      "discovered": 12,
+      "discovered": 0,
       "checked": true,
       "fetchedUrl": "https://www.ongcindia.com/web/eng/career/recruitment-notice",
       "method": "mixed",
