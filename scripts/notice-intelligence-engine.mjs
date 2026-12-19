@@ -29,6 +29,22 @@ function linksFromHtml(html,pageUrl,source){
  while((m=re.exec(html))&&found.length<25){const title=clean(m[2]);let url=null;try{url=canonical(new URL(m[1],pageUrl).href)}catch{}if(!url||!allowedHost(url,pageUrl)||title.length<14||title.length>240||noiseTitle.test(title)||rejectWords.test(title+" "+url)||!noticeWords.test(title+" "+url))continue;found.push({title,url})}
  return [...new Map(found.map(x=>[x.url,x])).values()];
 }
+function linksFromXml(xml,pageUrl){
+ const found=[];
+ const push=(title,raw)=>{
+  let url=null;try{url=canonical(new URL(raw,pageUrl).href)}catch{}
+  const cleanTitle=clean(title);
+  if(!url||!allowedHost(url,pageUrl)||cleanTitle.length<12||cleanTitle.length>240||noiseTitle.test(cleanTitle)||rejectWords.test(cleanTitle+" "+url)||!noticeWords.test(cleanTitle+" "+url))return;
+  found.push({title:cleanTitle,url});
+ };
+ const itemRe=/<item\\b[\\s\\S]*?<title[^>]*>([\\s\\S]*?)<\\/title>[\\s\\S]*?<link[^>]*>([\\s\\S]*?)<\\/link>[\\s\\S]*?<\\/item>/gi;
+ let m;while((m=itemRe.exec(xml))&&found.length<30)push(m[1],m[2].trim());
+ const atomRe=/<entry\\b[\\s\\S]*?<title[^>]*>([\\s\\S]*?)<\\/title>[\\s\\S]*?<link\\b[^>]*href=["']([^"']+)["'][^>]*>[\\s\\S]*?<\\/entry>/gi;
+ while((m=atomRe.exec(xml))&&found.length<30)push(m[1],m[2]);
+ const locRe=/<loc[^>]*>([\\s\\S]*?)<\\/loc>/gi;
+ while((m=locRe.exec(xml))&&found.length<30){const raw=m[1].trim();const title=decodeURIComponent(raw.split("/").pop()||"Official notice").replace(/[._-]+/g," ");push(title,raw)}
+ return [...new Map(found.map(x=>[x.url,x])).values()];
+}
 async function fetchWithRetry(url){
  let last=null;
  for(let attempt=1;attempt<=2;attempt++){
@@ -129,7 +145,8 @@ async function processSource(source){
   local.results.push({id:source.id,organization:source.organization,health:previous?.[0]?.health||"unknown",checkedAt:now(),pages:0,notices:0,deferredUntil:retryAt,error:"Deferred by persisted exponential backoff"});
   return;
  }
- const baseUrls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
+ const commonFeeds=["sitemap.xml","feed/","feed","rss.xml","atom.xml"].map(p=>{try{return new URL(p,source.updatesUrl).href}catch{return null}});
+ const baseUrls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[]),...commonFeeds].filter((x,i,a)=>x&&a.indexOf(x)===i);
  const urls=[...new Set(baseUrls.flatMap(u=>{const variants=[u];try{const parsed=new URL(u);if(parsed.hostname.startsWith("www."))parsed.hostname=parsed.hostname.slice(4);else parsed.hostname="www."+parsed.hostname;if(parsed.href!==u)variants.push(parsed.href)}catch{}return variants}))];
  const primaryHost=new URL(source.updatesUrl).hostname;
  const candidates=urls.filter(u=>{try{return new URL(u).protocol==="https:"}catch{return false}});
@@ -154,7 +171,9 @@ async function processSource(source){
    if(noticeWords.test(title)&&!rejectWords.test(title))candidatesNotices.push({title,url:page.url,payload:page});
   }else{
    const html=page.bytes.toString("utf8");
-   for(const item of linksFromHtml(html,page.url,source))candidatesNotices.push({...item,payload:null});
+   const xmlLike=/xml|rss|atom/i.test(contentType)||/^\\s*<\\?xml|<rss\\b|<feed\\b/i.test(html.slice(0,1000));
+   const found=xmlLike?linksFromXml(html,page.url):linksFromHtml(html,page.url,source);
+   for(const item of found)candidatesNotices.push({...item,payload:null});
   }
  }
  const unique=[...new Map(candidatesNotices.map(x=>[x.url,x])).values()].slice(0,6);
