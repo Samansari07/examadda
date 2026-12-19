@@ -21,7 +21,7 @@ async function loadPublishedNotices():Promise<NotificationCardItem[]>{
  const key=process.env.SUPABASE_SERVICE_ROLE_KEY;
  if(!base||!key)return [];
  try{
-  const url=base.replace(/\/$/,"")+"/rest/v1/official_notices?select=id,title,canonical_url,notice_type,last_seen_at,extracted_facts,official_source_registry(organization,category,region)&status=eq.published&order=last_seen_at.desc&limit=100";
+  const url=(base.endsWith("/")?base.slice(0,-1):base)+"/rest/v1/official_notices?select=id,title,canonical_url,notice_type,last_seen_at,extracted_facts,official_source_registry(organization,category,region)&status=eq.published&order=last_seen_at.desc&limit=100";
   const response=await fetch(url,{headers:{apikey:key,Authorization:"Bearer "+key},cache:"no-store",signal:AbortSignal.timeout(8000)});
   if(!response.ok)return [];
   const rows=await response.json();
