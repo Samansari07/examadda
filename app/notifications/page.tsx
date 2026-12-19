@@ -14,9 +14,31 @@ type NotificationCardItem={
  notificationUrl?:string; applyUrl?:string; applicationLastDate?:string; examDate?:string; qualification?:string; description:string;
 };
 
-export default function NotificationsPage(){
+export const dynamic="force-dynamic";
+
+async function loadPublishedNotices():Promise<NotificationCardItem[]>{
+ const base=process.env.SUPABASE_URL;
+ const key=process.env.SUPABASE_SERVICE_ROLE_KEY;
+ if(!base||!key)return [];
+ try{
+  const url=base.replace(/\\/$/,"")+"/rest/v1/official_notices?select=id,title,canonical_url,notice_type,last_seen_at,extracted_facts,official_source_registry(organization,category,region)&status=eq.published&order=last_seen_at.desc&limit=100";
+  const response=await fetch(url,{headers:{apikey:key,Authorization:"Bearer "+key},cache:"no-store",signal:AbortSignal.timeout(8000)});
+  if(!response.ok)return [];
+  const rows=await response.json();
+  return rows.map((row:any)=>{
+   const source=Array.isArray(row.official_source_registry)?row.official_source_registry[0]:row.official_source_registry;
+   const facts=row.extracted_facts||{};
+   const type=String(row.notice_type||"notice").toLowerCase();
+   const stage:NotificationCardItem["stage"]=type.includes("result")?"Result":type.includes("admit")?"Admit Card":type.includes("answer")?"Answer Key":type.includes("recruit")?"Recruitment":"Notice";
+   return {id:"db-"+row.id,title:String(row.title||"Official notice"),organization:String(source?.organization||"Government authority"),category:String(source?.category||"Government notification"),stage,status:"Verified official",lastChecked:String(row.last_seen_at||"").slice(0,10),officialUrl:String(row.canonical_url),notificationUrl:String(row.canonical_url),applicationLastDate:facts.application_last_date,examDate:facts.exam_date,description:"Human-reviewed official notice. Open the original authority document for complete terms and conditions."};
+  });
+ }catch{return []}
+}
+
+export default async function NotificationsPage(){
+ const databaseNotices=await loadPublishedNotices();
  const discovered=discoveredOfficialNotices as unknown as NotificationCardItem[];
- const rawMerged:NotificationCardItem[]=[...autoNotifications,...discovered,...notifications.filter(n=>!autoNotifications.some(a=>a.notificationUrl===n.notificationUrl)&&!discovered.some(d=>d.notificationUrl===n.notificationUrl))];
+ const rawMerged:NotificationCardItem[]=[...databaseNotices,...autoNotifications,...discovered,...notifications.filter(n=>!databaseNotices.some(a=>a.notificationUrl===n.notificationUrl)&&!autoNotifications.some(a=>a.notificationUrl===n.notificationUrl)&&!discovered.some(d=>d.notificationUrl===n.notificationUrl))];
  const merged=rawMerged.filter(n=>isFeedUseful(n)).sort((a,b)=>new Date(b.publishedDate||b.lastChecked).getTime()-new Date(a.publishedDate||a.lastChecked).getTime());
  const open=merged.filter(n=>n.stage==="Application Open");
  const other=merged.filter(n=>n.stage!=="Application Open");
