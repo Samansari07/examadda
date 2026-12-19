@@ -55,27 +55,12 @@ export async function POST(request: NextRequest) {
     if (!reviewId || !["approve", "reject"].includes(decision)) {
       return NextResponse.json({ error: "reviewId and a valid decision are required." }, { status: 400 });
     }
-    const queueRows = await db(`notice_review_queue?select=id,notice_id,state&id=eq.${encodeURIComponent(reviewId)}&limit=1`);
-    const queue = queueRows[0];
-    if (!queue) return NextResponse.json({ error: "Review item not found." }, { status: 404 });
-    if (queue.state === "approved" || queue.state === "rejected") {
-      return NextResponse.json({ error: "This item has already been resolved." }, { status: 409 });
-    }
-    const nextState = decision === "approve" ? "approved" : "rejected";
-    const noticeStatus = decision === "approve" ? "published" : "rejected";
-    const at = new Date().toISOString();
-    await db(`notice_review_queue?id=eq.${encodeURIComponent(reviewId)}`, "PATCH", {
-      state: nextState, resolved_at: at, updated_at: at, resolution_note: note || null,
+    const result = await db("rpc/resolve_notice_review", "POST", {
+      p_review_id: reviewId,
+      p_decision: decision,
+      p_note: note || null,
     });
-    await db(`official_notices?id=eq.${encodeURIComponent(queue.notice_id)}`, "PATCH", {
-      status: noticeStatus, reviewed_at: at, reviewed_by: "notice-review-admin", reviewer_note: note || null,
-    });
-    await db("notice_audit_log", "POST", {
-      notice_id: queue.notice_id, actor: "notice-review-admin",
-      action: decision === "approve" ? "human_approved_and_published" : "human_rejected",
-      note: note || null, after_data: { status: noticeStatus, review_id: reviewId },
-    });
-    return NextResponse.json({ success: true, status: noticeStatus });
+    return NextResponse.json(result?.[0] || result || { success: true });
   } catch (error) {
     return NextResponse.json({ error: String((error as Error).message || error) }, { status: 500 });
   }
