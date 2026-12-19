@@ -81,7 +81,7 @@ async function db(pathName,method="GET",body){
  const res=await fetch(baseUrl.replace(/\/$/,"")+"/rest/v1/"+pathName,{method,headers:{apikey:serviceKey,authorization:"Bearer "+serviceKey,"content-type":"application/json",prefer:"resolution=merge-duplicates,return=representation"},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
  const raw=await res.text();if(!res.ok)throw new Error("Supabase "+res.status+": "+raw.slice(0,600));return raw?JSON.parse(raw):null;
 }
-const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],results:[]};
+const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],persistenceErrors:[],results:[]};
 let nextSource=0;
 async function processSource(source){
  const urls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
@@ -134,7 +134,7 @@ async function processSource(source){
       if(!prior?.length)await db("notice_review_queue","POST",{notice_id:noticeId,priority:decision.core.length?"high":"normal",reason:decision.reason,state:"pending"});
     }
     if(noticeId&&isNew)await db("notice_audit_log","POST",{notice_id:noticeId,actor:"notice-intelligence-bot",action:"notice_detected",after_data:{status,confidence:decision.confidence,document_sha256:documentHash,evidence_count:evidence.length},note:decision.reason});
-   }catch(e){local.errors.push({source:source.id,url:candidate.url,error:String(e.message||e)})}
+   }catch(e){const failure={source:source.id,url:candidate.url,error:String(e.message||e)};local.errors.push(failure);local.persistenceErrors.push(failure)}
   }
  }
  if(hasDb){
@@ -144,7 +144,7 @@ async function processSource(source){
    const retryDelay=Math.min(24*60,30*Math.pow(2,Math.min(failures-1,5)));
    await db("official_source_registry?on_conflict=id","POST",{...sourceRow,health:sourceRun.health,last_checked_at:sourceRun.checkedAt,last_success_at:sourceRun.pages?sourceRun.checkedAt:(previous?.[0]?.last_success_at||null),consecutive_failures:failures,last_error:sourceRun.pages?null:sourceRun.error,updated_at:now(),next_retry_at:sourceRun.pages?null:new Date(Date.now()+retryDelay*60*1000).toISOString()});
    await db("official_source_checks","POST",{source_id:source.id,requested_url:source.updatesUrl,final_url:fetched[0]?.url||null,http_status:fetched[0]?.status||null,response_ms:fetched[0]?.ms||null,content_type:fetched[0]?.type||null,outcome:sourceRun.health,error_code:sourceRun.pages?null:"FETCH_FAILED",error_message:sourceRun.error,attempt:fetched[0]?.attempt||2,metadata:{pages:sourceRun.pages,notice_candidates:sourceRun.notices}});
-  }catch(e){local.errors.push({source:source.id,error:String(e.message||e)})}
+  }catch(e){const failure={source:source.id,error:String(e.message||e)};local.errors.push(failure);local.persistenceErrors.push(failure)}
  }
  local.results.push(sourceRun);
 }
@@ -153,5 +153,5 @@ await Promise.all(workers);
 const outDir=path.join(root,"artifacts","notice-intelligence");await fs.mkdir(outDir,{recursive:true});
 await fs.writeFile(path.join(outDir,"last-run.json"),JSON.stringify(local,null,2));
 console.log(JSON.stringify({...local,results:local.results.map(x=>({...x,error:x.error?String(x.error).slice(0,160):null}))},null,2));
-if(hasDb&&local.errors.length>Math.max(5,registry.length*0.25))process.exitCode=1;
+if(hasDb&&local.persistenceErrors.length>0){console.error("Database persistence failures:",local.persistenceErrors.length);process.exitCode=1};
 if(!hasDb)console.warn("SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY missing: discovery completed locally; evidence was not persisted to the database.");
