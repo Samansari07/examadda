@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "scripts/notice-intelligence-engine.mjs"
+      - "scripts/generate-exam-data-candidates.mjs"
       - "config/official-sources.json"
       - "supabase/migrations/**"
       - ".github/workflows/notice-intelligence.yml"
@@ -32,8 +33,11 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-hin
-      - name: Validate engine syntax
-        run: node --check scripts/notice-intelligence-engine.mjs
+      - name: Validate engine and exam-data generator
+        run: |
+          node --check scripts/notice-intelligence-engine.mjs
+          node --check scripts/generate-exam-data-candidates.mjs
+          node scripts/generate-exam-data-candidates.mjs --self-test
       - name: Validate database credentials
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -46,7 +50,9 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           ENABLE_OCR: "true"
-        run: node scripts/notice-intelligence-engine.mjs
+        run: |
+          node scripts/notice-intelligence-engine.mjs
+          node scripts/generate-exam-data-candidates.mjs
       - name: Upload scan report
         if: always()
         uses: actions/upload-artifact@v7
