@@ -202,11 +202,20 @@ async function processSource(source){
   const evidence=facts.map(f=>({field_name:f.field,field_value:f.value,source_url:candidate.url,document_sha256:documentHash,page_number:Math.max(1,extracted.pages.findIndex(p=>p.includes(f.snippet.slice(0,30)))+1),snippet:f.snippet,extraction_method:extracted.method,confidence:decision.confidence}));
   if(hasDb){
    try{
-    const existing=await db("official_notices?select=id,status&canonical_url=eq."+encodeURIComponent(candidate.url)+"&limit=1");
+    const existing=await db("official_notices?select=id,status,reviewed_at,reviewed_by&canonical_url=eq."+encodeURIComponent(candidate.url)+"&limit=1");
     let noticeId=existing?.[0]?.id;
     const isNew=!noticeId;
     if(isNew){const saved=await db("official_notices","POST",notice);noticeId=saved?.[0]?.id}
-    else await db("official_notices?id=eq."+encodeURIComponent(noticeId),"PATCH",{last_seen_at:now()});
+    else {
+     const priorNotice=existing?.[0];
+     const preserveHumanDecision=priorNotice?.status==="published"||priorNotice?.status==="rejected"||(priorNotice?.status==="verified"&&(priorNotice?.reviewed_at||priorNotice?.reviewed_by));
+     await db("official_notices?id=eq."+encodeURIComponent(noticeId),"PATCH",{
+      last_seen_at:now(),document_sha256:documentHash,document_mime:payload.type||null,
+      extracted_text:extracted.text.slice(0,50000),extracted_facts:Object.fromEntries(facts.map(x=>[x.field,x.value])),
+      confidence:decision.confidence,
+      ...(preserveHumanDecision?{}:{status:"review_required",review_reason:decision.reason})
+     });
+    }
     if(noticeId&&evidence.length)await db("notice_evidence?on_conflict=notice_id,field_name,field_value,page_number","POST",evidence.map(x=>({...x,notice_id:noticeId})));
     if(noticeId&&status==="review_required"&&existing?.[0]?.status!=="published"&&existing?.[0]?.status!=="rejected"){
       const prior=await db("notice_review_queue?select=id&notice_id=eq."+encodeURIComponent(noticeId)+"&limit=1");
