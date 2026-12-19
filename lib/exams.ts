@@ -173,5 +173,7 @@ export const exams:Exam[]=dedupedExamRecords.map(e=>{
      :e.description
  };
  const applied=applyAutoExamData(gated);
- return {...applied,lifecycleStatus:inferExamLifecycle(applied,autoNotifications)};
+ const lifecycleStatus=inferExamLifecycle(applied,autoNotifications);
+ const completedCycle=["cycle-closed","historical","exam-completed","result-declared"].includes(lifecycleStatus);
+ return {...applied,...(completedCycle?{dataStatus:"historical-reference" as const}:{}),lifecycleStatus};
 });
