@@ -142,8 +142,8 @@ async function processSource(source){
    const previous=await db("official_source_registry?select=last_success_at,consecutive_failures&id=eq."+encodeURIComponent(source.id)+"&limit=1");
    const failures=sourceRun.pages?0:Number(previous?.[0]?.consecutive_failures||0)+1;
    const retryDelay=Math.min(24*60,30*Math.pow(2,Math.min(failures-1,5)));
-   await db("official_source_registry?on_conflict=id","POST",{...sourceRow,health:sourceRun.health,last_checked_at:sourceRun.checkedAt,last_success_at:sourceRun.pages?sourceRun.checkedAt:(previous?.[0]?.last_success_at||null),consecutive_failures:failures,last_error:sourceRun.pages?null:sourceRun.error,next_retry_at:sourceRun.pages?null:new Date(Date.now()+retryDelay*60*1000).toISOString()});
-   await db("official_source_checks","POST",{source_id:source.id,requested_url:source.updatesUrl,final_url:fetched[0]?.url||null,http_status:fetched[0]?.status||null,response_ms:fetched[0]?.ms||null,content_type:fetched[0]?.type||null,outcome:sourceRun.health,error_code:sourceRun.pages?null:"FETCH_FAILED",error_message:sourceRun.error,attempt:2,metadata:{pages:sourceRun.pages,notice_candidates:sourceRun.notices}});
+   await db("official_source_registry?on_conflict=id","POST",{...sourceRow,health:sourceRun.health,last_checked_at:sourceRun.checkedAt,last_success_at:sourceRun.pages?sourceRun.checkedAt:(previous?.[0]?.last_success_at||null),consecutive_failures:failures,last_error:sourceRun.pages?null:sourceRun.error,updated_at:now(),next_retry_at:sourceRun.pages?null:new Date(Date.now()+retryDelay*60*1000).toISOString()});
+   await db("official_source_checks","POST",{source_id:source.id,requested_url:source.updatesUrl,final_url:fetched[0]?.url||null,http_status:fetched[0]?.status||null,response_ms:fetched[0]?.ms||null,content_type:fetched[0]?.type||null,outcome:sourceRun.health,error_code:sourceRun.pages?null:"FETCH_FAILED",error_message:sourceRun.error,attempt:fetched[0]?.attempt||2,metadata:{pages:sourceRun.pages,notice_candidates:sourceRun.notices}});
   }catch(e){local.errors.push({source:source.id,error:String(e.message||e)})}
  }
  local.results.push(sourceRun);
