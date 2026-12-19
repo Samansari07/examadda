@@ -25,7 +25,7 @@ function canonical(raw){try{const u=new URL(raw);u.hash="";return u.href}catch{r
 function allowedHost(candidate,primary){try{const a=new URL(candidate).hostname.replace(/^www\./,"");const b=new URL(primary).hostname.replace(/^www\./,"");return a===b||a.endsWith("."+b)}catch{return false}}
 function linksFromHtml(html,pageUrl,source){
  const found=[];const re=/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;let m;
- while((m=re.exec(html))&&found.length<25){const title=clean(m[2]);const url=canonical(new URL(m[1],pageUrl).href);if(!url||!allowedHost(url,source.updatesUrl)||title.length<14||title.length>240||noiseTitle.test(title)||rejectWords.test(title+" "+url)||!noticeWords.test(title+" "+url))continue;found.push({title,url})}
+ while((m=re.exec(html))&&found.length<25){const title=clean(m[2]);let url=null;try{url=canonical(new URL(m[1],pageUrl).href)}catch{}if(!url||!allowedHost(url,source.updatesUrl)||title.length<14||title.length>240||noiseTitle.test(title)||rejectWords.test(title+" "+url)||!noticeWords.test(title+" "+url))continue;found.push({title,url})}
  return [...new Map(found.map(x=>[x.url,x])).values()];
 }
 async function fetchWithRetry(url){
@@ -123,11 +123,17 @@ async function processSource(source){
   const evidence=facts.map(f=>({field_name:f.field,field_value:f.value,source_url:candidate.url,document_sha256:documentHash,page_number:Math.max(1,extracted.pages.findIndex(p=>p.includes(f.snippet.slice(0,30)))+1),snippet:f.snippet,extraction_method:extracted.method,confidence:decision.confidence}));
   if(hasDb){
    try{
-    const saved=await db("official_notices?on_conflict=canonical_url","POST",notice);
-    const noticeId=saved?.[0]?.id;
+    const existing=await db("official_notices?select=id,status&canonical_url=eq."+encodeURIComponent(candidate.url)+"&limit=1");
+    let noticeId=existing?.[0]?.id;
+    const isNew=!noticeId;
+    if(isNew){const saved=await db("official_notices","POST",notice);noticeId=saved?.[0]?.id}
+    else await db("official_notices?id=eq."+encodeURIComponent(noticeId),"PATCH",{last_seen_at:now()});
     if(noticeId&&evidence.length)await db("notice_evidence?on_conflict=notice_id,field_name,field_value,page_number","POST",evidence.map(x=>({...x,notice_id:noticeId})));
-    if(noticeId&&status==="review_required")await db("notice_review_queue?on_conflict=notice_id","POST",{notice_id:noticeId,priority:decision.core.length?"high":"normal",reason:decision.reason,state:"pending"});
-    if(noticeId)await db("notice_audit_log","POST",{notice_id:noticeId,actor:"notice-intelligence-bot",action:"notice_detected",after_data:{status,confidence:decision.confidence,document_sha256:documentHash,evidence_count:evidence.length},note:decision.reason});
+    if(noticeId&&status==="review_required"&&existing?.[0]?.status!=="published"&&existing?.[0]?.status!=="rejected"){
+      const prior=await db("notice_review_queue?select=id&notice_id=eq."+encodeURIComponent(noticeId)+"&limit=1");
+      if(!prior?.length)await db("notice_review_queue","POST",{notice_id:noticeId,priority:decision.core.length?"high":"normal",reason:decision.reason,state:"pending"});
+    }
+    if(noticeId&&isNew)await db("notice_audit_log","POST",{notice_id:noticeId,actor:"notice-intelligence-bot",action:"notice_detected",after_data:{status,confidence:decision.confidence,document_sha256:documentHash,evidence_count:evidence.length},note:decision.reason});
    }catch(e){local.errors.push({source:source.id,url:candidate.url,error:String(e.message||e)})}
   }
  }
