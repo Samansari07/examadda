@@ -1901,18 +1901,6 @@ export const discoveredOfficialNotices = [
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-indiapost-07c5e2d3ebaf0e02",
-    "title": "GDS Online Engagement",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
-  },
-  {
     "id": "auto-indiapost-8a788b092c421eb4",
     "title": "Recruitment Rules Recruitment Rules",
     "organization": "India Post",
@@ -1935,6 +1923,42 @@ export const discoveredOfficialNotices = [
     "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
     "notificationUrl": "https://indiapost.gov.in/vacancies",
     "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-jharkhand-recruitment-e6f9fe86f8e54173",
+    "title": "3 Vacant SeMT positions in Jharkhand.Last Date to apply - 8th December 2020.",
+    "organization": "Jharkhand Government Recruitment Portal",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://recruitment.jharkhand.gov.in/",
+    "notificationUrl": "https://recruitment.jharkhand.gov.in/",
+    "description": "Detected automatically from the registered official Jharkhand Government Recruitment Portal source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
+  },
+  {
+    "id": "auto-jharkhand-recruitment-d023daba2e6552ec",
+    "title": "Notice for Walk in Interview",
+    "organization": "Jharkhand Government Recruitment Portal",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://recruitment.jharkhand.gov.in/",
+    "notificationUrl": "https://recruitment.jharkhand.gov.in/RecruitmentDoc/Public/30-12-2020/30122020034005835NOTICE_FOR_WALK-IN-INTERVIEW.PDF",
+    "description": "Detected automatically from the registered official Jharkhand Government Recruitment Portal source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-jharkhand-recruitment-188409ae56bfeb31",
+    "title": "Recruitment Portal",
+    "organization": "Jharkhand Government Recruitment Portal",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://recruitment.jharkhand.gov.in/",
+    "notificationUrl": "http://recruitment.jharkhand.gov.in/",
+    "description": "Detected automatically from the registered official Jharkhand Government Recruitment Portal source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-jharkhand-psc-0b26468152a5a3ac",
@@ -2561,6 +2585,18 @@ export const discoveredOfficialNotices = [
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-kerala-employment-4f0d469feb16d427",
+    "title": "ng skill training or preparations for competitive examinations",
+    "organization": "Kerala Employment Portal",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://www.employment.kerala.gov.in/",
+    "notificationUrl": "https://www.employment.kerala.gov.in/bundles/app/helppdf/connect_to_work_help.pdf?vsf34",
+    "description": "Detected automatically from the registered official Kerala Employment Portal source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-kerala-psc-37c45556314fa75d",
     "title": "Answer Key-OMR Exams",
     "organization": "Kerala Public Service Commission",
@@ -3017,6 +3053,18 @@ export const discoveredOfficialNotices = [
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-mcc-f0b4a7ffe13ef8d3",
+    "title": "CLEAR VACANCY ROUND 3 (MD/MS/DNB) – PG COUNSELLING 2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261130492821281.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-mcc-db4a451f3f57c982",
     "title": "CLEAR VACANCY SECOND STRAY VACANCY ROUND OF UG COUNSELLING 2026 FOR MBBS",
     "organization": "Medical Counselling Committee",
@@ -3038,6 +3086,30 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-19",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151192074765.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-f56197fb4e746cc6",
+    "title": "Final Allotment Result for MDS Round 4",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611201704116394.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-9a091971bf879b55",
+    "title": "Final Allotment Result for PG 2026 Round 2",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611202051238408.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -3122,6 +3194,18 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-19",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/07/202608012029012861.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-c68ac163034c2dea",
+    "title": "Notice for Reporting schedule of Round 2 of PG Counselling 2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Upcoming",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/20261120750611410.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -3314,6 +3398,30 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-19",
     "officialUrl": "https://mcc.nic.in/current-events-ug/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609151605377053.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-8b4ebcb2b035ef47",
+    "title": "UPDATED CLEAR VACANCY ROUND 2 (MD/MS/DNB) – PG COUNSELLING 2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611131910898804.pdf",
+    "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-mcc-fd7db9c22feb8f71",
+    "title": "VIRTUAL VACANCY ROUND 3 (MD/MS/DNB) – PG COUNSELLING 2026",
+    "organization": "Medical Counselling Committee",
+    "category": "Medical Counselling",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://mcc.nic.in/current-events-ug/",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611301075748099.pdf",
     "description": "Detected automatically from the registered official Medical Counselling Committee source. The original authority notice remains the controlling source."
   },
   {
@@ -4671,6 +4779,582 @@ export const discoveredOfficialNotices = [
     "officialUrl": "https://mpsc.meghalaya.gov.in/",
     "notificationUrl": "https://mpsc.meghalaya.gov.in/programme/Notice14Nov2025c.pdf",
     "description": "Detected automatically from the registered official Meghalaya Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-b9d1f71887c346e2",
+    "title": "Addendum No. NPSC/EXAM-3/2023 dt. 10.05.2023 (CTSE (Agri., Allied & Others) 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/168371302965014",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-fe6ea8e6503bfa02",
+    "title": "Addendum No. NPSC/EXAM-3/2023 dt. 24.05.2023 (CTSE (Agri., Allied & Others) 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/168491874522623",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-b2c1ca0a14219902",
+    "title": "Addendum NO.NPSC/ADVT-1/04 (VOL-1) dt.15.04.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171317888830995",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-08c2b31a60bab19a",
+    "title": "Addendum/Corrigendum No. NPSC/EXAM-19/2023 dt. 13.12.2023(NCS, NPS & Allied Services Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/170245427865623",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-4cdcaed008fd0513",
+    "title": "Addendum/Corrigendum No. NPSC/EXAM-21/2023 dt.12.05.2026 (CESE 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177850200769543",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-716f8e5dc90dce0b",
+    "title": "Addendum/Corrigendum No. NPSC/EXAM-21/2023 dt.18.05.2026 (CESE 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177909945289247",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-d6fafd5a0952048d",
+    "title": "Addendum/Corrigendum No. NPSC/EXAM-3/2023 dt. 02.05.2023 (CTSE (Agri., Allied & Others) 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/168302531322268",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-79a8e4c5835596f5",
+    "title": "Addendum/Corrigendum NO.NPSC.ADVT-1/04(VOL-1) dt. 28.04.2025 (CTSE 2025)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174584003729942",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-5156b9eb56a62d64",
+    "title": "Addendum/Corrigendum NO.NPSC/ADVT-1/04 (VOL-1) dt. 14.05.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171568057095717",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-866600ba76681ab7",
+    "title": "Addendum/Corrigendum NO.NPSC/ADVT-1/04 (VOL-1) dt. 24.04.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171395215545572",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-677c971c266d7589",
+    "title": "Addendum/Corrigendum No.NPSC/ADVT-1/04(VOL-1) dt. 10.07.2026 (Combined Technical Services Examination 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178368103842856",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-85562caa0dacc5b6",
+    "title": "Addendum/Corrigendum No.NPSC/ADVT-1/04(VOL-1) dt. 15.07.2026 (Combined Technical Services Examination 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178411279766959",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-6ed3b32cc6a23c99",
+    "title": "Addendum/Notification NO.NPSC/ADVT-1/04 (VOL-1) dt. 30.04.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171446854113705",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-0eaf7ae86cfd4830",
+    "title": "Advertisement No. NPSC-1/04 (VOL-I) dt. 07.04.2025 (Combined Technical Services Examination 2025)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174401590798216",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-6e59e05ae59e2bbf",
+    "title": "Advertisement No. NPSC-1/04 (VOL-I) dt. 28.03.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171162070074720",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-2d5539295b232c55",
+    "title": "Advertisement No. NPSC-2/CESE-2024 dt. 15.06.2024 (Common Educational Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171843559598873",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-9648ee425a3a970c",
+    "title": "Advertisement No. NPSC-4/NCS-2024 dt. 25.09.2024 (NCS, NPS & Allied Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172725907881402",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-08dcc84701aa89a5",
+    "title": "Advertisement No. NPSC/ESTT-4/2024 dt. 10.06.2025",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174955509092847",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-8b36ce2711125310",
+    "title": "Advertisement NO. NPSC/EXAM-18/2023 dt. 17.09.2024 (Stenographer Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172656164695523",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-67b703ca00c41b2e",
+    "title": "Advertisement NO. NPSC/EXAM-18/2023 dt. 19.08.2026 (Stenographer Recruitment Examination 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178713486224731",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-b9cb44823dc1b3a3",
+    "title": "Advertisement NO. NPSC/EXAM-18/2023 dt. 25.08.2023 (Stenographer Recruitment Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169295649178276",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-424fee6b5806230d",
+    "title": "Advertisement No. NPSC/EXAM-19/2023 dt. 27.09.2023(NCS, NPS & Allied Services Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169580509742005",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-277e9ef040b6b737",
+    "title": "Advertisement NO.NPSC-4/CESE-2023 dt. 15.09.2023 (Common Educational Services Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169477634427400",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-8837123efbb6cdd8",
+    "title": "Advertisement No.NPSC/ADVT-1/04(VOL-1) dt. 25.06.2026 (Combined Technical Services Examination 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178237788571003",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-a867926e3d0da2a8",
+    "title": "Advertisement NO.NPSC/EXAM-21/2023 dt. 29.04.2026 (Common Educational Services Examination 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177745594534313",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-8c6bbadc43a381c8",
+    "title": "Advertisement NO.NPSC/EXAM-5/2025 dt. 28.10.2025 (NCS, NPS & Allied Services Examination 2025)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/176163778915978",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-38fa680fbcce1f71",
+    "title": "Corrigendum NO. NPSC. ADVT-1/04 ( VOL-1) dt. 20.09.2023 CTSE (Engg. Services ) 2023",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169520802383606",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-3854f28ffff7ea9c",
+    "title": "Corrigendum NO. NPSC/EXAM-18/2023 dt. 15.10.2024 (Stenographer Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172898115057268",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-a760f1796a3f9971",
+    "title": "Corrigendum No. NPSC/EXAM-19/2023 dt. 06.08.2024 (NCS, NPS & Allied Services Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172293613246394",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-ea4f244b7b36ef40",
+    "title": "Corrigendum No. NPSC/EXAM-19/2023 dt. 09.07.2024 (NCS, NPS & Allied Services Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172059547464598",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-0f3e8b7298a07007",
+    "title": "Corrigendum No. NPSC/EXAM-21/2023 dt. 14.10.2023 (Common Educational Services Examination 2023)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169726681741655",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-d48ec7cb237da7e5",
+    "title": "Corrigendum No. NPSC/EXAM-21/2023 dt.23.06.2026 (CESE 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178220678670542",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-63f6bf2502a2e67d",
+    "title": "Corrigendum No. NPSC/EXAM-21/2023 dt.27.05.2026 (CESE 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177987018856670",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-e5709149a15918af",
+    "title": "Corrigendum No. NPSC/EXAM-9/2024 dt. 05.11.2024 (NCS, NPS & Allied Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/173079457275074",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-d241d32660f0d4cb",
+    "title": "Corrigendum No. NPSC/EXAM-9/2024 dt. 07.10.2024 (NCS, NPS & Allied Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172828840484106",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-c7bded9b98e859b3",
+    "title": "Corrigendum NO.NPSC/ADVT-1/04 (VOL-1) dt. 01.04.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171212046567142",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-f0465719a98c2034",
+    "title": "Corrigendum NO.NPSC/ADVT-1/04 (VOL-1) dt. 02.07.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171999051054039",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-d8cf8ec7e983841b",
+    "title": "Corrigendum NO.NPSC/ADVT-1/04 (VOL-1) dt. 17.04.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171334595659625",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-4163dedb9f738f43",
+    "title": "Corrigendum NO.NPSC/ADVT-1/04 (VOL-1) dt. 29.03.2024 (Combined Technical Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171168490842193",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-6b8e8906a0bea0b1",
+    "title": "Corrigendum No.NPSC/ADVT-1/04(VOL-1) dt. 17.07.2026 (Combined Technical Services Examination 2026)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/178438090285416",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-0cb4bfea0b32458a",
+    "title": "Corrigendum NO.NPSC/EXAM-2/2024 dt. 18.07.2024 (Common Educational Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172129674447791",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-d468e95415ce0bbe",
+    "title": "Corrigendum NO.NPSC/EXAM-21/2023 dt. 08.06.2024 (Common Educational Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172042947642869",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-6a8bb6de43aba888",
+    "title": "Corrigendum NO.NPSC/EXAM-21/2023 dt. 12.07.2024 (Common Educational Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/172077099798178",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-47647b0ee86e12cf",
+    "title": "Corrigendum NO.NPSC/EXAM-21/2023 dt. 21.06.2024 (Common Educational Services Examination 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/171894916582988",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-22a494f7c9865f67",
+    "title": "Corrigendum NO.NPSC/EXAM-21/2023 dt.13.05.2025 (CESE 2024)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174712241226320",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-52ed0fcc3cf70c3f",
+    "title": "Corrigendum NO.NPSC/EXAM-5/2022 dt. 02.08.2023 (Backlog post for re- advertisement under CESE 2022)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/169104479447275",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-92f3beac86c1a2ca",
+    "title": "Corrigendum NO.NPSC/EXAM-5/2025 dt. 04.02.2026 (NCS, NPS & Allied Services Examination 2025)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/177019516662914",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-nagaland-psc-a15b927f73e6f9d7",
+    "title": "Corrigendum NPSC/ADVT-1/04 (VOL-1) dt. 01.05.2025 (CTSE 2025)",
+    "organization": "Nagaland Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://npsc.nagaland.gov.in/",
+    "notificationUrl": "https://npsc.nagaland.gov.in/advertisement/174609049363286",
+    "description": "Detected automatically from the registered official Nagaland Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-nagaland-psc-01c46136a5f9e361",
@@ -8334,10 +9018,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-19T15:30:29.994Z",
+  "generatedAt": "2026-12-19T15:35:16.060Z",
   "registeredSources": 78,
-  "checkedSources": 40,
-  "discoveredItems": 694,
+  "checkedSources": 42,
+  "discoveredItems": 751,
   "sourceResults": [
     {
       "id": "upsc",
@@ -8360,7 +9044,7 @@ export const discoveryMeta = {
       "organization": "India Post",
       "checked": true,
       "health": "healthy",
-      "detected": 6,
+      "detected": 5,
       "lastChecked": "2026-12-19"
     },
     {
@@ -8384,7 +9068,7 @@ export const discoveryMeta = {
       "organization": "Nagaland Public Service Commission",
       "checked": true,
       "health": "healthy",
-      "detected": 8,
+      "detected": 57,
       "lastChecked": "2026-12-19"
     },
     {
@@ -8438,8 +9122,8 @@ export const discoveryMeta = {
     {
       "id": "indian-navy",
       "organization": "Indian Navy",
-      "checked": false,
-      "health": "unreachable",
+      "checked": true,
+      "health": "healthy",
       "detected": 0,
       "lastChecked": "2026-12-19"
     },
@@ -8664,7 +9348,7 @@ export const discoveryMeta = {
       "organization": "Medical Counselling Committee",
       "checked": true,
       "health": "healthy",
-      "detected": 52,
+      "detected": 59,
       "lastChecked": "2026-12-19"
     },
     {
@@ -8720,7 +9404,7 @@ export const discoveryMeta = {
       "organization": "Kerala Employment Portal",
       "checked": true,
       "health": "healthy",
-      "detected": 0,
+      "detected": 2,
       "lastChecked": "2026-12-19"
     },
     {
@@ -8744,7 +9428,7 @@ export const discoveryMeta = {
       "organization": "Medical Counselling Committee",
       "checked": true,
       "health": "healthy",
-      "detected": 51,
+      "detected": 58,
       "lastChecked": "2026-12-19"
     },
     {
@@ -8790,9 +9474,9 @@ export const discoveryMeta = {
     {
       "id": "jharkhand-recruitment",
       "organization": "Jharkhand Government Recruitment Portal",
-      "checked": false,
-      "health": "unreachable",
-      "detected": 0,
+      "checked": true,
+      "health": "healthy",
+      "detected": 3,
       "lastChecked": "2026-12-19"
     },
     {
