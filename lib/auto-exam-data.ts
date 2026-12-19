@@ -11,5 +11,4 @@ export const autoExamDataMeta = {
   "policy": "Only conservative values extracted from an official notice/bulletin are applied. Missing or ambiguous fields are never invented."
 };
 
-export const autoExamData:Record<string,AutoExamOverride> = {
-};
+export const autoExamData:Record<string,AutoExamOverride> = {};
