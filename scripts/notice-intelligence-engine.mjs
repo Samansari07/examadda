@@ -17,7 +17,7 @@ const headers={"user-agent":"SarkariPrep-NoticeIntelligence/1.0 (+https://sarkar
 const now=()=>new Date().toISOString();
 const sha=s=>createHash("sha256").update(s).digest("hex");
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const clean=s=>String(s||"").replace(/<script\b[\s\S]*?<\/script>/gi," ").replace(/<style\b[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/\s+/g," ").trim();
+const clean=s=>String(s||"").replace(/\\u0000/g," ").replace(/<script\b[\s\S]*?<\/script>/gi," ").replace(/<style\b[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/\s+/g," ").trim();
 const noticeWords=/recruitment|vacancy|vacancies|advertisement|notification|public notice|exam date|application|corrigendum|schedule|engagement|selection|admission|counselling|counseling|answer key|result/i;
 const rejectWords=/tender|procurement|supplier|vendor|purchase|annual report|audited results|quarterly results|investor relations|privacy policy|cookie policy/i;
 const noiseTitle=/^(home|about|contact|login|register|notice|notices|notification|notifications|recruitment|careers|current openings|read more|click here|important links|quick links)$/i;
@@ -44,17 +44,21 @@ async function fetchWithRetry(url){
  return last;
 }
 async function textFromPayload(payload){
- if(/pdf/i.test(payload.type)||payload.bytes.subarray(0,4).toString()==="%PDF"){
-  const dir=await fs.mkdtemp(path.join(os.tmpdir(),"sp-notice-"));const file=path.join(dir,"notice.pdf");
-  try{await fs.writeFile(file,payload.bytes);let txt="";
-   try{const r=await execFileAsync("pdftotext",["-layout",file,"-"],{maxBuffer:12*1024*1024,timeout:20000});txt=r.stdout||""}catch{}
-   if(!txt.trim()&&process.env.ENABLE_OCR==="true"){
-    const prefix=path.join(dir,"page");try{await execFileAsync("pdftoppm",["-f","1","-l","12","-r","150","-png",file,prefix],{timeout:30000,maxBuffer:1024*1024});const files=(await fs.readdir(dir)).filter(x=>x.endsWith(".png")).sort();const pages=[];for(const f of files){try{const r=await execFileAsync("tesseract",[path.join(dir,f),"stdout","-l","eng"],{timeout:20000,maxBuffer:2*1024*1024});pages.push(r.stdout||"")}catch{}}txt=pages.join("\f")}catch{}
+ const isPdf=/pdf/i.test(payload.type)||payload.bytes.subarray(0,4).toString()==="%PDF";
+ const isImage=/^image\\//i.test(payload.type)||[0xff,0xd8].every((v,i)=>payload.bytes[i]===v)||payload.bytes.subarray(0,4).toString()==="GIF8"||payload.bytes.subarray(0,4).toString()==="\\x89PNG";
+ if(isPdf||isImage){
+  const dir=await fs.mkdtemp(path.join(os.tmpdir(),"sp-notice-"));const ext=isPdf?"pdf":(/png/i.test(payload.type)?"png":/gif/i.test(payload.type)?"gif":"jpg");const file=path.join(dir,"notice."+ext);
+  try{await fs.writeFile(file,payload.bytes);let txt="";let method="pdf_text_unavailable";
+   if(isPdf){try{const r=await execFileAsync("pdftotext",["-layout",file,"-"],{maxBuffer:12*1024*1024,timeout:20000});txt=r.stdout||"";if(txt.trim())method="pdftotext"}catch{}}
+   if((!txt.trim()||isImage)&&process.env.ENABLE_OCR==="true"){
+    if(isPdf){const prefix=path.join(dir,"page");try{await execFileAsync("pdftoppm",["-f","1","-l","12","-r","150","-png",file,prefix],{timeout:30000,maxBuffer:1024*1024});const files=(await fs.readdir(dir)).filter(x=>x.endsWith(".png")).sort();const pages=[];for(const f of files){try{const r=await execFileAsync("tesseract",[path.join(dir,f),"stdout","-l","eng+hin"],{timeout:20000,maxBuffer:2*1024*1024});pages.push(r.stdout||"")}catch{}}if(pages.join("\\f").trim()){txt=pages.join("\\f");method="pdf_ocr"}}catch{}}
+    else{try{const r=await execFileAsync("tesseract",[file,"stdout","-l","eng+hin"],{timeout:30000,maxBuffer:3*1024*1024});txt=r.stdout||"";method=txt.trim()?"image_ocr":"image_text_unavailable"}catch{method="image_text_unavailable"}}
    }
-   return {text:txt,pages:txt.split("\f").map(x=>x.trim()).filter(Boolean),method:txt.trim()?"pdftotext_or_ocr":"pdf_text_unavailable"};
+   txt=txt.replace(/\\u0000/g," ");
+   return {text:txt,pages:txt.split("\\f").map(x=>x.trim()).filter(Boolean),method};
   }finally{await fs.rm(dir,{recursive:true,force:true})}
  }
- const html=payload.bytes.toString("utf8");return {text:clean(html),pages:[clean(html)],method:"html_text"};
+ const html=payload.bytes.toString("utf8").replace(/\\u0000/g," ");return {text:clean(html),pages:[clean(html)],method:"html_text"};
 }
 function extractFacts(text){
  const facts=[];const add=(field,value,regex,method="regex")=>{if(value){const at=text.search(regex);const snippet=text.slice(Math.max(0,at-130),Math.min(text.length,at+260)).replace(/\s+/g," ").trim();if(snippet)facts.push({field,value:String(value).trim(),snippet,method})}};
