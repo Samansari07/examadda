@@ -102,25 +102,36 @@ async function textFromPayload(payload){
  const html=sanitizePostgresValue(payload.bytes.toString("utf8"));return {text:clean(html),pages:[clean(html)],method:"html_text"};
 }
 function extractFacts(text){
- const facts=[];const add=(field,value,regex,method="regex")=>{if(value){const at=text.search(regex);const snippet=text.slice(Math.max(0,at-130),Math.min(text.length,at+260)).replace(/\s+/g," ").trim();if(snippet)facts.push({field,value:String(value).trim(),snippet,method})}};
- const datePattern=/(?:\b\d{1,2}[\s./-](?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)[\s./-]\d{2,4}\b|\b\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b)/i;
- const appRegex=/(?:last date|closing date|last date for (?:submission|receipt)|apply (?:online )?till|application deadline)[\s\S]{0,100}?/i;
- const appAt=text.search(appRegex);if(appAt>=0){const chunk=text.slice(appAt,appAt+220);const d=chunk.match(datePattern);if(d)add("application_last_date",d[0],appRegex)}
- const examRegex=/(?:exam(?:ination)? date|date of examination|written examination|computer based test|cbt date)[\s\S]{0,100}?/i;
- const examAt=text.search(examRegex);if(examAt>=0){const chunk=text.slice(examAt,examAt+220);const d=chunk.match(datePattern);if(d)add("exam_date",d[0],examRegex)}
- const vacancyRegex=/(?:total (?:number of )?vacancies|number of vacancies|vacancies|posts|post count)[\s\S]{0,100}?/i;
- const vacAt=text.search(vacancyRegex);if(vacAt>=0){const chunk=text.slice(vacAt,vacAt+180);const n=chunk.match(/\b\d{1,6}(?:,\d{3})*\b/);if(n)add("vacancies",n[0],vacancyRegex)}
- const ageRegex=/(?:age limit|age as on|maximum age|upper age limit)[\s\S]{0,120}?/i;const ageAt=text.search(ageRegex);if(ageAt>=0){const chunk=text.slice(ageAt,ageAt+220);const nums=[...chunk.matchAll(/\b\d{1,2}\b/g)].map(x=>x[0]);if(nums.length)add("age_limit",nums.join("-"),ageRegex)}
+ const facts=[];
+ const add=(field,value,regex)=>{
+  if(!value)return;
+  const at=text.search(regex);
+  const snippet=text.slice(Math.max(0,at-130),Math.min(text.length,at+260)).replace(/\s+/g," ").trim();
+  if(snippet)facts.push({field,value:String(value).trim(),snippet,method:"strict_context_regex"});
+ };
+ const datePattern=/\b\d{1,2}[./-]\d{1,2}[./-]\d{4}\b|\b\d{1,2}\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{4}\b/i;
+ const appRegex=/(?:last date for online (?:registration|application|submission)|last date to apply|closing date for (?:online )?application|apply online till)[\s\S]{0,70}/i;
+ const appAt=text.search(appRegex);
+ if(appAt>=0){const chunk=text.slice(appAt,appAt+150);const d=chunk.match(datePattern);if(d)add("application_last_date",d[0],appRegex);}
+ const examRegex=/(?:date of (?:the )?examination|examination will be held|exam(?:ination)? date|scheduled to be held on)[\s\S]{0,70}/i;
+ const examAt=text.search(examRegex);
+ if(examAt>=0){const chunk=text.slice(examAt,examAt+150);const d=chunk.match(datePattern);if(d)add("exam_date",d[0],examRegex);}
+ const vacancyRegex=/(?:total (?:number of )?vacancies|number of vacancies|total posts|total number of posts|vacancies\s*[:：-])\s*(?:are\s*)?([\d,]{1,9})/i;
+ const vacancyMatch=text.match(vacancyRegex);
+ if(vacancyMatch){const n=Number(vacancyMatch[1].replace(/,/g,""));if(Number.isInteger(n)&&n>0&&n<=100000&&!(n>=1900&&n<=2099))add("vacancies",n,vacancyRegex);}
+ const minAgeRegex=/(?:minimum age(?: limit)?|not less than)\s*(?:of\s*)?(\d{1,2})\s*years?/i;
+ const maxAgeRegex=/(?:maximum age(?: limit)?|upper age limit|not more than)\s*(?:of\s*)?(\d{1,2})\s*years?/i;
+ const min=text.match(minAgeRegex),max=text.match(maxAgeRegex);
+ if(min&&max){const lo=Number(min[1]),hi=Number(max[1]);if(lo>=16&&hi<=70&&lo<=hi){add("age_limit",lo+"-"+hi,minAgeRegex);}}
  return facts;
 }
 function classify(title,text,facts){
- const all=title+" "+text.slice(0,8000);const core=facts.filter(x=>["application_last_date","exam_date","vacancies"].includes(x.field));
+ const core=facts.filter(x=>["application_last_date","exam_date","vacancies"].includes(x.field));
  const hasOfficialNotice=/notification|advertisement|public notice|corrigendum|recruitment|admission|counselling/i.test(title);
- const conflicts=(facts.some(x=>/to be announced|will be notified|tentative|expected/i.test(x.snippet)));
- let confidence=0.35+(hasOfficialNotice?0.2:0)+(core.length>=2?0.3:core.length===1?0.12:0)+(text.length>1200?0.1:0);
- confidence=Math.min(0.95,confidence);
- const reason=!hasOfficialNotice?"Title does not clearly identify an official notice":!core.length?"No date or vacancy fact could be safely extracted":core.length===1?"Only one core fact extracted; verify against the source PDF":conflicts?"Tentative language detected; human confirmation required":"Automated extraction requires a second-source/cycle check before publication";
- return {confidence,core,reason,autoVerified:hasOfficialNotice&&core.length>=2&&confidence>=0.85&&!conflicts};
+ const reason=!hasOfficialNotice?"Title does not clearly identify an official notice":!core.length?"No date or vacancy fact could be safely extracted": "Facts extracted conservatively; exam-cycle mapping and human review are mandatory before catalogue publication";
+ // A source-host match and regex confidence alone are not proof that a notice
+ // belongs to a particular exam cycle. Never auto-verify a notice here.
+ return {confidence:Math.min(0.95,0.45+(hasOfficialNotice?0.2:0)+(core.length?0.15:0)+(text.length>1200?0.1:0)),core,reason,autoVerified:false};
 }
 async function db(pathName,method="GET",body){
  const res=await fetch(baseUrl.replace(/\/$/,"")+"/rest/v1/"+pathName,{method,headers:{apikey:serviceKey,authorization:"Bearer "+serviceKey,"content-type":"application/json",prefer:"resolution=merge-duplicates,return=representation"},body:body===undefined?undefined:JSON.stringify(sanitizePostgresValue(body)),signal:AbortSignal.timeout(15000)});
