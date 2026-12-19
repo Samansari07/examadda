@@ -82,7 +82,8 @@ async function db(pathName,method="GET",body){
  const raw=await res.text();if(!res.ok)throw new Error("Supabase "+res.status+": "+raw.slice(0,600));return raw?JSON.parse(raw):null;
 }
 const local={runAt:now(),sourceCount:registry.length,checked:0,healthy:0,degraded:0,unreachable:0,notices:0,reviewRequired:0,autoVerified:0,errors:[],results:[]};
-for(const source of registry){
+let nextSource=0;
+async function processSource(source){
  const urls=[source.updatesUrl,...(source.fallbackUrls||[]),...(source.discoveryUrls||[])].filter((x,i,a)=>x&&a.indexOf(x)===i);
  const primaryHost=new URL(source.updatesUrl).hostname;
  const candidates=urls.filter(u=>{try{return new URL(u).protocol==="https:"}catch{return false}});
@@ -93,7 +94,7 @@ for(const source of registry){
   const p=await fetchWithRetry(u);
   if(p.ok){fetched.push(p);sourceRun.pages++;if(fetched.length>=4)break}else{sourceRun.error=p.code+": "+p.error;local.errors.push({source:source.id,...p})}
  }
- sourceRun.health=sourceRun.pages===0?"unreachable":sourceRun.pages===1?"degraded":"healthy";
+ sourceRun.health=sourceRun.pages===0?"unreachable":(fetched[0]?.url===source.updatesUrl?"healthy":"degraded");
  if(sourceRun.pages>0)local.healthy++;else local.unreachable++;
  local.checked++;
  const candidatesNotices=[];
@@ -138,6 +139,8 @@ for(const source of registry){
  }
  local.results.push(sourceRun);
 }
+const workers=Array.from({length:8},async()=>{while(true){const i=nextSource++;if(i>=registry.length)return;await processSource(registry[i]);}});
+await Promise.all(workers);
 const outDir=path.join(root,"artifacts","notice-intelligence");await fs.mkdir(outDir,{recursive:true});
 await fs.writeFile(path.join(outDir,"last-run.json"),JSON.stringify(local,null,2));
 console.log(JSON.stringify({...local,results:local.results.map(x=>({...x,error:x.error?String(x.error).slice(0,160):null}))},null,2));
