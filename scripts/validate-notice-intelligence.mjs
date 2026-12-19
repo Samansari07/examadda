@@ -8,6 +8,8 @@ const registry=JSON.parse(fs.readFileSync(path.join(root,"config/official-source
 const sql=fs.readFileSync(path.join(root,"supabase/migrations/202612190001_notice_intelligence_engine.sql"),"utf8");
 const engine=fs.readFileSync(path.join(root,"scripts/notice-intelligence-engine.mjs"),"utf8");
 const route=fs.readFileSync(path.join(root,"app/api/internal/notice-review/route.ts"),"utf8");
+const candidateSql=fs.readFileSync(path.join(root,"supabase/migrations/202612200001_exam_data_candidates.sql"),"utf8");
+const candidateEngine=fs.readFileSync(path.join(root,"scripts/generate-exam-data-candidates.mjs"),"utf8");
 const page=fs.readFileSync(path.join(root,"app/admin/notice-review/page.tsx"),"utf8");
 const errors=[];
 const nul="\u0000";
@@ -34,5 +36,7 @@ if(!engine.includes("system curl over IPv4 + HTTP/1.1")||!engine.includes('"-o",
 if(!engine.includes('sourceRun.health==="blocked"')||!engine.includes('sourceRun.health==="redirected"'))errors.push("Source health must distinguish blocked and redirected responses.");
 if(!engine.includes("blocked:0,redirected:0,unreachable:0")||!engine.includes('else if(sourceRun.health==="blocked")local.blocked++')||!engine.includes('else if(sourceRun.health==="redirected")local.redirected++'))errors.push("Scan summary must count blocked, redirected, and unreachable sources separately.");
 if(!page.includes("Approve & publish")||!page.includes("Open original official notice"))errors.push("Human review UI missing source/approval controls.");
+if(!candidateSql.includes("create table if not exists public.exam_data_candidates")||!candidateSql.includes("alter table public.exam_data_candidates enable row level security")||!candidateSql.includes("revoke all on public.exam_data_candidates from anon, authenticated"))errors.push("Exam data candidate queue must be private and RLS-protected.");
+if(!candidateEngine.includes("review_state:\"pending_review\"")||!candidateEngine.includes("never updates public exam records")||!candidateEngine.includes("--self-test"))errors.push("Exam data generator must create review-only proposals and include safety self-tests.");
 if(errors.length){console.error("Notice intelligence validation failed:\n- "+errors.join("\n- "));process.exit(1)}
-console.log("Notice intelligence validation passed:",registry.length,"official sources; 6 RLS-protected tables; review API and UI present.");
+console.log("Notice intelligence validation passed:",registry.length,"official sources; 6 notice tables plus private exam candidate queue; review API and UI present.");
