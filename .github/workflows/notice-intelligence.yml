@@ -34,6 +34,13 @@ jobs:
           sudo apt-get install -y -qq poppler-utils tesseract-ocr
       - name: Validate engine syntax
         run: node --check scripts/notice-intelligence-engine.mjs
+      - name: Validate database credentials
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          test -n "$SUPABASE_URL" || (echo "Missing GitHub Actions secret: SUPABASE_URL" && exit 1)
+          test -n "$SUPABASE_SERVICE_ROLE_KEY" || (echo "Missing GitHub Actions secret: SUPABASE_SERVICE_ROLE_KEY" && exit 1)
       - name: Run source registry and notice intelligence scan
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
