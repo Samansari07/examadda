@@ -29,6 +29,7 @@ for(const table of ["official_source_registry","official_source_checks","officia
 }
 for(const token of ["document_sha256","canonical_url","review_required","pdftotext","SUPABASE_SERVICE_ROLE_KEY","notice_evidence","official_source_checks"]){if(!engine.includes(token))errors.push("Engine missing required capability: "+token)}
 if(!route.includes("Authorization")||!route.includes("NOTICE_REVIEW_SECRET")||!route.includes("rpc/resolve_notice_review"))errors.push("Review API must use the protected transactional review RPC.");
+if(!engine.includes("parsed.hostname.startsWith(\"www.\")")||!engine.includes("parsed.hostname=\"www.\"+parsed.hostname"))errors.push("Official source candidates must try www/non-www host variants.");
 if(!engine.includes("system curl over IPv4 + HTTP/1.1")||!engine.includes('"-o",file'))errors.push("Official source fetch must include a curl IPv4/HTTP1.1 fallback.");
 if(!engine.includes('sourceRun.health==="blocked"')||!engine.includes('sourceRun.health==="redirected"'))errors.push("Source health must distinguish blocked and redirected responses.");
 if(!engine.includes("blocked:0,redirected:0,unreachable:0")||!engine.includes('else if(sourceRun.health==="blocked")local.blocked++')||!engine.includes('else if(sourceRun.health==="redirected")local.redirected++'))errors.push("Scan summary must count blocked, redirected, and unreachable sources separately.");
