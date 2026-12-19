@@ -8,16 +8,15 @@ export type AutoNotification = {
 export const autoNotificationMeta = {
   "generatedAt": "2026-12-19",
   "sourceCount": 78,
-  "successfulSources": 38,
-  "healthySources": 38,
+  "successfulSources": 40,
+  "healthySources": 40,
   "degradedSources": 0,
-  "unreachableSources": 40,
+  "unreachableSources": 38,
   "failedSources": [
     "Assam Public Service Commission",
     "Haryana Employment Portal",
     "Staff Selection Commission",
     "Indian Navy",
-    "Bihar Public Service Commission",
     "Karnataka Public Service Commission",
     "Odisha Public Service Commission",
     "Uttarakhand Public Service Commission",
@@ -37,7 +36,6 @@ export const autoNotificationMeta = {
     "Sikkim Public Service Commission",
     "West Bengal Employment Bank",
     "DRDO",
-    "Employment News",
     "Haryana Public Service Commission",
     "Tamil Nadu Public Service Commission",
     "Jharkhand Government Recruitment Portal",
@@ -93,6 +91,162 @@ export const autoNotifications:AutoNotification[] = [
     "officialUrl": "https://www.bhel.com/recruitment",
     "notificationUrl": "https://www.bhel.com/notice-announcement",
     "description": "Detected automatically from the registered official BHEL source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-35ac60abd618f7b8",
+    "title": "71st Combined Competitive Examination Important Notices :- Regarding raising dispute for refund/chargeback of unsuccessful/pending/failed transactions",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-26-02_BPSC-20250626-vmnwcx.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-94dd4975f1433908",
+    "title": "Advertisements",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/advertisement/",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-9b889c85968d4779",
+    "title": "Document Verification Program : Integrated 71st Combined Competitive Examination",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-bcac1619ff5a8c61",
+    "title": "Facility to Candidates to update data in Profile Tab in Online Application System.",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-10-01.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-0f96ca8f10891cc7",
+    "title": "Final Results : District Statistical Officer/Assistant Director Competitive Examination. (Advt. No. 38/2025)",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-de485a58b09a5399",
+    "title": "Important Notice: 146 Disabled (VI, DD &#038; OH) Candidates successful in Integrated 71st Combined Main (Written) Competitive Examination have to appear for Disability Test at IGIMS, Patna as per Schedule mentioned in Notice.",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Upcoming",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-632f1b6cde91e1b7",
+    "title": "Important Notice: For the post of Exploration &#038; Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art &#038; Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-cfca09f27dfdb2e9",
+    "title": "Important Notice: Regarding Introduction of 5th Answer Option &#8216;E&#8217; in MCQ based examinations to be conducted by BPSC.",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-b3b8e34632b31476",
+    "title": "Important Notices :- Regarding raising dispute for refund/chargeback of unsuccessful/pending/failed transactions .",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-98096e0f3c848ae9",
+    "title": "Interview Letter",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/interview-letter/",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-dd8263bff972a1b5",
+    "title": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-2838cdb322a0008f",
+    "title": "Results : Research Officer (Preliminary) Competitive Examination. (Advt. No. 08/2026)",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-bihar-psc-41f015273db7b703",
+    "title": "Tender Notices",
+    "organization": "Bihar Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "notificationUrl": "https://bpsc.bihar.gov.in/tender-notices/",
+    "description": "Detected automatically from the registered official Bihar Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-ctet-a454858098069f45",
@@ -2991,7 +3145,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Jharkhand Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-37c45556314fa75d",
+    "id": "auto-kerala-psc-b0408e9076d75cad",
     "title": "Answer Key-OMR Exams",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -2999,11 +3153,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/answerkey_omrexams",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_omrexams",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-274a1d8e868c2d27",
+    "id": "auto-kerala-psc-bfc1c395481cde09",
     "title": "Answer key-Online Exam",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3011,11 +3165,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/answerkey_onlineexams",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_onlineexams",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-d9b4642e91559d29",
+    "id": "auto-kerala-psc-bf299afc332070c2",
     "title": "Exam Schedule",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3023,7 +3177,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/examinations",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/examinations",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3039,7 +3193,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-39e61c0337589778",
+    "id": "auto-kerala-psc-05de1912b0b5a28f",
     "title": "Interview Schedule",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3047,7 +3201,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/interviews",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/interviews",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3075,7 +3229,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source. Direct document link was not retained because it did not match the registered authority for this organization; the official authority page is shown instead."
   },
   {
-    "id": "auto-kerala-psc-1a0587f41dadec15",
+    "id": "auto-kerala-psc-0011c91375f8ca04",
     "title": "OTV Schedule and Driving Test",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3083,7 +3237,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/otv-schedule-and-driving-test",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/otv-schedule-and-driving-test",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -3099,7 +3253,7 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-8c1bb50db9d6dc08",
+    "id": "auto-kerala-psc-0f5b932826256159",
     "title": "PSC Examination updates",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3107,11 +3261,11 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/psc-examination-updates",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/psc-examination-updates",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
-    "id": "auto-kerala-psc-e89d8cfee71410b4",
+    "id": "auto-kerala-psc-c4f57dea207a1fb4",
     "title": "Question paper for Descriptive Examinations",
     "organization": "Kerala Public Service Commission",
     "category": "State Government",
@@ -3119,7 +3273,7 @@ export const autoNotifications:AutoNotification[] = [
     "status": "Detected on official source",
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/question-paper-descriptive-exam",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam",
     "description": "Detected automatically from the registered official Kerala Public Service Commission source. The original authority notice remains the controlling source."
   },
   {
@@ -11139,6 +11293,18 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-sbi-ec18585647171145",
+    "title": "RECRUITMENT ARCHIVE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/en/web/careers/recruitment-results-archive",
+    "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-sbi-2d017bc98e1f0f41",
     "title": "Recruitment Results",
     "organization": "State Bank of India",
@@ -11256,6 +11422,18 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/latest-updates/examinations/22909/",
+    "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-upsc-8d2a9a225015bd5e",
+    "title": "Exams Related Info",
+    "organization": "UPSC",
+    "category": "Central Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://www.upsc.gov.in/whats-new",
+    "notificationUrl": "https://www.upsc.gov.in/exams-related-info/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
   },
   {
