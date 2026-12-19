@@ -8,15 +8,14 @@ export type AutoNotification = {
 export const autoNotificationMeta = {
   "generatedAt": "2026-12-19",
   "sourceCount": 78,
-  "successfulSources": 39,
-  "healthySources": 39,
+  "successfulSources": 40,
+  "healthySources": 40,
   "degradedSources": 0,
-  "unreachableSources": 39,
+  "unreachableSources": 38,
   "failedSources": [
     "Assam Public Service Commission",
     "Haryana Employment Portal",
     "Staff Selection Commission",
-    "State Bank of India",
     "Indian Navy",
     "Karnataka Public Service Commission",
     "Odisha Public Service Commission",
@@ -11294,6 +11293,30 @@ export const autoNotifications:AutoNotification[] = [
     "description": "Detected automatically from the registered official POWERGRID source. The original authority notice remains the controlling source."
   },
   {
+    "id": "auto-sbi-2d017bc98e1f0f41",
+    "title": "Recruitment Results",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/recruitment-results",
+    "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
+  },
+  {
+    "id": "auto-sbi-b15b11ca79df3384",
+    "title": "Recruitment Results & Archive",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-19",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/recruitment-results-archive",
+    "description": "Detected automatically from the registered official State Bank of India source. The original authority notice remains the controlling source."
+  },
+  {
     "id": "auto-upsc-b28fd49a50343e71",
     "title": "Active Examinations",
     "organization": "UPSC",
@@ -11399,18 +11422,6 @@ export const autoNotifications:AutoNotification[] = [
     "lastChecked": "2026-12-19",
     "officialUrl": "https://www.upsc.gov.in/whats-new",
     "notificationUrl": "https://www.upsc.gov.in/latest-updates/exam-documents/28637/",
-    "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-upsc-a7ee46caac5d3d80",
-    "title": "Final Results",
-    "organization": "UPSC",
-    "category": "Central Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-19",
-    "officialUrl": "https://www.upsc.gov.in/whats-new",
-    "notificationUrl": "https://www.upsc.gov.in/hi/exams/final-results/",
     "description": "Detected automatically from the registered official UPSC source. The original authority notice remains the controlling source."
   },
   {
