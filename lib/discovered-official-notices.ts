@@ -49,6 +49,102 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-ibps-faf4f96f490b5bb08b77",
+    "title": "18 Dec 26 Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/index.php/rural-bank-xv/",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-1ac7930fbb8685e302f2",
+    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-afd974ae9bb47333356b",
+    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- SPL-XVI",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-1c275b53b840ca18b8a5",
+    "title": "16 Jan 26 Tentative Calendar of CRP (PSBs & RRBs) Online Examinations",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-c7150e5b238c31459360",
+    "title": "17 Nov 25 Normated Standards for Flagged Cases of Non-Genuine scores in IBPS Examinations",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/NORMATED-STANDARDS-FOR-FLAGGED-CASES-OF-NON-GENUINE-SCORES.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-8bc23a177753f27c29e5",
+    "title": "15 Nov 25 Corrigendum dated 14.11.2025 in connection with CRP-CSA-XV",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA-XV_Vacancy_update2_14.11.25.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-40eafefd0eeff5a7cf2e",
+    "title": "15 Nov 25 Updated Vacancies as on 14.11.2025 for Common Recruitment Process for CRP-CSA-XV",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_14.11.2025.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-fe6a9098981b57f312f4",
+    "title": "28 Oct 25 Updated Vacancies as on 27.10.2025 for Common Recruitment Process for CRP-CSA-XV",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_27.10.25.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-ibps-c7e1add3eeb71083e2e4",
     "title": "HOME RECRUITMENT EXAMS",
     "organization": "IBPS",
@@ -205,18 +301,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-ibps-1ac7930fbb8685e302f2",
-    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-23",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-ibps-318a776273a3fbbeeb58",
     "title": "27 Aug 2026 Corrigendum dated 27.08.2026 in connection with CRP-SPL-XVI",
     "organization": "IBPS",
@@ -262,18 +346,6 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-23",
     "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
     "notificationUrl": "https://www.ibps.in/wp-content/uploads/Annexure-I_Updated_As-on-20.07.2026.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-ibps-afd974ae9bb47333356b",
-    "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- SPL-XVI",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-23",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -538,6 +610,30 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-23",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://sbi.co.in/web/careers/learning-development",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-386c4767a2ba666f2611",
+    "title": "The Everyday Stories",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/the-everyday-stories",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-a34d2f5e312e41f455de",
+    "title": "Post Your Query",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/web/careers/post-your-query",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -898,6 +994,30 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-23",
     "officialUrl": "https://www.isro.gov.in/Careers.html",
     "notificationUrl": "https://www.isro.gov.in/SDSCRecruitment26.html",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-indiapost-8a788b092c421eb4884d",
+    "title": "Recruitment Rules Recruitment Rules",
+    "organization": "India Post",
+    "category": "Central Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
+    "notificationUrl": "https://indiapost.gov.in/documents/recruitmentrules",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-indiapost-9ed927731c557d67142e",
+    "title": "Application Security Audit Report (PDF, opens in a new tab)",
+    "organization": "India Post",
+    "category": "Central Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-23",
+    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
+    "notificationUrl": "https://indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -2558,10 +2678,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-23T15:48:34.793Z",
+  "generatedAt": "2026-12-23T21:21:01.514Z",
   "registeredSources": 78,
   "checkedSources": 41,
-  "discoveredItems": 213,
+  "discoveredItems": 223,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2590,18 +2710,18 @@ export const discoveryMeta = {
     },
     {
       "id": "ibps",
-      "discovered": 28,
+      "discovered": 39,
       "checked": true,
-      "fetchedUrl": "https://www.ibps.in/",
+      "fetchedUrl": "https://www.ibps.in/index.php/crp-updates/",
       "method": "mixed",
       "pages": [
+        "https://www.ibps.in/index.php/crp-updates/",
         "https://www.ibps.in/",
         "https://ibpsreg.ibps.in/crppoxvijun26/",
         "https://www.ibps.in/index.php/rural-bank-xv/",
         "https://www.ibps.in/index.php/management-trainees-xvi/",
         "https://www.ibps.in/index.php/specialist-officers-xvi/",
         "https://www.ibps.in/index.php/crp-updates/sitemap.xml",
-        "https://www.ibps.in/index.php/crp-updates/robots.txt",
         "https://www.ibps.in/index.php/crp-updates/notifications"
       ]
     },
@@ -2697,7 +2817,7 @@ export const discoveryMeta = {
     },
     {
       "id": "sbi",
-      "discovered": 21,
+      "discovered": 29,
       "checked": true,
       "fetchedUrl": "https://sbi.co.in/web/careers",
       "method": "mixed",
@@ -2714,13 +2834,19 @@ export const discoveryMeta = {
     },
     {
       "id": "lic",
-      "discovered": 3,
+      "discovered": 7,
       "checked": true,
       "fetchedUrl": "https://licindia.in/careers",
       "method": "mixed",
       "pages": [
         "https://licindia.in/careers",
-        "https://licindia.in/sitemap.xml"
+        "https://licindia.in/sitemap.xml",
+        "https://licindia.in/notifications",
+        "https://licindia.in/notices",
+        "https://licindia.in/recruitment",
+        "https://licindia.in/recruitment-notices",
+        "https://licindia.in/career",
+        "https://licindia.in/advertisement"
       ]
     },
     {
@@ -2792,12 +2918,19 @@ export const discoveryMeta = {
     },
     {
       "id": "indiapost",
-      "discovered": 0,
+      "discovered": 14,
       "checked": true,
       "fetchedUrl": "https://indiapost.gov.in/gdsonlineengagement",
-      "method": "fetch",
+      "method": "mixed",
       "pages": [
-        "https://indiapost.gov.in/gdsonlineengagement"
+        "https://indiapost.gov.in/gdsonlineengagement",
+        "https://indiapost.gov.in/sitemap.xml",
+        "https://indiapost.gov.in/notifications",
+        "https://indiapost.gov.in/notices",
+        "https://indiapost.gov.in/recruitment",
+        "https://indiapost.gov.in/recruitment-notices",
+        "https://indiapost.gov.in/career",
+        "https://indiapost.gov.in/careers"
       ]
     },
     {
@@ -3079,22 +3212,19 @@ export const discoveryMeta = {
         "https://npsc.nagaland.gov.in/",
         "https://npsc.nagaland.gov.in/sitemap.xml",
         "https://npsc.nagaland.gov.in/robots.txt",
-        "https://npsc.nagaland.gov.in/notifications",
-        "https://npsc.nagaland.gov.in/notices",
-        "https://npsc.nagaland.gov.in/recruitment",
-        "https://npsc.nagaland.gov.in/recruitment-notices",
-        "https://npsc.nagaland.gov.in/career"
+        "https://npsc.nagaland.gov.in/notifications"
       ]
     },
     {
       "id": "odisha-psc",
-      "discovered": 4,
+      "discovered": 8,
       "checked": true,
       "fetchedUrl": "https://www.opsc.gov.in/",
       "method": "mixed",
       "pages": [
         "https://www.opsc.gov.in/",
-        "https://www.opsc.gov.in/sitemap.xml"
+        "https://www.opsc.gov.in/sitemap.xml",
+        "https://www.opsc.gov.in/notices"
       ]
     },
     {
