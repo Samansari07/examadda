@@ -2690,9 +2690,9 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-24T10:04:26.282Z",
+  "generatedAt": "2026-12-24T10:13:03.087Z",
   "registeredSources": 78,
-  "checkedSources": 42,
+  "checkedSources": 43,
   "discoveredItems": 224,
   "sourceResults": [
     {
@@ -3123,7 +3123,7 @@ export const discoveryMeta = {
     },
     {
       "id": "kerala-psc",
-      "discovered": 27,
+      "discovered": 37,
       "checked": true,
       "fetchedUrl": "https://www.keralapsc.gov.in/",
       "method": "mixed",
@@ -3133,7 +3133,9 @@ export const discoveryMeta = {
         "https://www.keralapsc.gov.in/robots.txt",
         "https://www.keralapsc.gov.in/notifications",
         "https://www.keralapsc.gov.in/notices",
-        "https://www.keralapsc.gov.in/recruitment"
+        "https://www.keralapsc.gov.in/recruitment",
+        "https://www.keralapsc.gov.in/recruitment-notices",
+        "https://www.keralapsc.gov.in/career"
       ]
     },
     {
@@ -3281,10 +3283,13 @@ export const discoveryMeta = {
     {
       "id": "telangana-psc",
       "discovered": 0,
-      "checked": false,
-      "fetchedUrl": null,
-      "method": null,
-      "pages": []
+      "checked": true,
+      "fetchedUrl": "https://www.tgpsc.gov.in/",
+      "method": "fetch",
+      "pages": [
+        "https://www.tgpsc.gov.in/",
+        "https://websitenew.tgpsc.gov.in/website/notifications"
+      ]
     },
     {
       "id": "tripura-psc",
