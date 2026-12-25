@@ -8,11 +8,12 @@ export type AutoNotification = {
 export const autoNotificationMeta = {
   "generatedAt": "2026-12-25",
   "sourceCount": 78,
-  "successfulSources": 43,
-  "healthySources": 43,
+  "successfulSources": 42,
+  "healthySources": 42,
   "degradedSources": 0,
-  "unreachableSources": 35,
+  "unreachableSources": 36,
   "failedSources": [
+    "India Post",
     "Assam Public Service Commission",
     "Haryana Employment Portal",
     "Staff Selection Commission",
@@ -2408,78 +2409,6 @@ export const autoNotifications:AutoNotification[] = [
     "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
     "notificationUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
     "description": "Detected automatically from the registered official IBPS source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-indiapost-9ed927731c557d67",
-    "title": "Application Security Audit Report (PDF, opens in a new tab)",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-25",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-indiapost-9aeac9abe5aedccb",
-    "title": "Gazette Notifications Gazette Notifications",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-25",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/documents/gazzettenotifications",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-indiapost-07c5e2d3ebaf0e02",
-    "title": "GDS Online Engagement",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-25",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-indiapost-0e0cf823aacb26aa",
-    "title": "Orders and Notices Orders and Notices",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-25",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/documents/ordersandnotices",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-indiapost-8a788b092c421eb4",
-    "title": "Recruitment Rules Recruitment Rules",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-25",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/documents/recruitmentrules",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
-  },
-  {
-    "id": "auto-indiapost-5a718d9511a207c4",
-    "title": "Vacancies Vacancies",
-    "organization": "India Post",
-    "category": "Central Government",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-25",
-    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
-    "notificationUrl": "https://indiapost.gov.in/vacancies",
-    "description": "Detected automatically from the registered official India Post source. The original authority notice remains the controlling source."
   },
   {
     "id": "auto-jharkhand-recruitment-e6f9fe86f8e54173",
@@ -9815,7 +9744,7 @@ export const autoNotifications:AutoNotification[] = [
   },
   {
     "id": "auto-odisha-psc-ea9479a9e6b6c54b",
-    "title": "07 of 2026-27) &#8211; Objection / Suggestion to Questions / Answers Invitation Notice NEW calendar_today Link shall be available till 21",
+    "title": "07 of 2026-27) &#8211; Objection / Suggestion to Questions / Answers Invitation Notice calendar_today Link shall be available till 21",
     "organization": "Odisha Public Service Commission",
     "category": "State Government",
     "stage": "Upcoming",
