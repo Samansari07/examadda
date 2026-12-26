@@ -817,42 +817,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-sbi-2a10c3f593df59891c3e",
-    "title": "WORLD OF OPPORTUNITIES",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-26",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/en/web/careers/world-of-opportunities",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-143463b265eb27f982ad",
-    "title": "BEST IN CLASS BENEFITS",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-26",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/en/web/careers/best-in-class-benefits",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-9669f56f54c8540ed5f6",
-    "title": "GROWTH ORIENTED CULTURE",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-26",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://bank.sbi/en/web/careers/growth-oriented-culture",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-sbi-f42c32c482979b3bfdb2",
     "title": "The Everyday Stories",
     "organization": "State Bank of India",
@@ -874,6 +838,42 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-26",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://bank.sbi/web/careers/post-your-query",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-lic-36501dff089b6310e1fe",
+    "title": "Want to be an LIC Agent",
+    "organization": "LIC",
+    "category": "Insurance",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://licindia.in/careers",
+    "notificationUrl": "https://agencycareer.licindia.in/agt_req/index1.php?_ga=2.132252684.382589343.1685778008-998430420.1685778008&amp;_gac=1.91017576.1685872184.Cj0KCQjw7PCjBhDwARIsANo7Cgnay0YVbEoO5MslMzNkmXXG6Ra5XrDaHLDJKjFV-6L6dFlvzbQ0PDAaAi9pEALw_wcB",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-lic-d34b124cde70b7df9ccf",
+    "title": "Recruitment of AAO Generalists Specialists Assistant Engineers 2025",
+    "organization": "LIC",
+    "category": "Insurance",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://licindia.in/careers",
+    "notificationUrl": "https://licindia.in/recruitment-of-aao-generalists/-specialists/-assistant-engineers-2025",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-lic-420580cc774907ae55d4",
+    "title": "Equal Opportunity Policy",
+    "organization": "LIC",
+    "category": "Insurance",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://licindia.in/careers",
+    "notificationUrl": "https://licindia.in/web/guest/equal-opportunity-policy",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -2786,9 +2786,9 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-26T09:41:52.991Z",
+  "generatedAt": "2026-12-26T09:50:29.470Z",
   "registeredSources": 78,
-  "checkedSources": 41,
+  "checkedSources": 42,
   "discoveredItems": 232,
   "sourceResults": [
     {
@@ -2818,7 +2818,7 @@ export const discoveryMeta = {
     },
     {
       "id": "ibps",
-      "discovered": 42,
+      "discovered": 43,
       "checked": true,
       "fetchedUrl": "https://www.ibps.in/index.php/crp-updates/",
       "method": "mixed",
@@ -2829,8 +2829,8 @@ export const discoveryMeta = {
         "https://www.ibps.in/index.php/rural-bank-xv/",
         "https://www.ibps.in/index.php/management-trainees-xvi/",
         "https://www.ibps.in/index.php/specialist-officers-xvi/",
-        "https://www.ibps.in/index.php/crp-updates/sitemap.xml",
-        "https://www.ibps.in/index.php/crp-updates/robots.txt"
+        "https://www.ibps.in/index.php/crp-updates/notifications",
+        "https://www.ibps.in/index.php/crp-updates/notices"
       ]
     },
     {
@@ -2925,7 +2925,7 @@ export const discoveryMeta = {
     },
     {
       "id": "sbi",
-      "discovered": 24,
+      "discovered": 21,
       "checked": true,
       "fetchedUrl": "https://sbi.co.in/web/careers",
       "method": "mixed",
@@ -2942,11 +2942,20 @@ export const discoveryMeta = {
     },
     {
       "id": "lic",
-      "discovered": 0,
-      "checked": false,
-      "fetchedUrl": null,
-      "method": null,
-      "pages": []
+      "discovered": 7,
+      "checked": true,
+      "fetchedUrl": "https://licindia.in/careers",
+      "method": "mixed",
+      "pages": [
+        "https://licindia.in/careers",
+        "https://licindia.in/sitemap.xml",
+        "https://licindia.in/notifications",
+        "https://licindia.in/notices",
+        "https://licindia.in/recruitment",
+        "https://licindia.in/recruitment-notices",
+        "https://licindia.in/career",
+        "https://licindia.in/advertisement"
+      ]
     },
     {
       "id": "epfo",
@@ -3017,14 +3026,19 @@ export const discoveryMeta = {
     },
     {
       "id": "indiapost",
-      "discovered": 4,
+      "discovered": 14,
       "checked": true,
       "fetchedUrl": "https://indiapost.gov.in/gdsonlineengagement",
       "method": "mixed",
       "pages": [
         "https://indiapost.gov.in/gdsonlineengagement",
         "https://indiapost.gov.in/sitemap.xml",
-        "https://indiapost.gov.in/notifications"
+        "https://indiapost.gov.in/notifications",
+        "https://indiapost.gov.in/notices",
+        "https://indiapost.gov.in/recruitment",
+        "https://indiapost.gov.in/recruitment-notices",
+        "https://indiapost.gov.in/career",
+        "https://indiapost.gov.in/careers"
       ]
     },
     {
@@ -3545,9 +3559,7 @@ export const discoveryMeta = {
       "method": "mixed",
       "pages": [
         "https://www.pgrkam.com/notices",
-        "https://www.pgrkam.com/career",
-        "https://www.pgrkam.com/careers",
-        "https://www.pgrkam.com/documents"
+        "https://www.pgrkam.com/career"
       ]
     },
     {
@@ -3721,10 +3733,10 @@ export const discoveryMeta = {
         "https://www.ongcindia.com/web/eng/career/sitemap.xml",
         "https://www.ongcindia.com/web/eng/career/robots.txt",
         "https://www.ongcindia.com/web/eng/career/notifications",
-        "https://www.ongcindia.com/web/eng/career/notices",
         "https://www.ongcindia.com/web/eng/career/recruitment",
         "https://www.ongcindia.com/web/eng/career/recruitment-notices",
-        "https://www.ongcindia.com/web/eng/career/career"
+        "https://www.ongcindia.com/web/eng/career/career",
+        "https://www.ongcindia.com/web/eng/career/careers"
       ]
     },
     {
