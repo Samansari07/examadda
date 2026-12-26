@@ -49,18 +49,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-ibps-8ad71126188a3e23112a",
-    "title": "21 Dec 26 Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
-    "organization": "IBPS",
-    "category": "Banking",
-    "stage": "Admit Card",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-26",
-    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
-    "notificationUrl": "https://www.ibps.in/index.php/careers/",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-ibps-1ac7930fbb8685e302f2",
     "title": "01 Jul 2026 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
     "organization": "IBPS",
@@ -142,6 +130,18 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-26",
     "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
     "notificationUrl": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_27.10.25.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-ibps-b2cd565626a0bcec0939",
+    "title": "04 Nov 24 Corrigendum Regarding CRP-Clerks-XIV",
+    "organization": "IBPS",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://www.ibps.in/index.php/crp-updates/",
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-Clerks-XIV-28-10-2024.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -658,6 +658,42 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-26",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://sbi.co.in/web/careers/learning-development",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-9d1d21f12cae1199e5d8",
+    "title": "WORLD OF OPPORTUNITIES",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/en/web/careers/world-of-opportunities",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-7459c359ea5ef82fc9a5",
+    "title": "BEST IN CLASS BENEFITS",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/en/web/careers/best-in-class-benefits",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-774d08f9a0e3050eadf2",
+    "title": "GROWTH ORIENTED CULTURE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-26",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/en/web/careers/growth-oriented-culture",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -2906,10 +2942,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-26T16:21:24.914Z",
+  "generatedAt": "2026-12-26T20:53:04.180Z",
   "registeredSources": 78,
   "checkedSources": 42,
-  "discoveredItems": 242,
+  "discoveredItems": 245,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2950,7 +2986,7 @@ export const discoveryMeta = {
         "https://www.ibps.in/index.php/management-trainees-xvi/",
         "https://www.ibps.in/index.php/specialist-officers-xvi/",
         "https://www.ibps.in/index.php/crp-updates/sitemap.xml",
-        "https://www.ibps.in/index.php/crp-updates/robots.txt"
+        "https://www.ibps.in/index.php/crp-updates/notifications"
       ]
     },
     {
@@ -3045,7 +3081,7 @@ export const discoveryMeta = {
     },
     {
       "id": "sbi",
-      "discovered": 32,
+      "discovered": 35,
       "checked": true,
       "fetchedUrl": "https://sbi.co.in/web/careers",
       "method": "mixed",
@@ -3071,7 +3107,9 @@ export const discoveryMeta = {
         "https://licindia.in/sitemap.xml",
         "https://licindia.in/notifications",
         "https://licindia.in/notices",
+        "https://licindia.in/recruitment",
         "https://licindia.in/recruitment-notices",
+        "https://licindia.in/career",
         "https://licindia.in/advertisement"
       ]
     },
@@ -3447,7 +3485,7 @@ export const discoveryMeta = {
     },
     {
       "id": "odisha-psc",
-      "discovered": 16,
+      "discovered": 8,
       "checked": true,
       "fetchedUrl": "https://www.opsc.gov.in/",
       "method": "mixed",
@@ -3456,10 +3494,7 @@ export const discoveryMeta = {
         "https://www.opsc.gov.in/sitemap.xml",
         "https://www.opsc.gov.in/notifications",
         "https://www.opsc.gov.in/notices",
-        "https://www.opsc.gov.in/recruitment",
-        "https://www.opsc.gov.in/recruitment-notices",
-        "https://www.opsc.gov.in/career",
-        "https://www.opsc.gov.in/careers"
+        "https://www.opsc.gov.in/recruitment"
       ]
     },
     {
