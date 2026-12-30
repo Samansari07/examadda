@@ -877,6 +877,30 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-indiapost-8a788b092c421eb4884d",
+    "title": "Recruitment Rules Recruitment Rules",
+    "organization": "India Post",
+    "category": "Central Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
+    "notificationUrl": "https://indiapost.gov.in/documents/recruitmentrules",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-indiapost-9ed927731c557d67142e",
+    "title": "Application Security Audit Report (PDF, opens in a new tab)",
+    "organization": "India Post",
+    "category": "Central Government",
+    "stage": "Recruitment",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://indiapost.gov.in/gdsonlineengagement",
+    "notificationUrl": "https://indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-bihar-psc-2a8d3d9042c0caacfbd7",
     "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
     "organization": "Bihar Public Service Commission",
@@ -1129,6 +1153,90 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-kerala-psc-b0408e9076d75cad8d56",
+    "title": "Answer Key-OMR Exams",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_omrexams",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-bfc1c395481cde091215",
+    "title": "Answer key-Online Exam",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Result",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/answerkey_onlineexams",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-c4f57dea207a1fb4a647",
+    "title": "Question paper for Descriptive Examinations",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-0f5b932826256159e36b",
+    "title": "PSC Examination updates",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/psc-examination-updates",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-c019d0c423cf10b55b16",
+    "title": "Procedure for Interview Date Change Requests",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/index.php/procedure-interview-date-change-requests",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-b789b81a3c6161aab023",
+    "title": "INTERVIEW - Assistant Professor in Community Medicine & Medical Gastroenterology (I NCA -Dheevara & III NCA - Muslim) - Medical Education (Cat.No.812/2025&895/25)",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-kerala-psc-0c95777c26494c9df428",
+    "title": "Selection Pending for want",
+    "organization": "Kerala Public Service Commission",
+    "category": "State Government",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2026-12-30",
+    "officialUrl": "https://www.keralapsc.gov.in/",
+    "notificationUrl": "https://www.keralapsc.gov.in/selection-pending-want",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-kerala-psc-37c45556314fa75d79c3",
     "title": "Answer Key-OMR Exams",
     "organization": "Kerala Public Service Commission",
@@ -1189,32 +1297,32 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-kerala-psc-b789b81a3c6161aab023",
-    "title": "INTERVIEW - Assistant Professor in Community Medicine & Medical Gastroenterology (I NCA -Dheevara & III NCA - Muslim) - Medical Education (Cat.No.812/2025&895/25)",
-    "organization": "Kerala Public Service Commission",
+    "id": "discover-manipur-psc-c3cebe9ba677c9702b53",
+    "title": "Notification Regarding the Schedule of Written Examination for Recruitment to the Post of Dental Surgeon (MHS Grade-IV) in the Health Department New Updated: 30/12/2026",
+    "organization": "Manipur Public Service Commission",
     "category": "State Government",
-    "stage": "Notice",
+    "stage": "Recruitment",
     "status": "Detected on official source",
     "lastChecked": "2026-12-30",
-    "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/sites/default/files/inline-files/inter-812-895-25.pdf",
+    "officialUrl": "https://mpscmanipur.gov.in/",
+    "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26123017110.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-kerala-psc-0c95777c26494c9df428",
-    "title": "Selection Pending for want",
-    "organization": "Kerala Public Service Commission",
+    "id": "discover-manipur-psc-7ef1f45fecf94f6c9ab9",
+    "title": "Final Result for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. New Updated: 30/12/2026",
+    "organization": "Manipur Public Service Commission",
     "category": "State Government",
-    "stage": "Notice",
+    "stage": "Result",
     "status": "Detected on official source",
     "lastChecked": "2026-12-30",
-    "officialUrl": "https://www.keralapsc.gov.in/",
-    "notificationUrl": "https://www.keralapsc.gov.in/selection-pending-want",
+    "officialUrl": "https://mpscmanipur.gov.in/",
+    "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26123016550.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
     "id": "discover-manipur-psc-2ca03ac19a9be0643475",
-    "title": "Written Result and Interview Schedule for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. New Updated: 09/12/2026",
+    "title": "Written Result and Interview Schedule for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. Updated: 09/12/2026",
     "organization": "Manipur Public Service Commission",
     "category": "State Government",
     "stage": "Result",
@@ -1226,7 +1334,7 @@ export const discoveredOfficialNotices = [
   },
   {
     "id": "discover-manipur-psc-ccfd81c95b12c67b3ad0",
-    "title": "Final Answer Key for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. New Updated: 09/12/2026",
+    "title": "Final Answer Key for recruitment examination for the post of Under Secretary (Law) & Law Officer in the Law & Legislative Affairs Department. Updated: 09/12/2026",
     "organization": "Manipur Public Service Commission",
     "category": "State Government",
     "stage": "Result",
@@ -1330,30 +1438,6 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2026-12-30",
     "officialUrl": "https://mpscmanipur.gov.in/",
     "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101719080_A_I.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-manipur-psc-e62df54d7604de74edd1",
-    "title": "Provisional Answer Key of Paper-III",
-    "organization": "Manipur Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-30",
-    "officialUrl": "https://mpscmanipur.gov.in/",
-    "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101719080_A_II.pdf",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-manipur-psc-4832c526ea1619313a75",
-    "title": "Provisional Answer Key of Paper-IV",
-    "organization": "Manipur Public Service Commission",
-    "category": "State Government",
-    "stage": "Result",
-    "status": "Detected on official source",
-    "lastChecked": "2026-12-30",
-    "officialUrl": "https://mpscmanipur.gov.in/",
-    "notificationUrl": "https://mpscmanipur.gov.in/files/MPSC_26101719080_A_III.pdf",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -1598,7 +1682,7 @@ export const discoveredOfficialNotices = [
   },
   {
     "id": "discover-odisha-psc-3d6342aebe3d1c082b5c",
-    "title": "assignment Results View examination results chevron_right",
+    "title": "assignment Results NEW View examination results chevron_right",
     "organization": "Odisha Public Service Commission",
     "category": "State Government",
     "stage": "Result",
@@ -2630,10 +2714,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-30T10:55:26.116Z",
+  "generatedAt": "2026-12-30T14:12:20.643Z",
   "registeredSources": 78,
-  "checkedSources": 40,
-  "discoveredItems": 219,
+  "checkedSources": 41,
+  "discoveredItems": 226,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2786,17 +2870,14 @@ export const discoveryMeta = {
     },
     {
       "id": "lic",
-      "discovered": 7,
+      "discovered": 5,
       "checked": true,
       "fetchedUrl": "https://licindia.in/careers",
       "method": "mixed",
       "pages": [
         "https://licindia.in/careers",
-        "https://licindia.in/notifications",
-        "https://licindia.in/notices",
-        "https://licindia.in/recruitment",
-        "https://licindia.in/recruitment-notices",
-        "https://licindia.in/advertisement"
+        "https://licindia.in/sitemap.xml",
+        "https://licindia.in/notices"
       ]
     },
     {
@@ -2868,11 +2949,20 @@ export const discoveryMeta = {
     },
     {
       "id": "indiapost",
-      "discovered": 0,
-      "checked": false,
-      "fetchedUrl": null,
-      "method": null,
-      "pages": []
+      "discovered": 14,
+      "checked": true,
+      "fetchedUrl": "https://indiapost.gov.in/gdsonlineengagement",
+      "method": "mixed",
+      "pages": [
+        "https://indiapost.gov.in/gdsonlineengagement",
+        "https://indiapost.gov.in/sitemap.xml",
+        "https://indiapost.gov.in/notifications",
+        "https://indiapost.gov.in/notices",
+        "https://indiapost.gov.in/recruitment",
+        "https://indiapost.gov.in/recruitment-notices",
+        "https://indiapost.gov.in/career",
+        "https://indiapost.gov.in/careers"
+      ]
     },
     {
       "id": "indian-navy",
@@ -3384,8 +3474,7 @@ export const discoveryMeta = {
       "pages": [
         "https://www.pgrkam.com/notices",
         "https://www.pgrkam.com/career",
-        "https://www.pgrkam.com/careers",
-        "https://www.pgrkam.com/documents"
+        "https://www.pgrkam.com/careers"
       ]
     },
     {
