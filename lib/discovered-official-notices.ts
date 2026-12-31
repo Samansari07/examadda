@@ -2786,7 +2786,7 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2026-12-31T09:22:45.880Z",
+  "generatedAt": "2026-12-31T10:31:50.791Z",
   "registeredSources": 78,
   "checkedSources": 41,
   "discoveredItems": 232,
@@ -2818,7 +2818,7 @@ export const discoveryMeta = {
     },
     {
       "id": "ibps",
-      "discovered": 39,
+      "discovered": 38,
       "checked": true,
       "fetchedUrl": "https://www.ibps.in/index.php/crp-updates/",
       "method": "mixed",
@@ -3219,7 +3219,7 @@ export const discoveryMeta = {
     },
     {
       "id": "kerala-psc",
-      "discovered": 37,
+      "discovered": 22,
       "checked": true,
       "fetchedUrl": "https://www.keralapsc.gov.in/",
       "method": "mixed",
@@ -3228,10 +3228,7 @@ export const discoveryMeta = {
         "https://www.keralapsc.gov.in/sitemap.xml",
         "https://www.keralapsc.gov.in/robots.txt",
         "https://www.keralapsc.gov.in/notifications",
-        "https://www.keralapsc.gov.in/notices",
-        "https://www.keralapsc.gov.in/recruitment",
-        "https://www.keralapsc.gov.in/recruitment-notices",
-        "https://www.keralapsc.gov.in/career"
+        "https://www.keralapsc.gov.in/notices"
       ]
     },
     {
@@ -3329,19 +3326,14 @@ export const discoveryMeta = {
     },
     {
       "id": "odisha-psc",
-      "discovered": 16,
+      "discovered": 4,
       "checked": true,
       "fetchedUrl": "https://www.opsc.gov.in/",
       "method": "mixed",
       "pages": [
         "https://www.opsc.gov.in/",
         "https://www.opsc.gov.in/sitemap.xml",
-        "https://www.opsc.gov.in/notifications",
-        "https://www.opsc.gov.in/notices",
-        "https://www.opsc.gov.in/recruitment",
-        "https://www.opsc.gov.in/recruitment-notices",
-        "https://www.opsc.gov.in/career",
-        "https://www.opsc.gov.in/careers"
+        "https://www.opsc.gov.in/notifications"
       ]
     },
     {
@@ -3513,7 +3505,7 @@ export const discoveryMeta = {
       "discovered": 1,
       "checked": true,
       "fetchedUrl": "https://eemployment.kerala.gov.in/",
-      "method": "fetch",
+      "method": "mixed",
       "pages": [
         "https://eemployment.kerala.gov.in/"
       ]
@@ -3550,6 +3542,7 @@ export const discoveryMeta = {
       "method": "mixed",
       "pages": [
         "https://www.pgrkam.com/notices",
+        "https://www.pgrkam.com/career",
         "https://www.pgrkam.com/careers",
         "https://www.pgrkam.com/documents"
       ]
@@ -3722,13 +3715,13 @@ export const discoveryMeta = {
       "method": "mixed",
       "pages": [
         "https://www.ongcindia.com/web/eng/career/recruitment-notice",
+        "https://www.ongcindia.com/web/eng/career/sitemap.xml",
         "https://www.ongcindia.com/web/eng/career/robots.txt",
         "https://www.ongcindia.com/web/eng/career/notifications",
         "https://www.ongcindia.com/web/eng/career/notices",
         "https://www.ongcindia.com/web/eng/career/recruitment",
         "https://www.ongcindia.com/web/eng/career/recruitment-notices",
-        "https://www.ongcindia.com/web/eng/career/career",
-        "https://www.ongcindia.com/web/eng/career/careers"
+        "https://www.ongcindia.com/web/eng/career/career"
       ]
     },
     {
