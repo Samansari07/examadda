@@ -625,30 +625,6 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
-    "id": "discover-sbi-386c4767a2ba666f2611",
-    "title": "The Everyday Stories",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2027-01-01",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://sbi.co.in/web/careers/the-everyday-stories",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-a34d2f5e312e41f455de",
-    "title": "Post Your Query",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Recruitment",
-    "status": "Detected on official source",
-    "lastChecked": "2027-01-01",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://sbi.co.in/web/careers/post-your-query",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
     "id": "discover-sbi-6c8eeed9baf2de2c03b3",
     "title": "English (1 MB)",
     "organization": "State Bank of India",
@@ -685,6 +661,30 @@ export const discoveredOfficialNotices = [
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
+    "id": "discover-sbi-d38cdded1def0574b802",
+    "title": "DGM (AI Governance and Compliance)- INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2027-01-01",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_DGM+%281%29.pdf/72489a5a-5397-02fe-b021-39a9c2d669ac?t=1798804196171",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
+    "id": "discover-sbi-0b0939acbb913da5c66d",
+    "title": "Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE",
+    "organization": "State Bank of India",
+    "category": "Banking",
+    "stage": "Notice",
+    "status": "Detected on official source",
+    "lastChecked": "2027-01-01",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/SCO_30_INT_SCH_AI_SOL.pdf/0fad90ed-621f-e798-d1fe-857f50b18948?t=1798804215493",
+    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
+  },
+  {
     "id": "discover-sbi-718ecfc65f108f8d5e13",
     "title": "ZONAL HEAD (RETAIL) – INTERVIEW SCHEDULE",
     "organization": "State Bank of India",
@@ -694,30 +694,6 @@ export const discoveredOfficialNotices = [
     "lastChecked": "2027-01-01",
     "officialUrl": "https://sbi.co.in/web/careers",
     "notificationUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-60fc1db1a6492195fac0",
-    "title": "INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2027-01-01",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
-    "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
-  },
-  {
-    "id": "discover-sbi-3fe3a2b58b77f5ca96f0",
-    "title": "INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE",
-    "organization": "State Bank of India",
-    "category": "Banking",
-    "stage": "Notice",
-    "status": "Detected on official source",
-    "lastChecked": "2027-01-01",
-    "officialUrl": "https://sbi.co.in/web/careers",
-    "notificationUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
     "description": "Discovered automatically from a registered official source. Verify the original authority notice before applying."
   },
   {
@@ -2714,10 +2690,10 @@ export const discoveredOfficialNotices = [
   }
 ] as const;
 export const discoveryMeta = {
-  "generatedAt": "2027-01-01T10:55:26.714Z",
+  "generatedAt": "2027-01-01T15:50:33.190Z",
   "registeredSources": 78,
   "checkedSources": 41,
-  "discoveredItems": 226,
+  "discoveredItems": 224,
   "sourceResults": [
     {
       "id": "upsc",
@@ -2853,7 +2829,7 @@ export const discoveryMeta = {
     },
     {
       "id": "sbi",
-      "discovered": 29,
+      "discovered": 21,
       "checked": true,
       "fetchedUrl": "https://sbi.co.in/web/careers",
       "method": "mixed",
@@ -3147,7 +3123,7 @@ export const discoveryMeta = {
     },
     {
       "id": "kerala-psc",
-      "discovered": 17,
+      "discovered": 37,
       "checked": true,
       "fetchedUrl": "https://www.keralapsc.gov.in/",
       "method": "mixed",
@@ -3155,7 +3131,11 @@ export const discoveryMeta = {
         "https://www.keralapsc.gov.in/",
         "https://www.keralapsc.gov.in/sitemap.xml",
         "https://www.keralapsc.gov.in/robots.txt",
-        "https://www.keralapsc.gov.in/notifications"
+        "https://www.keralapsc.gov.in/notifications",
+        "https://www.keralapsc.gov.in/notices",
+        "https://www.keralapsc.gov.in/recruitment",
+        "https://www.keralapsc.gov.in/recruitment-notices",
+        "https://www.keralapsc.gov.in/career"
       ]
     },
     {
@@ -3253,7 +3233,7 @@ export const discoveryMeta = {
     },
     {
       "id": "odisha-psc",
-      "discovered": 12,
+      "discovered": 8,
       "checked": true,
       "fetchedUrl": "https://www.opsc.gov.in/",
       "method": "mixed",
@@ -3261,10 +3241,7 @@ export const discoveryMeta = {
         "https://www.opsc.gov.in/",
         "https://www.opsc.gov.in/sitemap.xml",
         "https://www.opsc.gov.in/notifications",
-        "https://www.opsc.gov.in/notices",
-        "https://www.opsc.gov.in/recruitment",
-        "https://www.opsc.gov.in/recruitment-notices",
-        "https://www.opsc.gov.in/career"
+        "https://www.opsc.gov.in/notices"
       ]
     },
     {
@@ -3436,7 +3413,7 @@ export const discoveryMeta = {
       "discovered": 1,
       "checked": true,
       "fetchedUrl": "https://eemployment.kerala.gov.in/",
-      "method": "mixed",
+      "method": "fetch",
       "pages": [
         "https://eemployment.kerala.gov.in/"
       ]
@@ -3589,7 +3566,7 @@ export const discoveryMeta = {
     },
     {
       "id": "ntpc",
-      "discovered": 12,
+      "discovered": 14,
       "checked": true,
       "fetchedUrl": "https://ntpc.co.in/index.php/jobs-ntpc",
       "method": "mixed",
@@ -3648,11 +3625,11 @@ export const discoveryMeta = {
         "https://www.ongcindia.com/web/eng/career/recruitment-notice",
         "https://www.ongcindia.com/web/eng/career/sitemap.xml",
         "https://www.ongcindia.com/web/eng/career/robots.txt",
+        "https://www.ongcindia.com/web/eng/career/notifications",
         "https://www.ongcindia.com/web/eng/career/notices",
         "https://www.ongcindia.com/web/eng/career/recruitment",
         "https://www.ongcindia.com/web/eng/career/recruitment-notices",
-        "https://www.ongcindia.com/web/eng/career/career",
-        "https://www.ongcindia.com/web/eng/career/careers"
+        "https://www.ongcindia.com/web/eng/career/career"
       ]
     },
     {
